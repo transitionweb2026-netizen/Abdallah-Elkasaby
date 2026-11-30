@@ -5,7 +5,9 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { JourneyPanel } from "@/components/sections/JourneyPanel";
 import { ProcedureGrid } from "@/components/sections/ProcedureGrid";
 import { procedureItems } from "@/components/sections/procedureItems";
+import { ServiceGroupNav } from "@/components/sections/ServiceGroupNav";
 import { Icon } from "@/components/ui/Icon";
+import { Media } from "@/components/ui/Media";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { ServiceGroupKey } from "@/content/practice";
 import { getContent } from "@/lib/content";
@@ -16,8 +18,6 @@ import styles from "./page.module.css";
 
 export const generateMetadata = topLevelMetadata("services");
 
-const groupOrder: ServiceGroupKey[] = ["bariatric", "general"];
-
 export default async function ServicesPage({ params }: PageProps<"/[locale]/services">) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
@@ -25,10 +25,24 @@ export default async function ServicesPage({ params }: PageProps<"/[locale]/serv
   const { expectations, serviceGroups, servicesNote } = practice;
   const { ui } = site;
   const booking = bookingAction(locale);
+  const groupOrder = Object.keys(serviceGroups) as ServiceGroupKey[];
 
   return (
     <>
       <Hero {...heroProps("services", locale)} />
+
+      <ServiceGroupNav
+        id="service-groups-title"
+        title={locale === "ar" ? "خدماتنا الرئيسية" : "Our main services"}
+        subtitle={locale === "ar" ? "اختر خدمة لتنزل مباشرة إلى تفاصيلها." : "Choose a service to jump straight to its details."}
+        items={groupOrder.map((key) => ({
+          key,
+          icon: serviceGroups[key].icon,
+          image: <Media slot={serviceGroups[key].image} locale={locale} sizes="(min-width: 1200px) 20vw, (min-width: 640px) 50vw, 100vw" />,
+          title: serviceGroups[key].title[locale],
+          short: serviceGroups[key].short[locale],
+        }))}
+      />
 
       {groupOrder.map((key, i) => (
         <section key={key} id={`group-${key}`} className="section" aria-labelledby={`group-${key}-title`}>

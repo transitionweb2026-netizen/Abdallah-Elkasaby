@@ -425,6 +425,7 @@ export const catalogRegistry: Record<CatalogKey, CatalogDef> = {
     group: L("Services page", "صفحة الخدمات"),
     fields: {
       icon: icon(),
+      image: hybridImage(),
       title: text(L("Title", "العنوان"), { required: true }),
       short: text(L("Short label (used in filters)", "تسمية مختصرة"), { required: true }),
       intro: text(L("Intro text", "نص التعريف"), { required: true, multiline: true }),

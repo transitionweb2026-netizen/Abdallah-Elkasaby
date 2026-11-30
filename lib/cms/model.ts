@@ -319,13 +319,22 @@ export function applySnapshot(base: ContentTree, snapshot: CmsSnapshot | null | 
   // fewer rows than the bundled set has (so there's no 1:1 index to fall
   // back to): the bundled set's own first image, which always exists.
   const fallbackServiceImage: ImageRef = base.practice.services[0]?.image ?? "stethoscope";
+  const fallbackGroupImage: ImageRef = Object.values(base.practice.serviceGroups)[0]?.image ?? "stethoscope";
   const fallbackSpecialtyImage: ImageRef = base.practice.specialties[0]?.image ?? "stethoscope";
   const fallbackArticleImage: ImageRef = base.articles[0]?.image ?? "stethoscope";
   const fallbackPoster: ImageRef = base.videos[0]?.poster ?? "stethoscope";
 
   if (cat.serviceGroups?.length) {
     tree.practice.serviceGroups = Object.fromEntries(
-      cat.serviceGroups.map((e) => [e.slug, e.content]),
+      cat.serviceGroups.map((e) => {
+        const content = e.content as Record<string, unknown>;
+        // Prefer this slug's own bundled photo over the generic fallback — a
+        // group row published before the image field existed (no `image` in
+        // its CMS content yet) would otherwise all collapse onto the same
+        // borrowed photo instead of each keeping its original one.
+        const ownFallback = base.practice.serviceGroups[e.slug as keyof ContentTree["practice"]["serviceGroups"]]?.image ?? fallbackGroupImage;
+        return [e.slug, { ...content, image: resolveImageRef(content.image, mediaVariants, ownFallback) }];
+      }),
     ) as ContentTree["practice"]["serviceGroups"];
   }
   if (cat.services?.length) {

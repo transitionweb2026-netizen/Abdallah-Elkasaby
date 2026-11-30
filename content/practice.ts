@@ -74,11 +74,20 @@ export const specialties: Specialty[] = [
 
 /* ─────────────── Services ─────────────── */
 
-export type ServiceGroupKey = "bariatric" | "general";
+export type ServiceGroupKey = "bariatric" | "general" | "specialty3" | "specialty4" | "specialty5";
 
-export const serviceGroups: Record<ServiceGroupKey, { title: L10n; short: L10n; intro: L10n; icon: IconName }> = {
+/**
+ * TO SUPPLY BEFORE LAUNCH: specialty3/4/5 are empty slots added on request —
+ * their name, description and the 4 services under each are all placeholder
+ * text ("to be named" / "to be added"), never an invented medical claim.
+ * Replace via the dashboard (Services page → Service groups / Services) or
+ * by editing this file directly; the services page renders however many
+ * groups exist here, so removing an unused slot is also safe.
+ */
+export const serviceGroups: Record<ServiceGroupKey, { title: L10n; short: L10n; intro: L10n; icon: IconName; image: ImageRef }> = {
   bariatric: {
     icon: "scale",
+    image: "activeLifestyle",
     title: { en: "Bariatric & weight-management surgery", ar: "جراحات السمنة وإدارة الوزن" },
     short: { en: "Weight management", ar: "جراحات السمنة" },
     intro: {
@@ -88,11 +97,42 @@ export const serviceGroups: Record<ServiceGroupKey, { title: L10n; short: L10n; 
   },
   general: {
     icon: "stethoscope",
+    image: "stethoscope",
     title: { en: "General & laparoscopic surgery", ar: "الجراحة العامة وجراحات المناظير" },
     short: { en: "General surgery", ar: "الجراحة العامة" },
     intro: {
       en: "Common abdominal conditions assessed carefully, with minimally invasive techniques used where they are the safer, more suitable choice.",
       ar: "تقييم دقيق لحالات البطن الشائعة، مع استخدام التقنيات طفيفة التوغل حين تكون الخيار الأنسب والأكثر أمانًا.",
+    },
+  },
+  specialty3: {
+    icon: "sparkles",
+    image: "clinicalReview",
+    title: { en: "New specialty 1 — to be named", ar: "تخصص جديد ١ — يُحدَّد اسمه لاحقًا" },
+    short: { en: "New specialty 1", ar: "تخصص جديد ١" },
+    intro: {
+      en: "Description to be added by Dr. Elkasaby.",
+      ar: "الوصف يُضاف من د. عبدالله القصبي.",
+    },
+  },
+  specialty4: {
+    icon: "sparkles",
+    image: "wellness",
+    title: { en: "New specialty 2 — to be named", ar: "تخصص جديد ٢ — يُحدَّد اسمه لاحقًا" },
+    short: { en: "New specialty 2", ar: "تخصص جديد ٢" },
+    intro: {
+      en: "Description to be added by Dr. Elkasaby.",
+      ar: "الوصف يُضاف من د. عبدالله القصبي.",
+    },
+  },
+  specialty5: {
+    icon: "sparkles",
+    image: "consultation",
+    title: { en: "New specialty 3 — to be named", ar: "تخصص جديد ٣ — يُحدَّد اسمه لاحقًا" },
+    short: { en: "New specialty 3", ar: "تخصص جديد ٣" },
+    intro: {
+      en: "Description to be added by Dr. Elkasaby.",
+      ar: "الوصف يُضاف من د. عبدالله القصبي.",
     },
   },
 };
@@ -269,7 +309,32 @@ export const services: Service[] = [
       { en: "Clear explanation of risks and recovery", ar: "توضيح المخاطر ومراحل التعافي" },
     ],
   },
+  ...placeholderServices(),
 ];
+
+/**
+ * Four empty service slots per new specialty group (specialty3/4/5), so
+ * each has the same shape as bariatric/general (exactly 4 services) from
+ * the start. Every field is explicitly "to be added" placeholder text —
+ * replace via the dashboard or by editing this file once real services are
+ * known; delete a slot (and its group above) if a specialty ends up with
+ * fewer than 4, or copy the pattern for more.
+ */
+function placeholderServices(): Service[] {
+  const groups: ServiceGroupKey[] = ["specialty3", "specialty4", "specialty5"];
+  return groups.flatMap((group) =>
+    Array.from({ length: 4 }, (_, i): Service => ({
+      slug: `${group}-service-${i + 1}`,
+      group,
+      icon: "sparkles",
+      image: "stethoscope",
+      title: { en: `New service ${i + 1} — to be named`, ar: `خدمة جديدة ${i + 1} — يُحدَّد اسمها لاحقًا` },
+      summary: { en: "Short description to be added.", ar: "وصف مختصر يُضاف لاحقًا." },
+      body: { en: "Full description to be added by Dr. Elkasaby.", ar: "الوصف الكامل يُضاف من د. عبدالله القصبي." },
+      points: [{ en: "Detail to be added.", ar: "تفصيل يُضاف لاحقًا." }],
+    })),
+  );
+}
 
 export const servicesNote: L10n = {
   en: "The procedures above describe areas of practice. Whether a procedure is offered for your situation — and whether it is suitable for you — is confirmed during your consultation.",

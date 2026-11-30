@@ -1,3 +1,3523 @@
 {
-  "enabled": false
+  "enabled": true,
+  "syncedAt": "2026-11-30T11:05:10.320Z",
+  "version": "2026-11-25T10:09:21.981592+00:00",
+  "documents": {
+    "home.intro": {
+      "link": {
+        "ar": "عن د. القصبي",
+        "en": "About Dr. Elkasaby"
+      },
+      "text": {
+        "ar": "يمارس د. عبدالله القصبي الجراحة العامة وجراحات السمنة. وتركّز الاستشارة على فهم تاريخك الصحي ودراسة كل الخيارات المناسبة، الجراحية وغير الجراحية، وشرح ما يتضمنه كل مسار، لتتخذ قرارك بثقة ووعي.",
+        "en": "Dr. Abdullah Elkasaby practises general surgery and bariatric (weight-management) surgery. Consultations focus on understanding your history, examining every reasonable option — surgical and non-surgical — and explaining what each path involves, so you can make a confident, informed decision."
+      },
+      "image": "surgicalTeam",
+      "title": {
+        "ar": "خبرة جراحية تُشرح بوضوح",
+        "en": "Surgical expertise, explained with clarity"
+      },
+      "points": [
+        {
+          "icon": "clipboard",
+          "text": {
+            "ar": "التقييم قبل أي توصية",
+            "en": "Assessment before any recommendation"
+          }
+        },
+        {
+          "icon": "focus",
+          "text": {
+            "ar": "تقنيات طفيفة التوغل حين تكون مناسبة",
+            "en": "Minimally invasive techniques where suitable"
+          }
+        },
+        {
+          "icon": "calendar",
+          "text": {
+            "ar": "متابعة مستمرة بعد الجراحة",
+            "en": "Follow-up that continues after surgery"
+          }
+        }
+      ],
+      "caption": {
+        "ar": "رعاية جراحية متكاملة",
+        "en": "Comprehensive surgical care"
+      },
+      "eyebrow": {
+        "ar": "تعريف",
+        "en": "Introduction"
+      }
+    },
+    "home.stats": [
+      {
+        "icon": "graduation",
+        "label": {
+          "ar": "سنوات الممارسة",
+          "en": "Years in practice"
+        },
+        "value": 10,
+        "sample": true,
+        "suffix": "+"
+      },
+      {
+        "icon": "activity",
+        "label": {
+          "ar": "إجراء جراحي",
+          "en": "Procedures performed"
+        },
+        "value": 500,
+        "sample": true,
+        "suffix": "+"
+      },
+      {
+        "icon": "handshake",
+        "label": {
+          "ar": "رضا المرضى",
+          "en": "Patient satisfaction"
+        },
+        "value": 95,
+        "sample": true,
+        "suffix": "%"
+      },
+      {
+        "icon": "shieldPlus",
+        "label": {
+          "ar": "تواصل متاح",
+          "en": "Clinic availability"
+        },
+        "value": 24,
+        "sample": true,
+        "suffix": "/7"
+      }
+    ],
+    "pages.home": {
+      "hero": {
+        "lead": {
+          "ar": "يقدم د. عبدالله القصبي رعاية طبية متخصصة في الجراحة العامة وجراحات المناظير والسمنة، من خلال تقنيات جراحية حديثة وخطط علاجية تناسب احتياجات كل مريض، مع الاهتمام بالأمان وجودة النتائج وسرعة التعافي.",
+          "en": "Dr. Abdullah Al Qasabi provides specialized medical care in general, laparoscopic, and bariatric surgery, combining modern surgical techniques with personalized treatment plans focused on patient safety, quality outcomes, and faster recovery."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "stethoscope",
+              "text": {
+                "ar": "الجراحة العامة",
+                "en": "General surgery"
+              }
+            },
+            {
+              "icon": "scale",
+              "text": {
+                "ar": "جراحات السمنة",
+                "en": "Bariatric surgery"
+              }
+            },
+            {
+              "icon": "scan",
+              "text": {
+                "ar": "تقنيات المناظير",
+                "en": "Laparoscopic techniques"
+              }
+            }
+          ],
+          "label": {
+            "ar": "مجالات الرعاية",
+            "en": "Areas of care"
+          }
+        },
+        "image": "heroHome",
+        "title": [
+          {
+            "ar": "رعاية جراحية متخصصة من دقة التشخيص",
+            "en": "Specialized Surgical Care, from Accurate "
+          },
+          {
+            "ar": " إلى رحلة التعافي",
+            "en": "Diagnosis to Recovery"
+          }
+        ],
+        "eyebrow": {
+          "ar": "خبرة جراحية",
+          "en": "Surgical Expertise"
+        },
+        "primary": {
+          "label": {
+            "ar": "احجز استشارة",
+            "en": "Book a consultation"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "label": {
+            "ar": "تعرّف على الخدمات",
+            "en": "Explore services"
+          },
+          "target": "services"
+        },
+        "secondaryIcon": "stethoscope"
+      },
+      "meta": {
+        "title": {
+          "ar": "| الجراحة العامة وجراحات السمنة",
+          "en": "Dr. Abdullah Elkasaby | General & Bariatric Surgery"
+        },
+        "description": {
+          "ar": "الجراحة العامة وجراحات السمنة مع د. عبدالله القصبي: تقييم دقيق وشرح واضح لكل خيار ومتابعة منظّمة بعد العلاج.",
+          "en": "General and bariatric surgery with Dr. Abdullah Elkasaby: careful assessment, clear explanation of every option and structured follow-up care."
+        }
+      }
+    },
+    "pages.about": {
+      "hero": {
+        "lead": {
+          "ar": "تبدأ الرعاية الجراحية الجيدة قبل غرفة العمليات بوقت طويل؛ بالإصغاء والتقييم الدقيق والإرشاد الصادق حول كل الخيارات.",
+          "en": "Good surgical care begins long before the operating room — with listening, a careful assessment and honest guidance about every option."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "stethoscope",
+              "text": {
+                "ar": "الجراحة العامة",
+                "en": "General surgery"
+              }
+            },
+            {
+              "icon": "scale",
+              "text": {
+                "ar": "جراحات السمنة",
+                "en": "Bariatric surgery"
+              }
+            }
+          ],
+          "label": {
+            "ar": "مجال الممارسة",
+            "en": "Practice"
+          }
+        },
+        "image": "heroAbout",
+        "title": [
+          {
+            "ar": "فرح",
+            "en": "Dr. Abdullah Elkasaby"
+          },
+          {
+            "ar": "جراحة محورها الإنسان",
+            "en": "Surgery with a human focus"
+          }
+        ],
+        "eyebrow": {
+          "ar": "عن الطبيب",
+          "en": "About the doctor"
+        },
+        "primary": {
+          "label": {
+            "ar": "احجز استشارة",
+            "en": "Book a consultation"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "label": {
+            "ar": "عرض الخدمات",
+            "en": "View services"
+          },
+          "target": "services"
+        },
+        "secondaryIcon": "stethoscope"
+      },
+      "meta": {
+        "title": {
+          "ar": "عن الطبيب",
+          "en": "About the Doctor"
+        },
+        "description": {
+          "ar": "تعرّف على د. عبدالله القصبي — الجراحة العامة وجراحات السمنة بنهج يقوم على الإصغاء والتقييم الشامل والإرشاد الصادق.",
+          "en": "Meet Dr. Abdullah Elkasaby — general and bariatric surgery with an approach built on listening, thorough assessment and honest guidance."
+        }
+      }
+    },
+    "settings.ui": {
+      "menu": {
+        "ar": "القائمة",
+        "en": "Menu"
+      },
+      "next": {
+        "ar": "التالي",
+        "en": "Next"
+      },
+      "after": {
+        "ar": "بعد",
+        "en": "After"
+      },
+      "close": {
+        "ar": "إغلاق",
+        "en": "Close"
+      },
+      "phone": {
+        "ar": "الهاتف",
+        "en": "Phone"
+      },
+      "before": {
+        "ar": "قبل",
+        "en": "Before"
+      },
+      "sample": {
+        "ar": "نموذج",
+        "en": "Sample"
+      },
+      "emailUs": {
+        "ar": "أرسل بريدًا إلكترونيًا",
+        "en": "Send an email"
+      },
+      "minRead": {
+        "ar": "دقائق قراءة",
+        "en": "min read"
+      },
+      "followUs": {
+        "ar": "تابعنا",
+        "en": "Follow"
+      },
+      "homeLink": {
+        "ar": "د. عبدالله القصبي — الصفحة الرئيسية",
+        "en": "Dr. Abdullah Elkasaby — home"
+      },
+      "openMenu": {
+        "ar": "فتح القائمة",
+        "en": "Open menu"
+      },
+      "previous": {
+        "ar": "السابق",
+        "en": "Previous"
+      },
+      "readMore": {
+        "ar": "اقرأ المزيد",
+        "en": "Read more"
+      },
+      "bookShort": {
+        "ar": "احجز",
+        "en": "Book"
+      },
+      "closeMenu": {
+        "ar": "إغلاق القائمة",
+        "en": "Close menu"
+      },
+      "learnMore": {
+        "ar": "اعرف المزيد",
+        "en": "Learn more"
+      },
+      "breadcrumb": {
+        "ar": "مسار التنقل",
+        "en": "Breadcrumb"
+      },
+      "callClinic": {
+        "ar": "اتصل بالعيادة",
+        "en": "Call the clinic"
+      },
+      "comingSoon": {
+        "ar": "قريبًا",
+        "en": "Coming soon"
+      },
+      "whatsappUs": {
+        "ar": "راسلنا عبر واتساب",
+        "en": "Message on WhatsApp"
+      },
+      "contactPage": {
+        "ar": "بيانات التواصل",
+        "en": "Contact details"
+      },
+      "placeholder": {
+        "ar": "عنصر مؤقت",
+        "en": "Placeholder"
+      },
+      "readArticle": {
+        "ar": "اقرأ المقال",
+        "en": "Read article"
+      },
+      "opensInNewTab": {
+        "ar": "يفتح في نافذة جديدة",
+        "en": "opens in a new tab"
+      },
+      "sampleContent": {
+        "ar": "تصميم نموذجي — سيُضاف المحتوى الحقيقي",
+        "en": "Sample layout — real content to be added"
+      },
+      "skipToContent": {
+        "ar": "انتقل إلى المحتوى الرئيسي",
+        "en": "Skip to main content"
+      },
+      "linkComingSoon": {
+        "ar": "الرابط قريبًا",
+        "en": "link coming soon"
+      },
+      "mainNavigation": {
+        "ar": "التنقل الرئيسي",
+        "en": "Main navigation"
+      },
+      "socialProfiles": {
+        "ar": "حسابات التواصل الاجتماعي",
+        "en": "Social media profiles"
+      },
+      "switchLanguage": {
+        "ar": "English",
+        "en": "العربية"
+      },
+      "floatingContact": {
+        "ar": "تواصل مع العيادة",
+        "en": "Contact the clinic"
+      },
+      "phoneComingSoon": {
+        "ar": "الرقم قريبًا",
+        "en": "Number coming soon"
+      },
+      "bookConsultation": {
+        "ar": "احجز استشارة",
+        "en": "Book a consultation"
+      },
+      "medicalDisclaimer": {
+        "ar": "المعلومات في هذا الموقع عامة وتثقيفية، ولا تُغني عن الاستشارة الطبية الشخصية.",
+        "en": "The information on this website is general and educational. It does not replace a personal medical consultation."
+      },
+      "switchLanguageLabel": {
+        "ar": "التبديل إلى الإنجليزية",
+        "en": "Switch to Arabic"
+      }
+    },
+    "home.journey": {
+      "lead": {
+        "ar": "تسلسل واضح ومتأنٍّ، لتعرف دائمًا ما الخطوة التالية.",
+        "en": "A clear, unhurried sequence — so you always know what comes next."
+      },
+      "title": {
+        "ar": "رعايتك خطوة بخطوة",
+        "en": "Your care, step by step"
+      },
+      "eyebrow": {
+        "ar": "رحلة المريض",
+        "en": "Patient journey"
+      }
+    },
+    "home.results": {
+      "cta": {
+        "ar": "افتح المعرض",
+        "en": "Open the gallery"
+      },
+      "lead": {
+        "ar": "اسحب الفاصل للمقارنة. تُنشر صور المرضى فقط بموافقة كتابية ودون أي بيانات تكشف هويتهم.",
+        "en": "Drag the divider to compare. Patient photographs are published only with written consent and without identifying details."
+      },
+      "title": {
+        "ar": "رحلات تقدّم تُعرض بموافقة أصحابها",
+        "en": "Progress, shared with consent"
+      },
+      "points": [
+        {
+          "ar": "موافقة كتابية من المريض لكل صورة",
+          "en": "Written patient consent for every photograph"
+        },
+        {
+          "ar": "دون وجوه أو أسماء أو علامات مميزة",
+          "en": "No faces, names or identifying marks"
+        },
+        {
+          "ar": "صور غير معدّلة بنفس الوضعية والإضاءة",
+          "en": "Unretouched pairs, matched in pose and light"
+        },
+        {
+          "ar": "النتائج تختلف دائمًا من شخص لآخر",
+          "en": "Individual results always vary"
+        }
+      ],
+      "eyebrow": {
+        "ar": "قبل وبعد",
+        "en": "Before & After"
+      },
+      "asideText": {
+        "ar": "اسحب الفاصل للمقارنة. تُظهر الصور رحلة شخص واحد، أما استشارتك فتوضح ما هو واقعي بالنسبة لك.",
+        "en": "Drag the divider to compare. Photographs show one person's journey; your consultation explains what is realistic for you."
+      },
+      "asideTitle": {
+        "ar": "قارن ثم اسأل",
+        "en": "Compare, then ask"
+      },
+      "panelTitle": {
+        "ar": "كيف تُعرض النتائج",
+        "en": "How results are shared"
+      }
+    },
+    "home.reviews": {
+      "cta": {
+        "ar": "الآراء والأسئلة",
+        "en": "Reviews & questions"
+      },
+      "lead": {
+        "ar": "آراء موثّقة تُنشر بإذن أصحابها.",
+        "en": "Verified feedback, published with permission."
+      },
+      "title": {
+        "ar": "بكلمات المرضى أنفسهم",
+        "en": "In patients' own words"
+      },
+      "eyebrow": {
+        "ar": "آراء المرضى",
+        "en": "Patient reviews"
+      }
+    },
+    "pages.videos": {
+      "hero": {
+        "lead": {
+          "ar": "فيديوهات تثقيفية قصيرة عن الجراحة وعلاج السمنة والتعافي، لتصل إلى استشارتك وأنت على دراية كاملة.",
+          "en": "Short educational videos on surgery, weight-management treatment and recovery — made to help you arrive at your consultation informed."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "play",
+              "text": {
+                "ar": "شرح قصير وواضح",
+                "en": "Short, clear explanations"
+              }
+            },
+            {
+              "icon": "book",
+              "text": {
+                "ar": "قبل الجراحة وبعدها",
+                "en": "Before and after surgery"
+              }
+            }
+          ],
+          "label": {
+            "ar": "تثقيف المرضى",
+            "en": "Patient education"
+          }
+        },
+        "image": "heroVideos",
+        "title": [
+          {
+            "ar": "شاهد وتعلّم",
+            "en": "Watch, learn,"
+          },
+          {
+            "ar": "واستعد بثقة",
+            "en": "and feel prepared"
+          }
+        ],
+        "eyebrow": {
+          "ar": "مكتبة الفيديو",
+          "en": "Video library"
+        },
+        "primary": {
+          "label": {
+            "ar": "احجز استشارة",
+            "en": "Book a consultation"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "label": {
+            "ar": "اقرأ المقالات",
+            "en": "Read the articles"
+          },
+          "target": "articles"
+        },
+        "secondaryIcon": "book"
+      },
+      "meta": {
+        "title": {
+          "ar": "فيديوهات توعوية",
+          "en": "Educational Videos"
+        },
+        "description": {
+          "ar": "فيديوهات توعوية قصيرة عن جراحات السمنة والجراحة العامة والاستعداد للاستشارة والتعافي بعد العملية.",
+          "en": "Short educational videos about bariatric surgery, general surgery, preparing for a consultation and recovering after an operation."
+        }
+      }
+    },
+    "settings.nav": {
+      "home": {
+        "ar": "الرئيسية",
+        "en": "Home"
+      },
+      "about": {
+        "ar": "عن الطبيب",
+        "en": "About"
+      },
+      "videos": {
+        "ar": "الفيديوهات",
+        "en": "Videos"
+      },
+      "contact": {
+        "ar": "تواصل معنا",
+        "en": "Contact"
+      },
+      "results": {
+        "ar": "قبل وبعد",
+        "en": "Before & After"
+      },
+      "reviews": {
+        "ar": "الآراء والأسئلة",
+        "en": "Reviews & FAQ"
+      },
+      "articles": {
+        "ar": "المقالات",
+        "en": "Articles"
+      },
+      "services": {
+        "ar": "الخدمات",
+        "en": "Services"
+      }
+    },
+    "home.articles": {
+      "cta": {
+        "ar": "كل المقالات",
+        "en": "All articles"
+      },
+      "lead": {
+        "ar": "أدلة واضحة ومكتوبة بعناية لتساعدك على فهم خياراتك.",
+        "en": "Clear, carefully written guides to help you understand your options."
+      },
+      "title": {
+        "ar": "اقرأ قبل أن تقرّر",
+        "en": "Read before you decide"
+      },
+      "eyebrow": {
+        "ar": "أحدث المقالات",
+        "en": "Latest articles"
+      }
+    },
+    "home.services": {
+      "cta": {
+        "ar": "عرض كل الخدمات",
+        "en": "View all services"
+      },
+      "lead": {
+        "ar": "نظرة أقرب على العلاجات الأكثر نقاشًا في الاستشارة: ما الذي تتضمنه ولمن قد تكون مناسبة.",
+        "en": "A closer look at the treatments most often discussed in consultation — what they involve and who they may suit."
+      },
+      "title": {
+        "ar": "إجراءات تُشرح قبل التخطيط لها",
+        "en": "Procedures, explained before they are planned"
+      },
+      "eyebrow": {
+        "ar": "الخدمات الجراحية",
+        "en": "Surgical services"
+      }
+    },
+    "pages.contact": {
+      "hero": {
+        "lead": {
+          "ar": "تواصل مع العيادة لترتيب استشارة أو للاستفسار عن إجراء جراحي أو لإرسال تقاريرك السابقة قبل الزيارة.",
+          "en": "Reach the clinic to arrange a consultation, ask about a procedure or share previous reports before your visit."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "phone",
+              "text": {
+                "ar": "الهاتف",
+                "en": "Phone"
+              }
+            },
+            {
+              "icon": "message",
+              "text": {
+                "ar": "واتساب",
+                "en": "WhatsApp"
+              }
+            }
+          ],
+          "label": {
+            "ar": "تواصل عبر",
+            "en": "Reach us by"
+          }
+        },
+        "image": "heroContact",
+        "title": [
+          {
+            "ar": "كل رحلة علاج",
+            "en": "Every treatment journey"
+          },
+          {
+            "ar": "تبدأ بمحادثة",
+            "en": "starts with a conversation"
+          }
+        ],
+        "eyebrow": {
+          "ar": "تواصل مع العيادة",
+          "en": "Contact the clinic"
+        },
+        "primary": {
+          "label": {
+            "ar": "احجز استشارة",
+            "en": "Book a consultation"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "hash": "prepare",
+          "label": {
+            "ar": "قبل زيارتك",
+            "en": "Before you visit"
+          },
+          "target": "contact"
+        },
+        "secondaryIcon": "clipboardList"
+      },
+      "meta": {
+        "title": {
+          "ar": "تواصل مع العيادة",
+          "en": "Contact the Clinic"
+        },
+        "description": {
+          "ar": "تواصل مع عيادة د. عبدالله القصبي لترتيب استشارة في الجراحة العامة أو جراحات السمنة.",
+          "en": "Contact Dr. Abdullah Elkasaby's clinic to arrange a consultation for general or bariatric surgery."
+        }
+      }
+    },
+    "pages.results": {
+      "hero": {
+        "lead": {
+          "ar": "تُعرض صور المرضى هنا فقط بموافقة كتابية ودون أي بيانات تكشف هويتهم. لكل جسم طبيعته، وتختلف النتائج من شخص لآخر.",
+          "en": "Patient photographs appear here only with written consent and without identifying details. Every body is different, and individual results vary."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "shield",
+              "text": {
+                "ar": "موافقة كتابية من المريض",
+                "en": "Written patient consent"
+              }
+            },
+            {
+              "icon": "lock",
+              "text": {
+                "ar": "دون بيانات تكشف الهوية",
+                "en": "No identifying details"
+              }
+            }
+          ],
+          "label": {
+            "ar": "معاييرنا",
+            "en": "Our standard"
+          }
+        },
+        "image": "heroResults",
+        "title": [
+          {
+            "ar": "رحلات تقدّم",
+            "en": "Progress, shared"
+          },
+          {
+            "ar": "تُعرض بموافقة ومسؤولية",
+            "en": "with consent and care"
+          }
+        ],
+        "eyebrow": {
+          "ar": "قبل وبعد",
+          "en": "Before & After"
+        },
+        "primary": {
+          "label": {
+            "ar": "احجز استشارة",
+            "en": "Book a consultation"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "label": {
+            "ar": "اقرأ عن جراحات السمنة",
+            "en": "Read about bariatric surgery"
+          },
+          "target": "articles"
+        },
+        "secondaryIcon": "book"
+      },
+      "meta": {
+        "title": {
+          "ar": "قبل وبعد",
+          "en": "Before & After"
+        },
+        "description": {
+          "ar": "صور قبل وبعد تُنشر فقط بموافقة كتابية من المرضى. لكل مريض ظروفه، وتختلف النتائج من شخص لآخر.",
+          "en": "Before-and-after photographs shared only with written patient consent. Every patient is different and individual results vary."
+        }
+      }
+    },
+    "pages.reviews": {
+      "hero": {
+        "lead": {
+          "ar": "اطّلع على آراء المرضى واعثر على إجابات مباشرة عن الأسئلة الأكثر شيوعًا قبل الجراحة.",
+          "en": "Read feedback from patients and find straightforward answers to the questions people most often ask before surgery."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "quote",
+              "text": {
+                "ar": "آراء المرضى",
+                "en": "Patient feedback"
+              }
+            },
+            {
+              "icon": "help",
+              "text": {
+                "ar": "الأسئلة الشائعة",
+                "en": "Common questions"
+              }
+            }
+          ],
+          "label": {
+            "ar": "في هذه الصفحة",
+            "en": "On this page"
+          }
+        },
+        "image": "heroReviews",
+        "title": [
+          {
+            "ar": "أصوات المرضى",
+            "en": "Patient voices"
+          },
+          {
+            "ar": "وإجابات واضحة",
+            "en": "and clear answers"
+          }
+        ],
+        "eyebrow": {
+          "ar": "الآراء والأسئلة",
+          "en": "Reviews & questions"
+        },
+        "primary": {
+          "label": {
+            "ar": "اطرح سؤالك",
+            "en": "Ask your question"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "hash": "faq",
+          "label": {
+            "ar": "انتقل إلى الأسئلة",
+            "en": "Jump to questions"
+          },
+          "target": "reviews"
+        },
+        "secondaryIcon": "help"
+      },
+      "meta": {
+        "title": {
+          "ar": "آراء المرضى والأسئلة الشائعة",
+          "en": "Patient Reviews & Questions"
+        },
+        "description": {
+          "ar": "آراء المرضى وإجابات واضحة عن الأسئلة الشائعة حول الاستشارة الجراحية وجراحات السمنة والاستعداد للعملية والتعافي.",
+          "en": "Patient feedback and clear answers to common questions about surgical consultations, bariatric surgery, preparation and recovery."
+        }
+      }
+    },
+    "services.note": {
+      "ar": "تصف الإجراءات السابقة مجالات الممارسة، ويُؤكَّد توفّر الإجراء المناسب لحالتك ومدى ملاءمته لك خلال الاستشارة.",
+      "en": "The procedures above describe areas of practice. Whether a procedure is offered for your situation — and whether it is suitable for you — is confirmed during your consultation."
+    },
+    "about.portrait": {
+      "alt": {
+        "ar": "صورة د. عبدالله القصبي",
+        "en": "Portrait of Dr. Abdullah Elkasaby"
+      },
+      "src": null,
+      "width": 1200,
+      "height": 1500
+    },
+    "pages.articles": {
+      "hero": {
+        "lead": {
+          "ar": "أدلة واضحة ومكتوبة بعناية عن العلاج الجراحي وجراحات السمنة والتعافي؛ معلومات عامة تدعم الاستشارة الشخصية ولا تحلّ محلها.",
+          "en": "Clear, carefully written guides to surgical treatment, weight-management surgery and recovery — general information to support, not replace, a personal consultation."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "scale",
+              "text": {
+                "ar": "جراحات السمنة",
+                "en": "Weight-management surgery"
+              }
+            },
+            {
+              "icon": "heart",
+              "text": {
+                "ar": "الاستعداد والتعافي",
+                "en": "Preparation & recovery"
+              }
+            }
+          ],
+          "label": {
+            "ar": "الموضوعات",
+            "en": "Topics"
+          }
+        },
+        "image": "heroArticles",
+        "title": [
+          {
+            "ar": "مقالات تساعدك",
+            "en": "Articles that help you"
+          },
+          {
+            "ar": "على فهم خياراتك",
+            "en": "understand your options"
+          }
+        ],
+        "eyebrow": {
+          "ar": "التثقيف الصحي",
+          "en": "Patient education"
+        },
+        "primary": {
+          "label": {
+            "ar": "احجز استشارة",
+            "en": "Book a consultation"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "hash": "faq",
+          "label": {
+            "ar": "الأسئلة الشائعة",
+            "en": "Common questions"
+          },
+          "target": "reviews"
+        },
+        "secondaryIcon": "help"
+      },
+      "meta": {
+        "title": {
+          "ar": "المقالات والتثقيف الصحي",
+          "en": "Articles & Patient Education"
+        },
+        "description": {
+          "ar": "مقالات تثقيفية عن جراحات السمنة وجراحات المناظير والاستعداد للاستشارة والتعافي الجيد بعد العملية.",
+          "en": "Educational articles on bariatric surgery, laparoscopic surgery, preparing for a consultation and recovering well after an operation."
+        }
+      }
+    },
+    "pages.services": {
+      "hero": {
+        "lead": {
+          "ar": "من جراحات السمنة إلى العمليات العامة الشائعة وجراحات المناظير، يبدأ كل علاج بتقييم صادق لمدى ملاءمة الجراحة لك.",
+          "en": "From weight-management surgery to common general and laparoscopic procedures, every treatment begins with an honest assessment of whether surgery is right for you."
+        },
+        "badge": {
+          "items": [
+            {
+              "icon": "scale",
+              "text": {
+                "ar": "السمنة وإدارة الوزن",
+                "en": "Bariatric & weight management"
+              }
+            },
+            {
+              "icon": "scan",
+              "text": {
+                "ar": "الجراحة العامة والمناظير",
+                "en": "General & laparoscopic"
+              }
+            }
+          ],
+          "label": {
+            "ar": "مجالان للرعاية",
+            "en": "Two areas of care"
+          }
+        },
+        "image": "heroServices",
+        "title": [
+          {
+            "ar": "خدمات جراحية",
+            "en": "Surgical care,"
+          },
+          {
+            "ar": "مخطّطة حول احتياجك",
+            "en": "planned around you"
+          }
+        ],
+        "eyebrow": {
+          "ar": "الخدمات الجراحية",
+          "en": "Surgical services"
+        },
+        "primary": {
+          "label": {
+            "ar": "احجز استشارة",
+            "en": "Book a consultation"
+          },
+          "target": "booking"
+        },
+        "secondary": {
+          "hash": "approach",
+          "label": {
+            "ar": "كيف تسير الرعاية",
+            "en": "How care works"
+          },
+          "target": "services"
+        },
+        "secondaryIcon": "route"
+      },
+      "meta": {
+        "title": {
+          "ar": "الخدمات ",
+          "en": "Surgical Services"
+        },
+        "description": {
+          "ar": "جراحات السمنة وتكميم المعدة وجراحات المرارة والفتق بالمنظار والجراحة العامة للبطن — بشرح واضح وتقييم فردي لمدى الملاءمة.",
+          "en": "Bariatric surgery, sleeve gastrectomy, laparoscopic gallbladder and hernia surgery and general abdominal surgery — explained clearly, with suitability assessed individually."
+        }
+      }
+    },
+    "videos.library": {
+      "title": {
+        "ar": "فيديوهات تثقيفية",
+        "en": "Educational videos"
+      },
+      "subtitle": {
+        "ar": "شروحات قصيرة تساعدك على فهم خياراتك والاستعداد لاستشارتك.",
+        "en": "Short explanations to help you understand your options and prepare for your consultation."
+      },
+      "emptyTitle": {
+        "ar": "موضوعات قادمة",
+        "en": "Upcoming topics"
+      },
+      "emptySubtitle": {
+        "ar": "هذه هي الموضوعات المخطّط لها؛ ستُنشر الفيديوهات هنا فور جاهزيتها.",
+        "en": "These are the topics being prepared — videos will be published here as soon as they are ready."
+      }
+    },
+    "about.biography": {
+      "image": "consultation",
+      "title": {
+        "ar": "الجراحة الدقيقة تبدأ بالإصغاء الدقيق",
+        "en": "Careful surgery begins with careful listening"
+      },
+      "caption": {
+        "ar": "الإصغاء قبل التوصية",
+        "en": "Listening before recommending"
+      },
+      "eyebrow": {
+        "ar": "تعرّف على الطبيب",
+        "en": "Meet the doctor"
+      },
+      "paragraphs": [
+        {
+          "ar": "يعمل د. عبدالله القصبي في مجال الجراحة العامة وجراحات السمنة، مستخدمًا تقنيات المناظير طفيفة التوغل حين تكون مناسبة للحالة.",
+          "en": "Dr. Abdullah Elkasaby works in general surgery and bariatric (weight-management) surgery, using minimally invasive laparoscopic techniques where they are suitable."
+        },
+        {
+          "ar": "يأتي المرضى باحتياجات مختلفة تمامًا؛ من ألم المرارة أو الفتق إلى رحلة طويلة مع الوزن. وفي كل حالة يبقى الهدف واحدًا: تقييم دقيق، وشرح صادق للخيارات، وخطة تناسب الشخص، تتبعها رعاية حريصة بعد العلاج.",
+          "en": "Patients arrive with very different needs — a painful gallbladder, a hernia, or a long struggle with weight. In every case the aim is the same: a careful assessment, an honest explanation of the options and a plan that fits the person, followed by attentive aftercare."
+        }
+      ]
+    },
+    "global.finalCta": {
+      "text": {
+        "ar": "احجز استشارة لمناقشة أعراضك وأهدافك، ومعرفة ما إذا كانت الجراحة هي الخطوة المناسبة لك.",
+        "en": "Book a consultation to discuss your symptoms, your goals and whether surgery is the right step for you."
+      },
+      "title": {
+        "ar": "هل أنت مستعد للحديث عن خياراتك؟",
+        "en": "Ready to talk about your options?"
+      },
+      "eyebrow": {
+        "ar": "اتخذ الخطوة الأولى",
+        "en": "Take the first step"
+      }
+    },
+    "results.gallery": {
+      "ar": "تختلف النتائج من مريض لآخر وتعتمد على عوامل عديدة، منها الحالة الصحية قبل الجراحة والالتزام بالمتابعة ونمط الحياة. ولا تضمن هذه الصور الحصول على نتيجة مماثلة. وتُنشر الصور فقط بموافقة كتابية من المريض.",
+      "en": "Results differ from patient to patient and depend on many factors, including health before surgery, adherence to follow-up and lifestyle. These images do not guarantee a similar result. Photographs are published only with the patient's written consent."
+    },
+    "settings.footer": {
+      "intro": {
+        "ar": "الجراحة العامة وجراحات السمنة مع تركيز على التقييم الدقيق والإرشاد الصادق والمتابعة المستمرة بعد العملية.",
+        "en": "General and bariatric surgery with a focus on careful assessment, honest guidance and follow-up that continues after the operation."
+      },
+      "rights": {
+        "ar": "جميع الحقوق محفوظة.",
+        "en": "All rights reserved."
+      },
+      "pagesTitle": {
+        "ar": "الصفحات",
+        "en": "Pages"
+      },
+      "contactTitle": {
+        "ar": "التواصل",
+        "en": "Contact"
+      },
+      "servicesTitle": {
+        "ar": "الخدمات",
+        "en": "Services"
+      },
+      "addressComingSoon": {
+        "ar": "سيُعلن عن عنوان العيادة قريبًا.",
+        "en": "Clinic address will be published soon."
+      }
+    },
+    "home.specialties": {
+      "lead": {
+        "ar": "خبرة مركّزة في الجراحة العامة وجراحات السمنة، مع الأساليب طفيفة التوغل حيثما كان ذلك مناسبًا.",
+        "en": "Focused expertise across general surgery and weight-management surgery, with minimally invasive approaches where appropriate."
+      },
+      "title": {
+        "ar": "مجالات الرعاية الجراحية",
+        "en": "Areas of surgical care"
+      },
+      "eyebrow": {
+        "ar": "التخصصات الرئيسية",
+        "en": "Key specialties"
+      }
+    },
+    "services.journey": [
+      {
+        "icon": "messages",
+        "text": {
+          "ar": "حوار مركّز حول أعراضك وتاريخك المرضي وأهدافك ومخاوفك.",
+          "en": "A focused conversation about your symptoms, history, goals and concerns."
+        },
+        "title": {
+          "ar": "الاستشارة الأولى",
+          "en": "Initial consultation"
+        }
+      },
+      {
+        "icon": "clipboardList",
+        "text": {
+          "ar": "فحص سريري، مع تحاليل أو أشعة عند الحاجة، لتكوين صورة متكاملة.",
+          "en": "Examination and, where needed, tests or imaging to build a complete picture."
+        },
+        "title": {
+          "ar": "التقييم الطبي",
+          "en": "Medical assessment"
+        }
+      },
+      {
+        "icon": "route",
+        "text": {
+          "ar": "شرح الخيارات المتاحة، بما فيها غير الجراحية، مع فوائدها ومخاطرها وطريقة الاستعداد لها.",
+          "en": "Options are explained — including non-surgical ones — with their benefits, risks and preparation."
+        },
+        "title": {
+          "ar": "خطة علاج مخصّصة",
+          "en": "Personalised treatment plan"
+        }
+      },
+      {
+        "icon": "heart",
+        "text": {
+          "ar": "إذا تقرّر إجراء الجراحة، يتم تجهيزك مسبقًا وإرشادك خلال مرحلة التعافي.",
+          "en": "If surgery is chosen, you are prepared beforehand and guided through recovery afterwards."
+        },
+        "title": {
+          "ar": "الإجراء والتعافي",
+          "en": "Procedure & recovery"
+        }
+      },
+      {
+        "icon": "calendar",
+        "text": {
+          "ar": "زيارات متابعة مجدولة لمراقبة التعافي ودعم صحتك على المدى الطويل.",
+          "en": "Scheduled reviews to monitor healing and support your long-term health."
+        },
+        "title": {
+          "ar": "المتابعة",
+          "en": "Follow-up care"
+        }
+      }
+    ],
+    "settings.contact": {
+      "email": "REPLACE_WITH_REAL_EMAIL",
+      "hours": null,
+      "phone": "REPLACE_WITH_REAL_PHONE",
+      "address": {
+        "ar": "REPLACE_WITH_CLINIC_ADDRESS",
+        "en": "REPLACE_WITH_CLINIC_ADDRESS"
+      },
+      "mapLink": "REPLACE_WITH_MAP_LINK",
+      "whatsapp": "REPLACE_WITH_REAL_WHATSAPP",
+      "mapEmbedUrl": "REPLACE_WITH_MAP_EMBED_URL",
+      "whatsappMessage": {
+        "ar": "مرحبًا، أرغب في حجز استشارة مع د. عبدالله القصبي.",
+        "en": "Hello, I would like to book a consultation with Dr. Abdullah Elkasaby."
+      }
+    },
+    "settings.general": {
+      "showSampleContent": true
+    },
+    "settings.socials": [
+      {
+        "url": "REPLACE_WITH_REAL_SOCIAL_URL",
+        "label": "Facebook",
+        "platform": "facebook"
+      },
+      {
+        "url": "REPLACE_WITH_REAL_SOCIAL_URL",
+        "label": "Instagram",
+        "platform": "instagram"
+      },
+      {
+        "url": "REPLACE_WITH_REAL_SOCIAL_URL",
+        "label": "YouTube",
+        "platform": "youtube"
+      },
+      {
+        "url": "REPLACE_WITH_REAL_SOCIAL_URL",
+        "label": "TikTok",
+        "platform": "tiktok"
+      }
+    ],
+    "home.expectations": {
+      "lead": {
+        "ar": "مبادئ تحكم كل استشارة وكل عملية وكل زيارة متابعة.",
+        "en": "Principles that shape every consultation, every operation and every follow-up visit."
+      },
+      "image": "operatingRoomBright",
+      "title": {
+        "ar": "ما الذي يمكنك توقّعه",
+        "en": "What you can expect"
+      },
+      "caption": {
+        "ar": "السلامة أولًا",
+        "en": "Safety first"
+      },
+      "eyebrow": {
+        "ar": "لماذا يختار المرضى هذا النهج",
+        "en": "Why patients choose this approach"
+      }
+    },
+    "services.approach": {
+      "title": {
+        "ar": "نهج مدروس في الجراحة",
+        "en": "A considered approach to surgery"
+      },
+      "eyebrow": {
+        "ar": "فلسفة الرعاية",
+        "en": "Philosophy of care"
+      },
+      "paragraphs": [
+        {
+          "ar": "الجراحة جزء من خطة علاجية أشمل. ويأتي القرار الصحيح من فهم الإنسان بكامله: تاريخه الصحي وحياته اليومية وتوقعاته ومخاوفه، ومن تخصيص الوقت لشرح كل خيار بصدق.",
+          "en": "Surgery is one part of a wider plan. The right decision comes from understanding the whole person — medical history, daily life, expectations and concerns — and from taking the time to explain each option honestly."
+        },
+        {
+          "ar": "لهذا تتسع الاستشارة للأسئلة، وتبقى الخيارات غير الجراحية جزءًا من النقاش دائمًا، وتستمر الرعاية لما بعد العملية بوقت طويل.",
+          "en": "That is why consultations make room for questions, why non-surgical options are always part of the conversation, and why care continues well after the operation."
+        }
+      ],
+      "principles": [
+        {
+          "icon": "messages",
+          "title": {
+            "ar": "الإصغاء أولًا",
+            "en": "Listen first"
+          }
+        },
+        {
+          "icon": "idea",
+          "title": {
+            "ar": "الشرح بصدق",
+            "en": "Explain honestly"
+          }
+        },
+        {
+          "icon": "handshake",
+          "title": {
+            "ar": "المتابعة حتى النهاية",
+            "en": "Follow through"
+          }
+        }
+      ]
+    },
+    "services.expectations": [
+      {
+        "icon": "user",
+        "text": {
+          "ar": "تُبنى التوصيات على تاريخك المرضي وفحصك ونتائجك، لا على باقة علاجية موحّدة.",
+          "en": "Recommendations are based on your history, examination and results — never on a standard package."
+        },
+        "title": {
+          "ar": "تقييم فردي",
+          "en": "Individual assessment"
+        }
+      },
+      {
+        "icon": "messages",
+        "text": {
+          "ar": "شرح التشخيص والخيارات والمخاطر والتعافي بلغة بسيطة، مع وقت كافٍ لأسئلتك.",
+          "en": "Diagnosis, options, risks and recovery explained in plain language, with time for your questions."
+        },
+        "title": {
+          "ar": "تواصل واضح",
+          "en": "Clear communication"
+        }
+      },
+      {
+        "icon": "route",
+        "text": {
+          "ar": "لا يُوصى بالجراحة إلا عندما تكون الخيار الصحيح، مع مناقشة البدائل غير الجراحية دائمًا.",
+          "en": "Surgery is recommended only when it is the right option, and non-surgical paths are always discussed."
+        },
+        "title": {
+          "ar": "اختيار الإجراء المناسب",
+          "en": "Appropriate procedure selection"
+        }
+      },
+      {
+        "icon": "shieldPlus",
+        "text": {
+          "ar": "فحوصات ما قبل العملية وتعليمات استعداد واضحة تساعد على تقليل المخاطر التي يمكن تجنّبها.",
+          "en": "Pre-operative checks and clear preparation instructions help reduce avoidable risks."
+        },
+        "title": {
+          "ar": "السلامة والاستعداد",
+          "en": "Safety & preparation"
+        }
+      },
+      {
+        "icon": "calendar",
+        "text": {
+          "ar": "مراجعات مخطّطة بعد العلاج، مع إرشادات حول ما يجب ملاحظته ومتى يجب التواصل.",
+          "en": "Planned reviews after treatment, with guidance on what to watch for and when to get in touch."
+        },
+        "title": {
+          "ar": "متابعة منظّمة",
+          "en": "Structured follow-up"
+        }
+      }
+    ]
+  },
+  "catalogs": {
+    "serviceGroups": [
+      {
+        "slug": "bariatric",
+        "content": {
+          "icon": "scale",
+          "intro": {
+            "ar": "جراحة السمنة قرار مهم وطويل المدى؛ يبدأ بتقييم شامل ويستمر بمتابعة منظّمة لسنوات بعد العملية.",
+            "en": "Surgery for obesity is a significant, long-term decision. It starts with a full assessment and continues with structured follow-up for years afterwards."
+          },
+          "short": {
+            "ar": "جراحات السمنة",
+            "en": "Weight management"
+          },
+          "title": {
+            "ar": "جراحات السمنة وإدارة الوزن",
+            "en": "Bariatric & weight-management surgery"
+          }
+        }
+      },
+      {
+        "slug": "general",
+        "content": {
+          "icon": "stethoscope",
+          "intro": {
+            "ar": "تقييم دقيق لحالات البطن الشائعة، مع استخدام التقنيات طفيفة التوغل حين تكون الخيار الأنسب والأكثر أمانًا.",
+            "en": "Common abdominal conditions assessed carefully, with minimally invasive techniques used where they are the safer, more suitable choice."
+          },
+          "short": {
+            "ar": "الجراحة العامة",
+            "en": "General surgery"
+          },
+          "title": {
+            "ar": "الجراحة العامة وجراحات المناظير",
+            "en": "General & laparoscopic surgery"
+          }
+        }
+      },
+      {
+        "slug": "specialty3",
+        "content": {
+          "icon": "sparkles",
+          "image": "clinicalReview",
+          "intro": {
+            "ar": "الوصف يُضاف من د. عبدالله القصبي.",
+            "en": "Description to be added by Dr. Elkasaby."
+          },
+          "short": {
+            "ar": "تخصص جديد ١",
+            "en": "New specialty 1"
+          },
+          "title": {
+            "ar": "تخصص جديد ١ — يُحدَّد اسمه لاحقًا",
+            "en": "New specialty 1 — to be named"
+          }
+        }
+      },
+      {
+        "slug": "specialty4",
+        "content": {
+          "icon": "sparkles",
+          "image": "wellness",
+          "intro": {
+            "ar": "الوصف يُضاف من د. عبدالله القصبي.",
+            "en": "Description to be added by Dr. Elkasaby."
+          },
+          "short": {
+            "ar": "تخصص جديد ٢",
+            "en": "New specialty 2"
+          },
+          "title": {
+            "ar": "تخصص جديد ٢ — يُحدَّد اسمه لاحقًا",
+            "en": "New specialty 2 — to be named"
+          }
+        }
+      },
+      {
+        "slug": "specialty5",
+        "content": {
+          "icon": "sparkles",
+          "image": "consultation",
+          "intro": {
+            "ar": "الوصف يُضاف من د. عبدالله القصبي.",
+            "en": "Description to be added by Dr. Elkasaby."
+          },
+          "short": {
+            "ar": "تخصص جديد ٣",
+            "en": "New specialty 3"
+          },
+          "title": {
+            "ar": "تخصص جديد ٣ — يُحدَّد اسمه لاحقًا",
+            "en": "New specialty 3 — to be named"
+          }
+        }
+      }
+    ],
+    "services": [
+      {
+        "slug": "bariatric-surgery",
+        "parent": "bariatric",
+        "content": {
+          "body": {
+            "ar": "تُحدث جراحات السمنة تغييرًا في طريقة تعامل المعدة والجهاز الهضمي مع الطعام، مما قد يساعد على فقدان وزن ملحوظ وتحسّن بعض الأمراض المرتبطة بالسمنة. وهي ليست حلًا سريعًا؛ إذ تعتمد ملاءمتها على حالتك الصحية وتاريخك واستعدادك لتغييرات طويلة المدى في التغذية والمتابعة.",
+            "en": "Bariatric surgery changes how the stomach and digestive system handle food, which can support significant weight loss and improvement in some weight-related conditions. It is not a quick fix: suitability depends on your health, history and readiness for long-term changes in eating and follow-up."
+          },
+          "icon": "scale",
+          "slug": "bariatric-surgery",
+          "group": "bariatric",
+          "image": "activeLifestyle",
+          "title": {
+            "ar": "جراحات السمنة والتمثيل الغذائي",
+            "en": "Bariatric & Metabolic Surgery"
+          },
+          "points": [
+            {
+              "ar": "تقييم مفصّل لتاريخ الوزن والأمراض المرتبطة به",
+              "en": "Detailed assessment of weight history and related conditions"
+            },
+            {
+              "ar": "مناقشة الخيارات الجراحية وغير الجراحية",
+              "en": "Discussion of surgical and non-surgical options"
+            },
+            {
+              "ar": "الاستعداد والإرشاد الغذائي والمتابعة طويلة المدى",
+              "en": "Preparation, nutrition guidance and long-term follow-up"
+            }
+          ],
+          "summary": {
+            "ar": "جراحة لعلاج السمنة يُنظر فيها عندما لا تكفي الوسائل الأخرى، وحين تفوق الفوائد المتوقعة المخاطر المحتملة.",
+            "en": "Surgery for obesity, considered when other approaches have not been enough and the expected benefits outweigh the risks."
+          }
+        }
+      },
+      {
+        "slug": "sleeve-gastrectomy",
+        "parent": "bariatric",
+        "content": {
+          "body": {
+            "ar": "في عملية التكميم يُستأصل جزء كبير من المعدة لتبقى على شكل أنبوب ضيق، مما يحدّ من كمية الطعام ويؤثر في الهرمونات المرتبطة بالجوع. وككل عملية جراحية، لها مخاطرها، ويظل الالتزام بالعادات الغذائية والمتابعة مدى الحياة أمرًا أساسيًا.",
+            "en": "In a sleeve gastrectomy, a large portion of the stomach is removed, leaving a narrow, tube-shaped stomach. This limits portion size and affects hunger-related hormones. Like every operation it carries risks, and lifelong eating habits and follow-up remain essential."
+          },
+          "icon": "activity",
+          "slug": "sleeve-gastrectomy",
+          "group": "bariatric",
+          "image": "surgicalTeam",
+          "title": {
+            "ar": "تكميم المعدة",
+            "en": "Sleeve Gastrectomy"
+          },
+          "points": [
+            {
+              "ar": "تُجرى عادةً بالمنظار",
+              "en": "Usually performed laparoscopically"
+            },
+            {
+              "ar": "تدرّج غذائي منظّم بعد العملية",
+              "en": "Structured diet progression after surgery"
+            },
+            {
+              "ar": "متابعة منتظمة تشمل مراقبة الحالة الغذائية",
+              "en": "Regular follow-up, including nutritional monitoring"
+            }
+          ],
+          "summary": {
+            "ar": "إجراء بالمنظار لتصغير حجم المعدة، ويُعدّ من أكثر عمليات علاج السمنة شيوعًا.",
+            "en": "A laparoscopic procedure that reduces the size of the stomach — one of the most commonly performed weight-management operations."
+          }
+        }
+      },
+      {
+        "slug": "gastric-bypass",
+        "parent": "bariatric",
+        "content": {
+          "body": {
+            "ar": "يجمع تحويل المسار بين جيب معدي صغير وتغيير مسار الطعام داخل الأمعاء. وقد يُنظر فيه في حالات معيّنة، مثل وجود ارتجاع شديد أو بعض المشكلات الأيضية. وتُناقش ملاءمته ومقارنته بالخيارات الأخرى بشكل فردي.",
+            "en": "Gastric bypass combines a smaller stomach pouch with a change in the route food takes through the intestine. It may be considered in specific situations — for example alongside significant reflux or certain metabolic concerns. Whether it is suitable, and how it compares with other options, is discussed individually."
+          },
+          "icon": "route",
+          "slug": "gastric-bypass",
+          "group": "bariatric",
+          "image": "surgeonsOverhead",
+          "title": {
+            "ar": "تحويل مسار المعدة",
+            "en": "Gastric Bypass"
+          },
+          "points": [
+            {
+              "ar": "يُقيَّم لكل حالة على حدة",
+              "en": "Considered case by case"
+            },
+            {
+              "ar": "عادةً ما يلزم تناول مكمّلات الفيتامينات والمعادن على المدى الطويل",
+              "en": "Long-term vitamin and mineral supplements are usually needed"
+            },
+            {
+              "ar": "متابعة مدى الحياة",
+              "en": "Lifelong follow-up"
+            }
+          ],
+          "summary": {
+            "ar": "يُكوّن جيبًا صغيرًا من المعدة ويعيد توجيه جزء من الأمعاء الدقيقة، ويُناقش عندما يكون الخيار الأنسب.",
+            "en": "Creates a small stomach pouch and reroutes part of the small intestine; discussed when it is the more appropriate option."
+          }
+        }
+      },
+      {
+        "slug": "weight-management-assessment",
+        "parent": "bariatric",
+        "content": {
+          "body": {
+            "ar": "قبل التفكير في الجراحة، يشمل التقييم الشامل تاريخ الوزن والمحاولات السابقة والأمراض المصاحبة والأدوية، وقد يتضمن تحاليل دم أو فحوصات أخرى. وبعد أي إجراء، تتابع الزيارات الدورية التعافي والحالة الغذائية والتقدّم مع مرور الوقت.",
+            "en": "Before surgery is considered, a full assessment looks at weight history, previous attempts, medical conditions and medications, and may include blood tests or other investigations. After any procedure, follow-up visits monitor recovery, nutrition and progress over time."
+          },
+          "icon": "clipboard",
+          "slug": "weight-management-assessment",
+          "group": "bariatric",
+          "image": "clinicalReview",
+          "title": {
+            "ar": "تقييم السمنة والمتابعة",
+            "en": "Weight-Management Assessment & Follow-up"
+          },
+          "points": [
+            {
+              "ar": "التاريخ المرضي والفحص الطبي",
+              "en": "Medical history and examination"
+            },
+            {
+              "ar": "التحاليل واستشارة التخصصات الأخرى عند الحاجة",
+              "en": "Tests and input from other specialties where needed"
+            },
+            {
+              "ar": "متابعة مجدولة بعد العلاج",
+              "en": "Scheduled follow-up after treatment"
+            }
+          ],
+          "summary": {
+            "ar": "تقييم منظّم قبل اتخاذ أي قرار، ومتابعة مستمرة بعد العلاج.",
+            "en": "A structured evaluation before any decision is made, and continued follow-up after treatment."
+          }
+        }
+      },
+      {
+        "slug": "laparoscopic-surgery",
+        "parent": "general",
+        "content": {
+          "body": {
+            "ar": "تعتمد جراحة المناظير على كاميرا صغيرة وأدوات متخصصة تُدخل عبر فتحات صغيرة. وغالبًا ما ترتبط مقارنةً بالجراحة المفتوحة بألم أقل ومدة إقامة أقصر في المستشفى، لكنها لا تناسب كل المرضى أو كل الحالات، ويُحدَّد الأسلوب الأنسب بعد التقييم.",
+            "en": "Laparoscopic surgery uses a small camera and specialised instruments inserted through small incisions. Compared with open surgery it is often associated with less pain and a shorter hospital stay, but it is not suitable for every patient or every condition. The right approach is decided after assessment."
+          },
+          "icon": "focus",
+          "slug": "laparoscopic-surgery",
+          "group": "general",
+          "image": "operatingRoomTeam",
+          "title": {
+            "ar": "جراحة المناظير",
+            "en": "Laparoscopic Surgery"
+          },
+          "points": [
+            {
+              "ar": "فتحات جراحية أصغر",
+              "en": "Smaller incisions"
+            },
+            {
+              "ar": "غالبًا إقامة أقصر في المستشفى",
+              "en": "Often a shorter hospital stay"
+            },
+            {
+              "ar": "تبقى الجراحة المفتوحة خيارًا عندما تكون أكثر أمانًا",
+              "en": "Open surgery remains an option when it is safer"
+            }
+          ],
+          "summary": {
+            "ar": "جراحة عبر فتحات صغيرة باستخدام كاميرا وأدوات دقيقة، تُستخدم حين تكون مناسبة.",
+            "en": "Keyhole surgery through small incisions using a camera and fine instruments, used where it is suitable."
+          }
+        }
+      },
+      {
+        "slug": "gallbladder-surgery",
+        "parent": "general",
+        "content": {
+          "body": {
+            "ar": "حصوات المرارة شائعة ولا تحتاج دائمًا إلى علاج. وعندما تسبب ألمًا متكررًا أو مضاعفات، قد يُوصى باستئصال المرارة، وغالبًا ما يتم ذلك بالمنظار. وتوجّه الأعراض ونتائج الأشعة والحالة الصحية العامة هذا القرار.",
+            "en": "Gallstones are common and do not always need treatment. When they cause repeated pain or complications, removing the gallbladder — usually laparoscopically — may be recommended. Your symptoms, scan results and overall health guide that decision."
+          },
+          "icon": "droplet",
+          "slug": "gallbladder-surgery",
+          "group": "general",
+          "image": "operatingRoomBright",
+          "title": {
+            "ar": "جراحة المرارة",
+            "en": "Gallbladder Surgery"
+          },
+          "points": [
+            {
+              "ar": "مراجعة الأعراض ونتائج الموجات فوق الصوتية",
+              "en": "Review of symptoms and ultrasound findings"
+            },
+            {
+              "ar": "يُجرى عادةً بالمنظار",
+              "en": "Usually performed laparoscopically"
+            },
+            {
+              "ar": "إرشادات حول الغذاء والتعافي بعد العملية",
+              "en": "Guidance on diet and recovery afterwards"
+            }
+          ],
+          "summary": {
+            "ar": "تقييم أعراض حصوات المرارة واستئصال المرارة بالمنظار عندما يكون ذلك موصى به.",
+            "en": "Assessment of gallstone symptoms and laparoscopic removal of the gallbladder when it is recommended."
+          }
+        }
+      },
+      {
+        "slug": "hernia-repair",
+        "parent": "general",
+        "content": {
+          "body": {
+            "ar": "يحدث الفتق عندما تبرز أنسجة عبر منطقة ضعيفة في جدار البطن. ويُصلح كثير من حالات الفتق لتخفيف الأعراض وتقليل خطر المضاعفات، وغالبًا ما تُستخدم شبكة طبية لتقوية الإصلاح. ويعتمد الأسلوب على نوع الفتق وحجمه وحالتك الصحية العامة.",
+            "en": "A hernia occurs when tissue pushes through a weak area in the abdominal wall. Many hernias are repaired to relieve symptoms and reduce the risk of complications, often with a mesh to reinforce the repair. The technique depends on the hernia's type and size and on your general health."
+          },
+          "icon": "mesh",
+          "slug": "hernia-repair",
+          "group": "general",
+          "image": "wardBeds",
+          "title": {
+            "ar": "إصلاح الفتق",
+            "en": "Hernia Repair"
+          },
+          "points": [
+            {
+              "ar": "الفتق الإربي والسري والجراحي",
+              "en": "Inguinal, umbilical and incisional hernias"
+            },
+            {
+              "ar": "إصلاح بالجراحة المفتوحة أو بالمنظار",
+              "en": "Open or laparoscopic repair"
+            },
+            {
+              "ar": "إرشادات حول النشاط وحمل الأشياء خلال التعافي",
+              "en": "Advice on activity and lifting during recovery"
+            }
+          ],
+          "summary": {
+            "ar": "إصلاح الفتق الإربي والسري والجراحي، بالجراحة المفتوحة أو بالمنظار حسب نوع الفتق وحالة المريض.",
+            "en": "Repair of inguinal, umbilical and incisional hernias, open or laparoscopic depending on the hernia and the patient."
+          }
+        }
+      },
+      {
+        "slug": "general-abdominal-surgery",
+        "parent": "general",
+        "content": {
+          "body": {
+            "ar": "تشمل الجراحة العامة كثيرًا من حالات البطن والأنسجة الرخوة، مثل التهاب الزائدة الدودية وبعض الكتل الجلدية وتحت الجلد. وتبدأ كل حالة بالفحص والتحاليل اللازمة لتأكيد التشخيص، ثم نقاش واضح حول الحاجة إلى الجراحة وما تتضمنه.",
+            "en": "General surgery covers many conditions of the abdomen and soft tissues, such as appendicitis and some skin and under-the-skin lumps. Each case starts with an examination and the investigations needed to confirm the diagnosis, followed by a clear discussion of whether surgery is needed and what it involves."
+          },
+          "icon": "stethoscope",
+          "slug": "general-abdominal-surgery",
+          "group": "general",
+          "image": "stethoscope",
+          "title": {
+            "ar": "الجراحة العامة للبطن",
+            "en": "General Abdominal Surgery"
+          },
+          "points": [
+            {
+              "ar": "التشخيص أولًا",
+              "en": "Diagnosis first"
+            },
+            {
+              "ar": "شرح الخيارات الجراحية وغير الجراحية",
+              "en": "Surgical and non-surgical options explained"
+            },
+            {
+              "ar": "توضيح المخاطر ومراحل التعافي",
+              "en": "Clear explanation of risks and recovery"
+            }
+          ],
+          "summary": {
+            "ar": "تقييم وعلاج جراحي لمجموعة من حالات البطن والأنسجة الرخوة الشائعة.",
+            "en": "Evaluation and surgical management of a range of common abdominal and soft-tissue conditions."
+          }
+        }
+      },
+      {
+        "slug": "specialty3-service-1",
+        "parent": "specialty3",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty3-service-1",
+          "group": "specialty3",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 1 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 1 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty3-service-2",
+        "parent": "specialty3",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty3-service-2",
+          "group": "specialty3",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 2 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 2 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty3-service-3",
+        "parent": "specialty3",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty3-service-3",
+          "group": "specialty3",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 3 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 3 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty3-service-4",
+        "parent": "specialty3",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty3-service-4",
+          "group": "specialty3",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 4 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 4 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty4-service-1",
+        "parent": "specialty4",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty4-service-1",
+          "group": "specialty4",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 1 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 1 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty4-service-2",
+        "parent": "specialty4",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty4-service-2",
+          "group": "specialty4",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 2 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 2 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty4-service-3",
+        "parent": "specialty4",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty4-service-3",
+          "group": "specialty4",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 3 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 3 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty4-service-4",
+        "parent": "specialty4",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty4-service-4",
+          "group": "specialty4",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 4 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 4 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty5-service-1",
+        "parent": "specialty5",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty5-service-1",
+          "group": "specialty5",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 1 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 1 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty5-service-2",
+        "parent": "specialty5",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty5-service-2",
+          "group": "specialty5",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 2 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 2 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty5-service-3",
+        "parent": "specialty5",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty5-service-3",
+          "group": "specialty5",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 3 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 3 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      },
+      {
+        "slug": "specialty5-service-4",
+        "parent": "specialty5",
+        "content": {
+          "body": {
+            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
+            "en": "Full description to be added by Dr. Elkasaby."
+          },
+          "icon": "sparkles",
+          "slug": "specialty5-service-4",
+          "group": "specialty5",
+          "image": "stethoscope",
+          "title": {
+            "ar": "خدمة جديدة 4 — يُحدَّد اسمها لاحقًا",
+            "en": "New service 4 — to be named"
+          },
+          "points": [
+            {
+              "ar": "تفصيل يُضاف لاحقًا.",
+              "en": "Detail to be added."
+            }
+          ],
+          "summary": {
+            "ar": "وصف مختصر يُضاف لاحقًا.",
+            "en": "Short description to be added."
+          }
+        }
+      }
+    ],
+    "specialties": [
+      {
+        "slug": "general-surgery",
+        "content": {
+          "icon": "stethoscope",
+          "slug": "general-surgery",
+          "image": "stethoscope",
+          "title": {
+            "ar": "الجراحة العامة",
+            "en": "General Surgery"
+          },
+          "service": "general-abdominal-surgery",
+          "summary": {
+            "ar": "تقييم وعلاج جراحي لحالات البطن والأنسجة الرخوة الشائعة، مع شرح كل الخيارات المتاحة.",
+            "en": "Assessment and surgical treatment of common abdominal and soft-tissue conditions, with every option explained."
+          }
+        }
+      },
+      {
+        "slug": "bariatric-surgery",
+        "content": {
+          "icon": "scale",
+          "slug": "bariatric-surgery",
+          "image": "activeLifestyle",
+          "title": {
+            "ar": "جراحات السمنة",
+            "en": "Bariatric Surgery"
+          },
+          "service": "bariatric-surgery",
+          "summary": {
+            "ar": "جراحة لعلاج السمنة ضمن خطة طويلة المدى تشمل التغذية والنشاط البدني والمتابعة.",
+            "en": "Weight-management surgery considered within a long-term plan that includes nutrition, activity and follow-up."
+          }
+        }
+      },
+      {
+        "slug": "laparoscopic-surgery",
+        "content": {
+          "icon": "focus",
+          "slug": "laparoscopic-surgery",
+          "image": "operatingRoomTeam",
+          "title": {
+            "ar": "جراحة المناظير",
+            "en": "Laparoscopic Surgery"
+          },
+          "service": "laparoscopic-surgery",
+          "summary": {
+            "ar": "تقنيات جراحية طفيفة التوغل عبر فتحات صغيرة، تُستخدم حين تكون مناسبة للحالة.",
+            "en": "Minimally invasive keyhole techniques through small incisions, used where they are suitable."
+          }
+        }
+      },
+      {
+        "slug": "gallbladder-surgery",
+        "content": {
+          "icon": "droplet",
+          "slug": "gallbladder-surgery",
+          "image": "operatingRoomBright",
+          "title": {
+            "ar": "جراحة المرارة",
+            "en": "Gallbladder Surgery"
+          },
+          "service": "gallbladder-surgery",
+          "summary": {
+            "ar": "تقييم أعراض حصوات المرارة واستئصال المرارة بالمنظار عندما يكون ذلك موصى به.",
+            "en": "Evaluation of gallstone symptoms and laparoscopic removal of the gallbladder when it is recommended."
+          }
+        }
+      },
+      {
+        "slug": "hernia-surgery",
+        "content": {
+          "icon": "mesh",
+          "slug": "hernia-surgery",
+          "image": "wardBeds",
+          "title": {
+            "ar": "جراحة الفتق",
+            "en": "Hernia Surgery"
+          },
+          "service": "hernia-repair",
+          "summary": {
+            "ar": "إصلاح الفتق الإربي والسري والجراحي، بالجراحة المفتوحة أو بالمنظار حسب الحالة.",
+            "en": "Repair of inguinal, umbilical and incisional hernias, open or laparoscopic as appropriate."
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "slug": "bariatric-consultation",
+        "content": {
+          "id": "bariatric-consultation",
+          "title": {
+            "ar": "ماذا تتوقع في استشارة جراحات السمنة",
+            "en": "What to expect at a bariatric surgery consultation"
+          },
+          "topic": {
+            "ar": "جراحات السمنة",
+            "en": "Bariatric surgery"
+          },
+          "poster": "consultation",
+          "source": null,
+          "summary": {
+            "ar": "كيف يسير التقييم، وما الأسئلة التي تُناقش، وكيف يُتخذ قرار الجراحة بشكل مشترك.",
+            "en": "How the assessment works, which questions are discussed and how the decision about surgery is made together."
+          }
+        }
+      },
+      {
+        "slug": "sleeve-explained",
+        "content": {
+          "id": "sleeve-explained",
+          "title": {
+            "ar": "تكميم المعدة بشرح مبسّط",
+            "en": "Sleeve gastrectomy, explained simply"
+          },
+          "topic": {
+            "ar": "جراحات السمنة",
+            "en": "Bariatric surgery"
+          },
+          "poster": "surgicalTeam",
+          "source": null,
+          "summary": {
+            "ar": "ما الذي تتضمنه العملية، وكيف تؤثر في الشهية، وكيف تبدو الحياة بعدها.",
+            "en": "What the operation involves, how it affects appetite and what life looks like afterwards."
+          }
+        }
+      },
+      {
+        "slug": "preparing-for-surgery",
+        "content": {
+          "id": "preparing-for-surgery",
+          "title": {
+            "ar": "الاستعداد لعمليتك",
+            "en": "Preparing for your operation"
+          },
+          "topic": {
+            "ar": "الاستعداد",
+            "en": "Preparation"
+          },
+          "poster": "operatingRoomBright",
+          "source": null,
+          "summary": {
+            "ar": "التحاليل والأدوية والصيام والخطوات العملية التي تساعد على أن يمر يوم العملية بسلاسة.",
+            "en": "Tests, medications, fasting and the practical steps that help the day of surgery go smoothly."
+          }
+        }
+      },
+      {
+        "slug": "laparoscopic-surgery",
+        "content": {
+          "id": "laparoscopic-surgery",
+          "title": {
+            "ar": "كيف تعمل جراحة المناظير",
+            "en": "How keyhole (laparoscopic) surgery works"
+          },
+          "topic": {
+            "ar": "الجراحة العامة",
+            "en": "General surgery"
+          },
+          "poster": "operatingRoomTeam",
+          "source": null,
+          "summary": {
+            "ar": "نظرة سريعة على الكاميرا والأدوات، ولماذا قد تُحدث الفتحات الصغيرة فرقًا.",
+            "en": "A short look at the camera, the instruments and why small incisions can make a difference."
+          }
+        }
+      },
+      {
+        "slug": "gallstones",
+        "content": {
+          "id": "gallstones",
+          "title": {
+            "ar": "حصوات المرارة: متى نحتاج إلى الجراحة؟",
+            "en": "Gallstones: when is surgery needed?"
+          },
+          "topic": {
+            "ar": "الجراحة العامة",
+            "en": "General surgery"
+          },
+          "poster": "clinicalReview",
+          "source": null,
+          "summary": {
+            "ar": "الأعراض الشائعة ودور الموجات فوق الصوتية، ومتى يُوصى عادةً باستئصال المرارة.",
+            "en": "Common symptoms, the role of ultrasound and when removing the gallbladder is usually recommended."
+          }
+        }
+      },
+      {
+        "slug": "eating-after-bariatric",
+        "content": {
+          "id": "eating-after-bariatric",
+          "title": {
+            "ar": "التغذية السليمة بعد جراحات السمنة",
+            "en": "Eating well after bariatric surgery"
+          },
+          "topic": {
+            "ar": "التعافي",
+            "en": "Recovery"
+          },
+          "poster": "healthyBowl",
+          "source": null,
+          "summary": {
+            "ar": "مراحل النظام الغذائي بعد العملية، والبروتين، وشرب السوائل، والمكمّلات.",
+            "en": "The stages of the post-operative diet, protein, hydration and supplements."
+          }
+        }
+      },
+      {
+        "slug": "hernia-repair-explained",
+        "content": {
+          "id": "hernia-repair-explained",
+          "title": {
+            "ar": "إصلاح الفتق بشرح مبسّط",
+            "en": "Hernia repair, explained simply"
+          },
+          "topic": {
+            "ar": "الجراحة العامة",
+            "en": "General surgery"
+          },
+          "poster": "wardBeds",
+          "source": null,
+          "summary": {
+            "ar": "أنواع الفتق المختلفة، ومتى يُوصى عادةً بالإصلاح، والفرق بين الجراحة المفتوحة وجراحة المناظير.",
+            "en": "The different types of hernia, when repair is usually recommended, and the difference between open and laparoscopic technique."
+          }
+        }
+      },
+      {
+        "slug": "returning-to-activity",
+        "content": {
+          "id": "returning-to-activity",
+          "title": {
+            "ar": "العودة إلى النشاط بعد الجراحة",
+            "en": "Returning to activity after surgery"
+          },
+          "topic": {
+            "ar": "التعافي",
+            "en": "Recovery"
+          },
+          "poster": "wellness",
+          "source": null,
+          "summary": {
+            "ar": "إرشادات عامة حول المشي والقيادة وحمل الأشياء، وكيف يختلف الجدول الزمني باختلاف الإجراء.",
+            "en": "General guidance on walking, driving and lifting — and how the timeline can differ between procedures."
+          }
+        }
+      },
+      {
+        "slug": "life-after-sleeve",
+        "content": {
+          "id": "life-after-sleeve",
+          "title": {
+            "ar": "الحياة بعد عملية تكميم المعدة",
+            "en": "Life after sleeve gastrectomy"
+          },
+          "topic": {
+            "ar": "جراحات السمنة",
+            "en": "Bariatric surgery"
+          },
+          "poster": "healthyTable",
+          "source": null,
+          "summary": {
+            "ar": "التكيّف مع العادات الغذائية اليومية، وجدول المتابعة، ولماذا تصبح مكمّلات الفيتامينات غالبًا جزءًا من الروتين.",
+            "en": "Adjusting daily eating habits, the follow-up schedule, and why vitamin supplements often become part of the routine."
+          }
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "slug": "sample-1",
+        "content": {
+          "id": "sample-1",
+          "text": {
+            "ar": "تُظهر هذه البطاقة المكان الذي ستظهر فيه كلمات المريض نفسه، بعد حصولنا على إذنه الكتابي بنشر مراجعته.",
+            "en": "This card shows where a patient's own words will appear, once they have given written permission for their review to be published."
+          },
+          "author": {
+            "ar": "مراجعة نموذجية",
+            "en": "Sample review"
+          },
+          "sample": true,
+          "context": {
+            "ar": "مراجعة موثّقة من مريض — تُضاف لاحقًا",
+            "en": "Verified patient review — to be added"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "sample-2",
+        "content": {
+          "id": "sample-2",
+          "text": {
+            "ar": "تُنشر المراجعات كما يكتبها المرضى، مع اختصار الأسماء أو إخفائها حفاظًا على خصوصيتهم.",
+            "en": "Reviews are published as patients write them, with names shortened or hidden to protect their privacy."
+          },
+          "author": {
+            "ar": "مراجعة نموذجية",
+            "en": "Sample review"
+          },
+          "sample": true,
+          "context": {
+            "ar": "مراجعة موثّقة من مريض — تُضاف لاحقًا",
+            "en": "Verified patient review — to be added"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "sample-3",
+        "content": {
+          "id": "sample-3",
+          "text": {
+            "ar": "تعكس كل مراجعة تجربة شخص واحد، ويختلف العلاج والتعافي من مريض لآخر.",
+            "en": "Each review reflects one person's experience. Treatment and recovery differ from patient to patient."
+          },
+          "author": {
+            "ar": "مراجعة نموذجية",
+            "en": "Sample review"
+          },
+          "sample": true,
+          "context": {
+            "ar": "مراجعة موثّقة من مريض — تُضاف لاحقًا",
+            "en": "Verified patient review — to be added"
+          },
+          "isPlaceholder": true
+        }
+      }
+    ],
+    "faqCategories": [
+      {
+        "slug": "consultation",
+        "content": {
+          "icon": "messages",
+          "title": {
+            "ar": "الاستشارة",
+            "en": "Consultation"
+          }
+        }
+      },
+      {
+        "slug": "bariatric",
+        "content": {
+          "icon": "scale",
+          "title": {
+            "ar": "جراحات السمنة",
+            "en": "Bariatric surgery"
+          }
+        }
+      },
+      {
+        "slug": "recovery",
+        "content": {
+          "icon": "heart",
+          "title": {
+            "ar": "الاستعداد والتعافي",
+            "en": "Preparation & recovery"
+          }
+        }
+      }
+    ],
+    "faqs": [
+      {
+        "slug": "consultation-1",
+        "parent": "consultation",
+        "content": {
+          "a": {
+            "ar": "قد تفيدك الاستشارة الجراحية إذا قيل لك إنك قد تحتاج إلى عملية، أو إذا كان لديك عرض مثل كتلة أو ألم متكرر في البطن أو بروز في الأربية أو البطن، أو إذا كنت تفكر في جراحة لعلاج السمنة. أما الألم الشديد المفاجئ، أو القيء مع بروز مؤلم، أو الحمى مع ألم البطن، فيجب تقييمها بشكل عاجل في قسم الطوارئ.",
+            "en": "A surgical consultation can help if you have been told you may need an operation, if you have a symptom such as a lump, recurring abdominal pain or a bulge in the groin or abdomen, or if you are considering weight-management surgery. Sudden severe pain, vomiting with a painful bulge, or fever with abdominal pain should be assessed urgently at an emergency department."
+          },
+          "q": {
+            "ar": "متى يجب أن أستشير جرّاحًا؟",
+            "en": "When should I see a surgeon?"
+          }
+        }
+      },
+      {
+        "slug": "consultation-2",
+        "parent": "consultation",
+        "content": {
+          "a": {
+            "ar": "تبدأ الاستشارة بحوار حول أعراضك وتاريخك المرضي وأدويتك وأهدافك، يليه الفحص السريري، وقد يُطلب منك إجراء تحاليل أو أشعة. ثم تُشرح الخيارات، بما فيها غير الجراحية، مع فوائدها ومخاطرها، ولك أن تأخذ وقتك قبل اتخاذ القرار.",
+            "en": "Expect a conversation about your symptoms, medical history, medications and goals, followed by an examination. You may be asked to have tests or scans. The options — including non-surgical ones — are explained with their benefits and risks, and you are welcome to take time before deciding."
+          },
+          "q": {
+            "ar": "ماذا يحدث في الاستشارة الأولى؟",
+            "en": "What happens at the first consultation?"
+          }
+        }
+      },
+      {
+        "slug": "consultation-3",
+        "parent": "consultation",
+        "content": {
+          "a": {
+            "ar": "أحضر التقارير الطبية السابقة وصور الأشعة وتقاريرها المكتوبة والتحاليل الحديثة وقائمة بأدويتك وجرعاتها وتفاصيل العمليات السابقة. ومن المفيد أيضًا أن تكتب أسئلتك مسبقًا.",
+            "en": "Bring previous medical reports, scan images and their written reports, recent blood tests, a list of your medications and doses, and details of past operations. Writing your questions down beforehand also helps."
+          },
+          "q": {
+            "ar": "ماذا أحضر معي إلى الموعد؟",
+            "en": "What should I bring to my appointment?"
+          }
+        }
+      },
+      {
+        "slug": "bariatric-1",
+        "parent": "bariatric",
+        "content": {
+          "a": {
+            "ar": "يُنظر عادةً في جراحات السمنة للبالغين المصابين بسمنة شديدة، أو بسمنة مصحوبة بأمراض مرتبطة بها مثل السكري من النوع الثاني، خاصةً عندما لا تحقق الوسائل الأخرى نتائج دائمة. ومؤشر كتلة الجسم جزء واحد فقط من الصورة؛ فالحالة الصحية العامة والتاريخ المرضي والاستعداد للتغيير طويل المدى لا تقل أهمية. ولا يمكن تحديد الملاءمة إلا بعد تقييم شخصي.",
+            "en": "Bariatric surgery is generally considered for adults with severe obesity, or with obesity together with weight-related conditions such as type 2 diabetes, especially when other approaches have not achieved lasting results. Body mass index (BMI) is only one part of the picture: overall health, history and readiness for long-term change matter just as much. Suitability can only be decided after a personal assessment."
+          },
+          "q": {
+            "ar": "من قد يكون مرشّحًا لجراحات السمنة؟",
+            "en": "Who might be considered for bariatric surgery?"
+          }
+        }
+      },
+      {
+        "slug": "bariatric-2",
+        "parent": "bariatric",
+        "content": {
+          "a": {
+            "ar": "لا. قد تكون الجراحة أداة فعّالة، لكن النتائج الدائمة تعتمد على تغييرات طويلة المدى في العادات الغذائية والنشاط البدني، وعلى متابعة منتظمة تشمل مراقبة الحالة الغذائية. وتختلف النتائج من شخص لآخر.",
+            "en": "No. Surgery can be a powerful tool, but lasting results depend on long-term changes in eating habits and physical activity, and on regular follow-up that includes nutritional monitoring. Results vary from person to person."
+          },
+          "q": {
+            "ar": "هل جراحة السمنة حلّ سريع؟",
+            "en": "Is weight-loss surgery a quick fix?"
+          }
+        }
+      },
+      {
+        "slug": "bariatric-3",
+        "parent": "bariatric",
+        "content": {
+          "a": {
+            "ar": "يعتمد الاختيار على عوامل مثل تاريخ وزنك وأمراضك المصاحبة وأعراض الارتجاع والأدوية التي تتناولها وتفضيلاتك الشخصية. وتُناقش الخيارات وأسباب ملاءمة أحدها لك أكثر من غيره خلال الاستشارة.",
+            "en": "The choice depends on factors such as your weight history, medical conditions, reflux symptoms, medications and personal preferences. The options — and the reasons one may suit you better than another — are discussed during consultation."
+          },
+          "q": {
+            "ar": "أي عملية سمنة تناسبني؟",
+            "en": "Which bariatric procedure is right for me?"
+          }
+        }
+      },
+      {
+        "slug": "recovery-1",
+        "parent": "recovery",
+        "content": {
+          "a": {
+            "ar": "يعتمد الاستعداد على نوع العملية، وقد يشمل تحاليل دم وتقييمًا من طبيب التخدير وتعديل بعض الأدوية وتعليمات الصيام. وقبل جراحات السمنة يُوصى غالبًا بنظام غذائي خاص. وستحصل على تعليمات تخص حالتك أنت.",
+            "en": "Preparation depends on the procedure and may include blood tests, an anaesthetic assessment, changes to some medications and fasting instructions. Before bariatric surgery a specific diet is often recommended. You will receive instructions that apply to you personally."
+          },
+          "q": {
+            "ar": "كيف أستعد للعملية؟",
+            "en": "How do I prepare for surgery?"
+          }
+        }
+      },
+      {
+        "slug": "recovery-2",
+        "parent": "recovery",
+        "content": {
+          "a": {
+            "ar": "تختلف فترة التعافي باختلاف نوع العملية والتقنية المستخدمة والحالة الصحية لكل شخص. وغالبًا ما تسمح جراحات المناظير بعودة أسرع إلى النشاط الخفيف مقارنةً بالجراحة المفتوحة، لكن جدولك الزمني الخاص، بما في ذلك العودة إلى العمل والقيادة وحمل الأشياء، يُناقش معك بشكل فردي.",
+            "en": "Recovery differs with the type of operation, the technique used and each person's health. Laparoscopic procedures often allow a quicker return to light activity than open surgery, but your own timeline — including when to return to work, drive or lift — is discussed with you individually."
+          },
+          "q": {
+            "ar": "كم تستغرق فترة التعافي؟",
+            "en": "How long does recovery take?"
+          }
+        }
+      },
+      {
+        "slug": "recovery-3",
+        "parent": "recovery",
+        "content": {
+          "a": {
+            "ar": "تواصل مع العيادة أو اطلب رعاية عاجلة إذا ظهرت لديك حمى، أو ألم متزايد، أو احمرار أو إفرازات من الجرح، أو قيء مستمر، أو صعوبة في التنفس، أو تورّم مؤلم في الساق، أو أي أمر آخر يقلقك.",
+            "en": "Contact the clinic or seek urgent care if you develop fever, increasing pain, redness or discharge from a wound, persistent vomiting, difficulty breathing, a painful swollen leg, or anything else that worries you."
+          },
+          "q": {
+            "ar": "متى يجب أن أتواصل بعد العملية؟",
+            "en": "When should I get in touch after surgery?"
+          }
+        }
+      },
+      {
+        "slug": "recovery-4",
+        "parent": "recovery",
+        "content": {
+          "a": {
+            "ar": "نعم. تتيح المتابعة الاطمئنان على التعافي والتقدّم ومعالجة أي مخاوف مبكرًا. وبعد جراحات السمنة تستمر المتابعة على المدى الطويل.",
+            "en": "Yes. Follow-up allows healing and progress to be checked and concerns to be addressed early. After bariatric surgery, follow-up continues over the long term."
+          },
+          "q": {
+            "ar": "هل سأحتاج إلى زيارات متابعة؟",
+            "en": "Will I need follow-up visits?"
+          }
+        }
+      }
+    ],
+    "articles": [
+      {
+        "slug": "understanding-bariatric-surgery",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "جراحات السمنة، أو ما يُعرف أحيانًا بجراحات إنقاص الوزن أو الجراحات الأيضية، هي عمليات تُجرى على المعدة والجهاز الهضمي لمساعدة المصابين بالسمنة على فقدان الوزن، وفي حالات كثيرة على تحسّن الأمراض المرتبطة بها. وهي علاج طبي وليست إجراءً تجميليًا، وتحقق أفضل فائدة عندما تكون جزءًا من خطة طويلة المدى.",
+                "en": "Bariatric surgery — sometimes called weight-loss or metabolic surgery — refers to operations on the stomach and digestive system that help people living with obesity lose weight and, in many cases, improve weight-related health conditions. It is a medical treatment, not a cosmetic one, and it works best as part of a long-term plan."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "كيف تعمل؟",
+                "en": "How it works"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تعمل معظم الإجراءات على تقليل كمية الطعام التي تستوعبها المعدة، أو تغيير مسار الطعام داخل الأمعاء، أو الاثنين معًا. كما تؤثر هذه التغييرات في الهرمونات المسؤولة عن الشعور بالجوع والشبع، وهذا أحد أسباب نجاح الجراحة حيث يصعب الاستمرار على الحمية وحدها.",
+                "en": "Most procedures reduce the amount of food the stomach can hold, change the route food takes through the intestine, or both. These changes also influence hormones that affect hunger and fullness — one reason surgery can help where diet alone has been difficult to sustain."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الإجراءات الشائعة",
+                "en": "Common procedures"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "تكميم المعدة: يُستأصل جزء كبير من المعدة لتبقى على شكل أنبوب ضيق.",
+                  "en": "Sleeve gastrectomy: a large part of the stomach is removed, leaving a narrow, tube-shaped stomach."
+                },
+                {
+                  "ar": "تحويل المسار: يُكوَّن جيب صغير من المعدة ويُوصل مباشرةً بجزء أبعد من الأمعاء الدقيقة.",
+                  "en": "Gastric bypass: a small stomach pouch is created and connected directly to a lower part of the small intestine."
+                },
+                {
+                  "ar": "توجد إجراءات أخرى قد تُناقش عندما تكون أنسب لحالة شخص بعينه.",
+                  "en": "Other procedures exist and may be discussed when they are more appropriate for a particular person."
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "من قد يكون مرشّحًا؟",
+                "en": "Who may be considered"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تنظر الإرشادات الطبية عادةً في جراحات السمنة للبالغين المصابين بسمنة شديدة، أو بسمنة مصحوبة بأمراض مثل السكري من النوع الثاني أو ارتفاع ضغط الدم أو انقطاع النفس أثناء النوم، خاصةً عندما لا تحقق الوسائل الأخرى نتائج دائمة. ومؤشر كتلة الجسم نقطة بداية وليس الإجابة الكاملة؛ فالحالة الصحية العامة وأنماط الأكل والأدوية والصحة النفسية والاستعداد لتغيير دائم كلها جزء من التقييم.",
+                "en": "Guidelines generally consider bariatric surgery for adults with severe obesity, or with obesity alongside conditions such as type 2 diabetes, high blood pressure or sleep apnoea — particularly when other approaches have not led to lasting results. Body mass index (BMI) is a starting point, not the whole answer. Overall health, eating patterns, medications, mental wellbeing and readiness for lifelong change are all part of the assessment."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الفوائد والمخاطر",
+                "en": "Benefits and risks"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يحقق كثيرون فقدانًا ملحوظًا للوزن وتحسّنًا في الأمراض المرتبطة بالسمنة، لكن النتائج تختلف ولا يمكن ضمانها. وككل عملية جراحية، تحمل جراحات السمنة مخاطر منها النزيف والتسرّب والجلطات ونقص العناصر الغذائية. والاستشارة الجيدة تشرح هذه المخاطر بوضوح وتساعدك على موازنتها مع الفوائد المحتملة.",
+                "en": "Many people experience significant weight loss and improvement in related conditions, but results vary and are never guaranteed. Like any operation, bariatric surgery carries risks, including bleeding, leaks, blood clots and nutritional deficiencies. A good consultation explains these clearly and helps you weigh them against the potential benefits."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الحياة بعد الجراحة",
+                "en": "Life after surgery"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تتغير العادات الغذائية بشكل دائم بعد جراحات السمنة؛ فتصغر الكميات ويصبح البروتين أولوية، وغالبًا ما تلزم مكمّلات الفيتامينات والمعادن. والمتابعة المنتظمة، مع الاهتمام بالتغذية والنشاط والصحة النفسية، من أهم عوامل النجاح على المدى الطويل.",
+                "en": "Eating habits change permanently after bariatric surgery. Portions are smaller, protein becomes a priority and vitamin and mineral supplements are often needed. Regular follow-up — with attention to nutrition, activity and emotional wellbeing — is one of the most important factors in long-term success."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "هذا المقال معلومات عامة، ولا يمكن تحديد مدى ملاءمة جراحات السمنة لك إلا بعد تقييم طبي شخصي.",
+                "en": "This article is general information. Whether bariatric surgery is appropriate for you can only be decided after a personal medical assessment."
+              },
+              "type": "note"
+            }
+          ],
+          "slug": "understanding-bariatric-surgery",
+          "image": "activeLifestyle",
+          "title": {
+            "ar": "فهم جراحات السمنة",
+            "en": "Understanding bariatric surgery"
+          },
+          "excerpt": {
+            "ar": "ما جراحات السمنة، وكيف تعمل الإجراءات الشائعة، ومن قد يكون مرشّحًا لها، ولماذا تُعد المتابعة طويلة المدى ضرورية.",
+            "en": "What bariatric surgery is, how the common procedures work, who may be considered and why long-term follow-up matters."
+          },
+          "category": {
+            "ar": "جراحات السمنة",
+            "en": "Bariatric surgery"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "preparing-for-your-surgical-consultation",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "الاستشارة الجراحية الأولى فرصة لتفهم ما يحدث وما الخيارات المتاحة لك وما يتضمنه كل خيار. وقليل من الاستعداد يساعدك على الاستفادة من هذا الوقت والخروج بإجابات واضحة.",
+                "en": "A first surgical consultation is an opportunity to understand what is happening, what your options are and what each choice involves. A little preparation helps you use that time well and leave with clear answers."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "ماذا تحضر معك",
+                "en": "What to bring"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "التقارير الطبية السابقة وملخصات الخروج من المستشفى",
+                  "en": "Previous medical reports and hospital discharge summaries"
+                },
+                {
+                  "ar": "صور الأشعة أو أقراصها مع تقاريرها المكتوبة",
+                  "en": "Scan images or CDs, together with their written reports"
+                },
+                {
+                  "ar": "نتائج تحاليل الدم الحديثة",
+                  "en": "Recent blood test results"
+                },
+                {
+                  "ar": "قائمة بجميع الأدوية والمكمّلات وجرعاتها",
+                  "en": "A list of all medications and supplements, with doses"
+                },
+                {
+                  "ar": "تفاصيل العمليات السابقة وأي تفاعلات مع التخدير",
+                  "en": "Details of previous operations and any reactions to anaesthesia"
+                },
+                {
+                  "ar": "في استشارات السمنة: نبذة عن تاريخ وزنك ومحاولاتك السابقة لإنقاصه",
+                  "en": "For weight-management consultations: a short history of your weight and previous attempts to lose it"
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "فكّر في أعراضك",
+                "en": "Think about your symptoms"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "دوّن متى بدأت الأعراض، وما الذي يخففها أو يزيدها، وكيف تؤثر في حياتك اليومية. وإذا كانت الأعراض تأتي وتذهب، فإن مفكرة قصيرة في الأيام السابقة للزيارة قد تكون مفيدة جدًا.",
+                "en": "Note when your symptoms started, what makes them better or worse and how they affect your daily life. If symptoms come and go, a short diary in the days before your visit can be very helpful."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "اكتب أسئلتك",
+                "en": "Write down your questions"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "من السهل أن تنسى أسئلتك أثناء الموعد. لذا فإن كتابتها مسبقًا، واصطحاب شخص تثق به إن رغبت، يساعدك على الخروج وأنت على دراية كاملة. ولا يوجد سؤال غير مهم.",
+                "en": "It is easy to forget questions during an appointment. Writing them down — and bringing someone you trust, if you would like — helps you leave feeling informed. There are no unimportant questions."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "ماذا يحدث خلال الزيارة",
+                "en": "What happens during the visit"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "توقّع حوارًا حول تاريخك المرضي وأهدافك، ثم فحصًا سريريًا ونقاشًا حول الحاجة إلى فحوصات إضافية. وإذا كانت الجراحة خيارًا مطروحًا، تُشرح فوائدها ومخاطرها وبدائلها ومرحلة التعافي، لتتخذ قرارك في الوقت الذي يناسبك.",
+                "en": "Expect a conversation about your history and goals, a physical examination and a discussion of whether further tests are needed. If surgery is an option, its benefits, risks, alternatives and recovery are explained so you can decide in your own time."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "إذا اشتدت أعراضك فجأة، كألم شديد أو قيء مستمر أو حمى، فاطلب رعاية طبية عاجلة ولا تنتظر موعدك المحدد.",
+                "en": "If your symptoms suddenly become severe — for example intense pain, persistent vomiting or fever — seek urgent medical care rather than waiting for a scheduled appointment."
+              },
+              "type": "note"
+            }
+          ],
+          "slug": "preparing-for-your-surgical-consultation",
+          "image": "consultation",
+          "title": {
+            "ar": "كيف تستعد لاستشارتك الجراحية",
+            "en": "Preparing for your surgical consultation"
+          },
+          "excerpt": {
+            "ar": "دليل عملي لما تحضره معك وما تسأل عنه، وكيف تستفيد أقصى استفادة من موعدك الأول.",
+            "en": "A practical guide to what to bring, what to ask and how to get the most from your first appointment."
+          },
+          "category": {
+            "ar": "الاستشارة",
+            "en": "Consultation"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "what-is-laparoscopic-surgery",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "جراحة المناظير، أو الجراحة طفيفة التوغل، هي طريقة لإجراء العمليات داخل البطن عبر عدة فتحات صغيرة بدلًا من شق جراحي واحد كبير.",
+                "en": "Laparoscopic surgery — often called keyhole or minimally invasive surgery — is a way of operating inside the abdomen through several small incisions instead of one larger opening."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "كيف تتم؟",
+                "en": "How it works"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يُنفخ البطن بلطف بغاز ثاني أكسيد الكربون لتوفير مساحة للعمل، ثم تنقل كاميرا رفيعة تُسمى المنظار صورة مكبّرة إلى شاشة، ويستخدم الجرّاح أدوات طويلة ودقيقة تُدخل عبر فتحات صغيرة لإجراء العملية.",
+                "en": "The abdomen is gently inflated with carbon dioxide gas to create space. A thin camera, the laparoscope, sends a magnified image to a screen, and the surgeon uses long, fine instruments passed through small ports to carry out the operation."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "عمليات تُجرى غالبًا بالمنظار",
+                "en": "Procedures often performed this way"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "استئصال المرارة",
+                  "en": "Gallbladder removal (cholecystectomy)"
+                },
+                {
+                  "ar": "كثير من عمليات إصلاح الفتق",
+                  "en": "Many hernia repairs"
+                },
+                {
+                  "ar": "استئصال الزائدة الدودية",
+                  "en": "Appendix removal"
+                },
+                {
+                  "ar": "معظم جراحات السمنة مثل تكميم المعدة",
+                  "en": "Most bariatric procedures, such as sleeve gastrectomy"
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "المزايا المحتملة",
+                "en": "Potential advantages"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "مقارنةً بالجراحة المفتوحة، ترتبط جراحات المناظير غالبًا بألم أقل بعد العملية وندبات أصغر وإقامة أقصر في المستشفى وعودة أسرع إلى الأنشطة المعتادة. وهذه اتجاهات عامة، إذ تختلف التجربة من شخص لآخر.",
+                "en": "Compared with open surgery, laparoscopic procedures are often associated with less pain after the operation, smaller scars, a shorter hospital stay and a quicker return to normal activities. These are general tendencies; individual experiences differ."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "لماذا لا تكون دائمًا الخيار الصحيح؟",
+                "en": "Why it is not always the right choice"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "قد تجعل العمليات السابقة في البطن أو بعض الحالات الطبية أو ما يُكتشف أثناء الجراحة الأسلوبَ المفتوح أكثر أمانًا. وأحيانًا تبدأ العملية بالمنظار ثم تُحوَّل إلى جراحة مفتوحة، وهذا قرار يهدف إلى السلامة وليس فشلًا. ويُناقش معك الأسلوب الأنسب مسبقًا.",
+                "en": "Previous abdominal operations, certain medical conditions or findings during surgery can make an open approach safer. Sometimes an operation that starts laparoscopically is converted to open surgery — a safety decision, not a failure. The most suitable approach is discussed with you beforehand."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "سيشرح لك الجرّاح الأسلوب الموصى به في حالتك وأسباب اختياره.",
+                "en": "Your surgeon will explain which approach is recommended in your case, and why."
+              },
+              "type": "note"
+            }
+          ],
+          "slug": "what-is-laparoscopic-surgery",
+          "image": "surgicalTeam",
+          "title": {
+            "ar": "ما هي جراحة المناظير؟",
+            "en": "What is laparoscopic surgery?"
+          },
+          "excerpt": {
+            "ar": "كيف تعمل جراحة المناظير، وما مزاياها المحتملة، ولماذا لا تكون الخيار الصحيح لكل مريض.",
+            "en": "How keyhole surgery works, its potential advantages, and why it is not the right choice for every patient."
+          },
+          "category": {
+            "ar": "جراحة المناظير",
+            "en": "Laparoscopic surgery"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "questions-to-ask-before-surgery",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "فهمك لعمليتك جزء من الرعاية الجيدة. وهذه الأسئلة تساعدك على توجيه الحوار مع جرّاحك؛ ولست مضطرًا لطرحها كلها، ويمكنك دائمًا أن تسأل المزيد.",
+                "en": "Understanding your operation is part of good care. These questions can help guide the conversation with your surgeon — you do not need to ask them all, and you can always ask more."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "عن التشخيص",
+                "en": "About the diagnosis"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "ما المشكلة بالضبط، وكيف تم تأكيدها؟",
+                  "en": "What exactly is the problem, and how was it confirmed?"
+                },
+                {
+                  "ar": "ماذا يحدث إذا لم أُجرِ العملية أو إذا انتظرت؟",
+                  "en": "What happens if I do not have surgery, or if I wait?"
+                },
+                {
+                  "ar": "هل توجد خيارات غير جراحية تستحق التجربة أولًا؟",
+                  "en": "Are there non-surgical options worth trying first?"
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "عن العملية",
+                "en": "About the operation"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "ما الذي تتضمنه العملية، وهل ستكون بالمنظار أم مفتوحة؟",
+                  "en": "What does the operation involve — laparoscopic or open?"
+                },
+                {
+                  "ar": "ما أكثر المخاطر شيوعًا، وما أخطرها؟",
+                  "en": "What are the most common risks, and the most serious ones?"
+                },
+                {
+                  "ar": "ما نوع التخدير المستخدم؟",
+                  "en": "What type of anaesthesia will be used?"
+                },
+                {
+                  "ar": "كم سأبقى في المستشفى؟",
+                  "en": "How long will I stay in hospital?"
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "عن التعافي",
+                "en": "About recovery"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "ما مقدار الألم المتوقع، وكيف ستتم السيطرة عليه؟",
+                  "en": "How much pain should I expect, and how will it be managed?"
+                },
+                {
+                  "ar": "متى أعود إلى العمل والقيادة والرياضة وحمل الأشياء؟",
+                  "en": "When can I return to work, drive, exercise or lift?"
+                },
+                {
+                  "ar": "هل سيتغير نظامي الغذائي قبل العملية أو بعدها؟",
+                  "en": "Will my diet change before or after surgery?"
+                },
+                {
+                  "ar": "ما الأعراض التي تستدعي التواصل فورًا؟",
+                  "en": "Which symptoms mean I should get in touch straight away?"
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "عن المتابعة",
+                "en": "About follow-up"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "متى سيكون موعد المتابعة بعد العملية؟",
+                  "en": "When will I be seen again after the operation?"
+                },
+                {
+                  "ar": "بمن أتواصل إذا كان لديّ ما يقلقني؟",
+                  "en": "Who do I contact if I have a concern?"
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "اصطحاب قائمة مكتوبة بأسئلتك إلى الموعد يضمن ألا يُنسى شيء مهم.",
+                "en": "Bringing a written list of questions to your appointment helps make sure nothing important is forgotten."
+              },
+              "type": "note"
+            }
+          ],
+          "slug": "questions-to-ask-before-surgery",
+          "image": "stethoscope",
+          "title": {
+            "ar": "أسئلة تطرحها قبل إجراء العملية",
+            "en": "Questions to ask before an operation"
+          },
+          "excerpt": {
+            "ar": "أسئلة واضحة تساعدك على فهم تشخيصك وخياراتك وما ستتضمنه مرحلة التعافي فعلًا.",
+            "en": "Clear questions that help you understand your diagnosis, your options and what recovery will really involve."
+          },
+          "category": {
+            "ar": "الاستعداد",
+            "en": "Preparation"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "recovery-and-follow-up-after-surgery",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "يبدأ التعافي فور انتهاء العملية، والأسابيع التالية لا تقل أهمية عن الإجراء نفسه. ويختلف التعافي من شخص لآخر، لكن بعض المبادئ تنطبق على معظم المرضى.",
+                "en": "Recovery begins as soon as an operation ends, and the weeks that follow matter as much as the procedure itself. Every recovery is different, but some principles apply to most patients."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "في الأيام الأولى",
+                "en": "In the first days"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "اتبع التعليمات التي تتلقاها عند الخروج بشأن العناية بالجرح والأدوية والنشاط. ويُشجَّع عادةً على المشي الخفيف مبكرًا لأنه يدعم الدورة الدموية والتعافي. تناول المسكنات حسب الإرشادات، واسترح عندما تحتاج إلى ذلك.",
+                "en": "Follow the instructions you receive at discharge about wound care, medications and activity. Gentle walking is usually encouraged early, as it supports circulation and recovery. Take pain relief as advised, and rest when you need to."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الأكل والشرب",
+                "en": "Eating and drinking"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يعود كثير من المرضى إلى نظامهم الغذائي المعتاد بشكل تدريجي. أما بعد جراحات السمنة، فيتدرّج الغذاء على مراحل مخطّطة، من السوائل إلى الأطعمة اللينة ثم القوام العادي، ويبقى شرب كمية كافية من السوائل أمرًا أساسيًا.",
+                "en": "Many patients return to their usual diet gradually. After bariatric surgery, diet progresses in planned stages — from liquids to soft foods to regular textures — and staying well hydrated is essential."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "العلامات التحذيرية",
+                "en": "Warning signs"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "حمى أو قشعريرة",
+                  "en": "Fever or chills"
+                },
+                {
+                  "ar": "ألم متزايد لا تسيطر عليه الأدوية",
+                  "en": "Increasing pain that your medication does not control"
+                },
+                {
+                  "ar": "احمرار أو تورّم أو إفرازات من الجرح",
+                  "en": "Redness, swelling or discharge from a wound"
+                },
+                {
+                  "ar": "قيء مستمر أو عدم القدرة على الاحتفاظ بالسوائل",
+                  "en": "Persistent vomiting or being unable to keep fluids down"
+                },
+                {
+                  "ar": "ضيق في التنفس أو ألم في الصدر أو تورّم مؤلم في الساق",
+                  "en": "Shortness of breath, chest pain, or a painful, swollen leg"
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "إذا لاحظت أيًا من هذه العلامات، فتواصل مع العيادة فورًا أو اطلب رعاية طبية عاجلة.",
+                "en": "If you notice any of these, contact the clinic promptly or seek urgent medical care."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "لماذا تهمّ المتابعة؟",
+                "en": "Why follow-up matters"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تتيح زيارات المتابعة الاطمئنان على التعافي ومراجعة النتائج ومعالجة أي مخاوف مبكرًا. وبعد جراحات السمنة تُعد المتابعة طويلة المدى، بما فيها فحوصات الحالة الغذائية، جزءًا أساسيًا من العلاج.",
+                "en": "Follow-up visits allow healing to be checked, results to be reviewed and concerns to be addressed early. After bariatric surgery, long-term follow-up — including nutritional checks — is an essential part of treatment."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "خطة تعافيك الشخصية مقدّمة دائمًا على النصائح العامة. وإذا لم تكن متأكدًا، فاسأل.",
+                "en": "Your personal recovery plan always takes priority over general advice. If you are unsure, ask."
+              },
+              "type": "note"
+            }
+          ],
+          "slug": "recovery-and-follow-up-after-surgery",
+          "image": "wardBeds",
+          "title": {
+            "ar": "التعافي والمتابعة بعد الجراحة",
+            "en": "Recovery and follow-up after surgery"
+          },
+          "excerpt": {
+            "ar": "ما الذي يساعد عادةً على التعافي، وما العلامات التحذيرية التي يجب معرفتها، ولماذا تهمّ مواعيد المتابعة.",
+            "en": "What usually helps recovery, the warning signs to know, and why follow-up appointments matter."
+          },
+          "category": {
+            "ar": "التعافي",
+            "en": "Recovery"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "understanding-obesity-treatment-options",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "السمنة حالة طبية طويلة المدى تتأثر بالعوامل الوراثية والهرمونات والبيئة والنوم والضغط النفسي وعوامل أخرى كثيرة. وهي ليست مجرد مسألة إرادة، وغالبًا ما يجمع العلاج الفعّال بين أكثر من أسلوب.",
+                "en": "Obesity is a long-term medical condition influenced by genetics, hormones, environment, sleep, stress and many other factors. It is not simply a matter of willpower, and effective treatment often combines more than one approach."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "نمط الحياة والتغذية",
+                "en": "Lifestyle and nutrition"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تشكّل التغييرات في أنماط الأكل والنشاط البدني والنوم أساس كل خطة علاجية. ويمكن لدعم أخصائي التغذية أو برنامج منظّم أن يجعل هذه التغييرات أكثر استدامة.",
+                "en": "Changes to eating patterns, physical activity and sleep form the foundation of every treatment plan. Support from a dietitian or a structured programme can make these changes more sustainable."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الأدوية",
+                "en": "Medication"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "قد تساعد بعض الأدوية المرضى المناسبين على إدارة الوزن عند الجمع بينها وبين تغييرات نمط الحياة. ولها فوائدها وآثارها الجانبية وتكاليفها، ويجب أن يصفها الطبيب ويتابعها.",
+                "en": "Some medications can help with weight management for suitable patients when combined with lifestyle changes. They have their own benefits, side effects and costs, and should be prescribed and monitored by a doctor."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الخيارات الجراحية",
+                "en": "Surgical options"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "قد يُنظر في جراحات السمنة لبعض الأشخاص، خاصةً المصابين بسمنة شديدة أو بأمراض مرتبطة بالوزن. وهي تؤدي لدى كثير من المرضى إلى فقدان وزن أكبر وأكثر استدامة مقارنةً بالطرق الأخرى، لكنها تحمل مخاطر وتتطلب التزامًا بالمتابعة مدى الحياة.",
+                "en": "For some people — especially those with severe obesity or weight-related health conditions — bariatric surgery may be considered. For many patients it leads to greater and more sustained weight loss than other approaches, but it carries risks and requires a lifelong commitment to follow-up."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "اختيار المسار المناسب",
+                "en": "Choosing the right path"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يعتمد الأسلوب الأنسب على حالتك الصحية وتاريخك وأهدافك وتفضيلاتك. والتقييم الدقيق يأخذ في الاعتبار كل الخيارات وليس الجراحة فقط، وأفضل خطة هي التي تفهمها وتشعر بقدرتك على الالتزام بها.",
+                "en": "The most suitable approach depends on your health, history, goals and preferences. A careful assessment considers every option — not only surgery — and the best plan is the one you understand and feel able to commit to."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "هذا المقال للتثقيف العام ولا يُغني عن نصيحة مخصّصة لحالتك.",
+                "en": "This article is for general education and does not replace advice tailored to your situation."
+              },
+              "type": "note"
+            }
+          ],
+          "slug": "understanding-obesity-treatment-options",
+          "image": "wellness",
+          "title": {
+            "ar": "فهم خيارات علاج السمنة",
+            "en": "Understanding obesity treatment options"
+          },
+          "excerpt": {
+            "ar": "السمنة حالة طبية مزمنة لها عدة طرق علاجية، وإليك كيف تتكامل هذه الطرق معًا.",
+            "en": "Obesity is a chronic medical condition with several treatment approaches. Here is how they fit together."
+          },
+          "category": {
+            "ar": "إدارة الوزن",
+            "en": "Weight management"
+          },
+          "isPlaceholder": true
+        }
+      }
+    ],
+    "beforeAfterCases": [
+      {
+        "slug": "sample-1",
+        "content": {
+          "id": "sample-1",
+          "after": null,
+          "title": {
+            "ar": "حالة نموذجية 1",
+            "en": "Sample case 1"
+          },
+          "aspect": 0.8,
+          "before": null,
+          "caption": {
+            "ar": "تصميم نموذجي — ستظهر هنا صور المرضى بموافقتهم ودون ما يكشف هويتهم.",
+            "en": "Sample layout — consented, non-identifying patient photographs will appear here."
+          },
+          "category": {
+            "ar": "جراحات السمنة",
+            "en": "Weight-management surgery"
+          },
+          "placeholder": true,
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "sample-2",
+        "content": {
+          "id": "sample-2",
+          "after": null,
+          "title": {
+            "ar": "حالة نموذجية 2",
+            "en": "Sample case 2"
+          },
+          "aspect": 0.8,
+          "before": null,
+          "caption": {
+            "ar": "تصميم نموذجي — ستظهر هنا صور المرضى بموافقتهم ودون ما يكشف هويتهم.",
+            "en": "Sample layout — consented, non-identifying patient photographs will appear here."
+          },
+          "category": {
+            "ar": "جراحات السمنة",
+            "en": "Weight-management surgery"
+          },
+          "placeholder": true,
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "sample-3",
+        "content": {
+          "id": "sample-3",
+          "after": null,
+          "title": {
+            "ar": "حالة نموذجية 3",
+            "en": "Sample case 3"
+          },
+          "aspect": 0.8,
+          "before": null,
+          "caption": {
+            "ar": "تصميم نموذجي — ستظهر هنا صور المرضى بموافقتهم ودون ما يكشف هويتهم.",
+            "en": "Sample layout — consented, non-identifying patient photographs will appear here."
+          },
+          "category": {
+            "ar": "جراحات السمنة",
+            "en": "Weight-management surgery"
+          },
+          "placeholder": true,
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "sample-4",
+        "content": {
+          "id": "sample-4",
+          "after": null,
+          "title": {
+            "ar": "حالة نموذجية 4",
+            "en": "Sample case 4"
+          },
+          "aspect": 0.8,
+          "before": null,
+          "caption": {
+            "ar": "تصميم نموذجي — ستظهر هنا صور المرضى بموافقتهم ودون ما يكشف هويتهم.",
+            "en": "Sample layout — consented, non-identifying patient photographs will appear here."
+          },
+          "category": {
+            "ar": "جراحات السمنة",
+            "en": "Weight-management surgery"
+          },
+          "placeholder": true,
+          "isPlaceholder": true
+        }
+      }
+    ],
+    "credentials": [
+      {
+        "slug": "credential-1",
+        "content": {
+          "icon": "graduation",
+          "title": {
+            "ar": "التعليم الطبي",
+            "en": "Medical education"
+          },
+          "detail": {
+            "ar": "تُضاف الدرجة والجامعة وسنة التخرج.",
+            "en": "Degree, university and year to be added."
+          },
+          "sample": true
+        }
+      },
+      {
+        "slug": "credential-2",
+        "content": {
+          "icon": "award",
+          "title": {
+            "ar": "التدريب الجراحي",
+            "en": "Surgical training"
+          },
+          "detail": {
+            "ar": "يُضاف برنامج التدريب والجهة المانحة.",
+            "en": "Training programme and institution to be added."
+          },
+          "sample": true
+        }
+      },
+      {
+        "slug": "credential-3",
+        "content": {
+          "icon": "badge",
+          "title": {
+            "ar": "المؤهلات التخصصية",
+            "en": "Specialist qualifications"
+          },
+          "detail": {
+            "ar": "تُضاف الدرجات التخصصية أو الزمالات.",
+            "en": "Specialist degrees or fellowships to be added."
+          },
+          "sample": true
+        }
+      },
+      {
+        "slug": "credential-4",
+        "content": {
+          "icon": "briefcase",
+          "title": {
+            "ar": "العضويات المهنية",
+            "en": "Professional memberships"
+          },
+          "detail": {
+            "ar": "تُضاف العضويات في الجمعيات الجراحية.",
+            "en": "Memberships of surgical societies to be added."
+          },
+          "sample": true
+        }
+      }
+    ],
+    "timeline": [
+      {
+        "slug": "timeline-1",
+        "content": {
+          "title": {
+            "ar": "الدراسة الطبية",
+            "en": "Medical education"
+          },
+          "detail": {
+            "ar": "تُضاف الجهة والتفاصيل.",
+            "en": "Institution and details to be added."
+          },
+          "period": {
+            "ar": "السنة",
+            "en": "Year"
+          },
+          "sample": true
+        }
+      },
+      {
+        "slug": "timeline-2",
+        "content": {
+          "title": {
+            "ar": "الإقامة والتدريب الجراحي",
+            "en": "Surgical residency & training"
+          },
+          "detail": {
+            "ar": "يُضاف المستشفى وتفاصيل التدريب.",
+            "en": "Hospital and training details to be added."
+          },
+          "period": {
+            "ar": "السنة",
+            "en": "Year"
+          },
+          "sample": true
+        }
+      },
+      {
+        "slug": "timeline-3",
+        "content": {
+          "title": {
+            "ar": "التخصص في جراحات السمنة",
+            "en": "Specialisation in bariatric surgery"
+          },
+          "detail": {
+            "ar": "تُضاف الزمالة أو التدريب التخصصي.",
+            "en": "Fellowship or specialist training to be added."
+          },
+          "period": {
+            "ar": "السنة",
+            "en": "Year"
+          },
+          "sample": true
+        }
+      },
+      {
+        "slug": "timeline-4",
+        "content": {
+          "title": {
+            "ar": "الممارسة الحالية",
+            "en": "Current practice"
+          },
+          "detail": {
+            "ar": "تُضاف المستشفيات أو العيادات الحالية.",
+            "en": "Current hospital or clinic affiliations to be added."
+          },
+          "period": {
+            "ar": "اليوم",
+            "en": "Today"
+          },
+          "sample": true
+        }
+      }
+    ],
+    "certificates": [
+      {
+        "slug": "certificate-1",
+        "content": {
+          "alt": {
+            "ar": "الشهادة 1 (عنصر مؤقت)",
+            "en": "Certificate 1 (placeholder)"
+          },
+          "src": null,
+          "width": 1400,
+          "height": 1000
+        }
+      },
+      {
+        "slug": "certificate-2",
+        "content": {
+          "alt": {
+            "ar": "الشهادة 2 (عنصر مؤقت)",
+            "en": "Certificate 2 (placeholder)"
+          },
+          "src": null,
+          "width": 1100,
+          "height": 1400
+        }
+      },
+      {
+        "slug": "certificate-3",
+        "content": {
+          "alt": {
+            "ar": "الشهادة 3 (عنصر مؤقت)",
+            "en": "Certificate 3 (placeholder)"
+          },
+          "src": null,
+          "width": 1400,
+          "height": 1000
+        }
+      },
+      {
+        "slug": "certificate-4",
+        "content": {
+          "alt": {
+            "ar": "الشهادة 4 (عنصر مؤقت)",
+            "en": "Certificate 4 (placeholder)"
+          },
+          "src": null,
+          "width": 1400,
+          "height": 1000
+        }
+      },
+      {
+        "slug": "certificate-5",
+        "content": {
+          "alt": {
+            "ar": "الشهادة 5 (عنصر مؤقت)",
+            "en": "Certificate 5 (placeholder)"
+          },
+          "src": null,
+          "width": 1100,
+          "height": 1400
+        }
+      },
+      {
+        "slug": "certificate-6",
+        "content": {
+          "alt": {
+            "ar": "الشهادة 6 (عنصر مؤقت)",
+            "en": "Certificate 6 (placeholder)"
+          },
+          "src": null,
+          "width": 1400,
+          "height": 1000
+        }
+      }
+    ]
+  },
+  "placeholders": [
+    "reviews \"sample-1\"",
+    "reviews \"sample-2\"",
+    "reviews \"sample-3\"",
+    "articles \"understanding-bariatric-surgery\"",
+    "articles \"preparing-for-your-surgical-consultation\"",
+    "articles \"what-is-laparoscopic-surgery\"",
+    "articles \"questions-to-ask-before-surgery\"",
+    "articles \"recovery-and-follow-up-after-surgery\"",
+    "articles \"understanding-obesity-treatment-options\"",
+    "beforeAfterCases \"sample-1\"",
+    "beforeAfterCases \"sample-2\"",
+    "beforeAfterCases \"sample-3\"",
+    "beforeAfterCases \"sample-4\""
+  ]
 }
