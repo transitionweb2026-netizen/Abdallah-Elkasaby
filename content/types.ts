@@ -14,12 +14,14 @@ import { pages } from "./pages";
 import { resultCases, resultsDisclaimer } from "./results";
 import { reviews } from "./reviews";
 import { contact, doctor, footer, navLabels, settings, socials, ui } from "./site";
+import { clinics } from "./clinics";
 import { videos, videosLibraryHeading } from "./videos";
 
 export type ContentTree = {
   site: {
     doctor: typeof doctor;
     contact: typeof contact;
+    clinics: typeof clinics;
     socials: typeof socials;
     settings: typeof settings;
     navLabels: typeof navLabels;
@@ -62,7 +64,7 @@ export type ContentTree = {
 export function defaultContentTree(): ContentTree {
   const { finalCta, ...homeRest } = home;
   return {
-    site: { doctor, contact, socials, settings, navLabels, ui, footer },
+    site: { doctor, contact, clinics, socials, settings, navLabels, ui, footer },
     pages,
     home: homeRest,
     global: { finalCta },

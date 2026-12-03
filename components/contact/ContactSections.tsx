@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 import { getContent } from "@/lib/content";
-import { hasAddress, hasEmail, hasMap, hasPhone, hasWhatsapp, isConfigured, mailHref, telHref, whatsappHref } from "@/lib/contact";
+import { hasEmail, hasWhatsapp, isConfigured, mailHref, telHref, whatsappHref } from "@/lib/contact";
 import type { L10n, Locale } from "@/lib/i18n";
 import { Icon, type IconName } from "../ui/Icon";
 import { SectionHeading } from "../ui/SectionHeading";
@@ -18,9 +18,7 @@ const copy = {
   email: { en: "For non-urgent questions and documents", ar: "للاستفسارات غير العاجلة والمستندات" },
   social: { en: "Follow for patient-education updates", ar: "تابع المحتوى التوعوي" },
   location: { en: "Clinic location", ar: "موقع العيادة" },
-  hours: { en: "Opening hours", ar: "مواعيد العمل" },
   directions: { en: "Get directions", ar: "احصل على الاتجاهات" },
-  mapSoon: { en: "Map will appear once the address is confirmed", ar: "ستظهر الخريطة بعد تأكيد العنوان" },
   privacy: {
     en: "For your privacy, please avoid posting medical details in public comments. Use WhatsApp or the phone, or bring reports to your appointment.",
     ar: "حفاظًا على خصوصيتك، تجنّب نشر التفاصيل الطبية في التعليقات العامة. استخدم واتساب أو الهاتف، أو أحضر تقاريرك إلى الموعد.",
@@ -55,7 +53,7 @@ function Channel({ icon, title, hint, children, index, green }: { icon: ReactNod
 }
 
 export function ContactChannels({ locale }: { locale: Locale }) {
-  const { contact, footer, socials, ui } = getContent().site;
+  const { contact, clinics, socials, ui } = getContent().site;
   const soon = <span className={styles.pending}>{ui.comingSoon[locale]}</span>;
   return (
     <section className="section" aria-labelledby="channels-title">
@@ -64,13 +62,13 @@ export function ContactChannels({ locale }: { locale: Locale }) {
         <SectionHeading id="channels-title" title={copy.title[locale]} subtitle={copy.subtitle[locale]} />
         <ul className={styles.channels}>
           <Channel index={0} icon={<Icon name="phone" size={26} strokeWidth={1.6} />} title={ui.phone[locale]} hint={copy.phone[locale]}>
-            {hasPhone ? (
-              <a href={telHref(contact.phone)} className="btn btn--primary btn--sm">
-                <span className="ltr-run">{contact.phone}</span>
-              </a>
-            ) : (
-              soon
-            )}
+            <div className={styles.phoneList}>
+              {clinics.map((clinic) => (
+                <a key={clinic.id} href={telHref(clinic.phone)}>
+                  <span>{clinic.name[locale]}</span><span className="ltr-run">{clinic.phone}</span>
+                </a>
+              ))}
+            </div>
           </Channel>
           <Channel index={1} green icon={<SocialIcon platform="whatsapp" size={26} />} title="WhatsApp" hint={copy.whatsapp[locale]}>
             {hasWhatsapp ? (
@@ -110,41 +108,31 @@ export function ContactChannels({ locale }: { locale: Locale }) {
           </Channel>
         </ul>
 
-        <div className={styles.locationRow}>
-          <div className={`glass glass--teal ${styles.location}`} data-reveal>
+        <div className={styles.clinics}>
+          {clinics.map((clinic, index) => (
+          <article key={clinic.id} className={`glass glass--teal ${styles.location}`} data-reveal style={{ "--d": index } as CSSProperties}>
             <div className={styles.locationText}>
               <span className="icon-badge icon-badge--round icon-badge--solid">
                 <Icon name="mapPin" size={20} />
               </span>
               <div>
-                <h3 className="title-card">{copy.location[locale]}</h3>
-                <p className={hasAddress ? undefined : "text-muted"}>{hasAddress ? contact.address[locale] : footer.addressComingSoon[locale]}</p>
-                {contact.hours && (
-                  <p className={styles.hours}>
-                    <Icon name="clock" size={16} />
-                    {copy.hours[locale]}: {contact.hours[locale]}
-                  </p>
-                )}
-                {isConfigured(contact.mapLink) && (
-                  <a href={contact.mapLink} className="link-underline" target="_blank" rel="noopener noreferrer">
+                <h3 className="title-card">{clinic.name[locale]}</h3>
+                <p>{clinic.address[locale]}</p>
+                <a href={telHref(clinic.phone)} className={styles.clinicPhone}><Icon name="phone" size={16} /><span className="ltr-run">{clinic.phone}</span></a>
+                <p className={styles.hours}><Icon name="clock" size={16} />{clinic.hours[locale]}</p>
+                {isConfigured(clinic.mapLink) && (
+                  <a href={clinic.mapLink} className="link-underline" target="_blank" rel="noopener noreferrer">
                     {copy.directions[locale]}
                     <span className="visually-hidden"> ({ui.opensInNewTab[locale]})</span>
                   </a>
                 )}
               </div>
             </div>
-            {hasMap ? (
-              <iframe src={contact.mapEmbedUrl} title={copy.location[locale]} className={styles.map} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-            ) : (
-              <div className={`line-grid ${styles.mapPlaceholder}`}>
-                <span className={styles.pin} aria-hidden="true">
-                  <Icon name="mapPin" size={26} />
-                </span>
-                <span>{copy.mapSoon[locale]}</span>
-              </div>
-            )}
-          </div>
-          <div className={styles.notes}>
+            <iframe src={clinic.mapEmbedUrl} title={`${copy.location[locale]}: ${clinic.name[locale]}`} className={styles.map} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          </article>
+          ))}
+        </div>
+        <div className={styles.notes}>
             <p className={`glass ${styles.note}`} data-reveal style={{ "--d": 1 } as CSSProperties}>
               <span className="icon-badge icon-badge--round">
                 <Icon name="lock" size={17} />
@@ -157,7 +145,6 @@ export function ContactChannels({ locale }: { locale: Locale }) {
               </span>
               <span>{copy.emergency[locale]}</span>
             </p>
-          </div>
         </div>
       </div>
     </section>

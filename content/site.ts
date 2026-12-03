@@ -15,7 +15,7 @@ export const doctor = {
   name: { en: "Dr. Abdullah Elkasaby", ar: "د. عبدالله القصبي" } satisfies L10n,
   shortName: { en: "Dr. Elkasaby", ar: "د. القصبي" } satisfies L10n,
   /** Shown under the name in the navbar, footer and metadata. Not a rank or title claim. */
-  specialty: { en: "General & Bariatric Surgery", ar: "الجراحة العامة وجراحات السمنة" } satisfies L10n,
+  specialty: { en: "General & Bariatric Surgery", ar: "دكتوراه في جراحه المناظير واستشاري جراحات السمنه والجراحه العامة" } satisfies L10n,
   description: {
     en: "General and bariatric surgical care built on careful assessment, clear explanation and structured follow-up.",
     ar: "رعاية في الجراحة العامة وجراحات السمنة تقوم على تقييم دقيق وشرح واضح ومتابعة منظّمة.",
@@ -32,7 +32,7 @@ export const contact = {
     ar: "مرحبًا، أرغب في حجز استشارة مع د. عبدالله القصبي.",
   } satisfies L10n,
   email: "REPLACE_WITH_REAL_EMAIL",
-  address: { en: "REPLACE_WITH_CLINIC_ADDRESS", ar: "REPLACE_WITH_CLINIC_ADDRESS" } satisfies L10n,
+  address: { en: "El Manzala, El Kordi, Mit Selsil & Mansoura", ar: "المنزلة، الكردي، ميت سلسيل والمنصورة" } satisfies L10n,
   /** Google Maps "Embed a map" iframe src for the clinic. */
   mapEmbedUrl: "REPLACE_WITH_MAP_EMBED_URL",
   /** Google Maps share link for "Get directions". */
@@ -122,6 +122,6 @@ export const footer = {
   pagesTitle: { en: "Pages", ar: "الصفحات" },
   servicesTitle: { en: "Services", ar: "الخدمات" },
   contactTitle: { en: "Contact", ar: "التواصل" },
-  addressComingSoon: { en: "Clinic address will be published soon.", ar: "سيُعلن عن عنوان العيادة قريبًا." },
+  addressComingSoon: { en: "Clinic address will be published soon.", ar: "سيُعلن عن عنوان  ." },
   rights: { en: "All rights reserved.", ar: "جميع الحقوق محفوظة." },
 };

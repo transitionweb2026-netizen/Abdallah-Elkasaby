@@ -44,6 +44,21 @@
   margin-top: 0.5rem;
 }
 
+.phoneList {
+  display: grid;
+  gap: 0.3rem;
+  text-align: start;
+  font-size: var(--fs-small);
+  font-weight: 700;
+}
+
+.phoneList a {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: var(--teal-700);
+}
+
 .pending {
   display: inline-flex;
   align-items: center;
@@ -75,15 +90,15 @@
   filter: none;
 }
 
-.locationRow {
+.clinics {
   display: grid;
   gap: var(--gutter);
   margin-top: var(--gutter);
 }
 
-@media (min-width: 1024px) {
-  .locationRow {
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+@media (min-width: 900px) {
+  .clinics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -118,6 +133,14 @@
   align-items: center;
   gap: 0.4rem;
   font-weight: 650;
+}
+
+.clinicPhone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  color: var(--teal-700);
 }
 
 .map,
