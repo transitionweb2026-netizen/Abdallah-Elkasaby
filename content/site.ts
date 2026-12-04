@@ -122,6 +122,6 @@ export const footer = {
   pagesTitle: { en: "Pages", ar: "الصفحات" },
   servicesTitle: { en: "Services", ar: "الخدمات" },
   contactTitle: { en: "Contact", ar: "التواصل" },
-  addressComingSoon: { en: "Clinic address will be published soon.", ar: "سيُعلن عن عنوان  ." },
+  addressComingSoon: { en: "Clinic address will be published soon.", ar: "سيُعلن عن عنوان العيادة قريبًا." },
   rights: { en: "All rights reserved.", ar: "جميع الحقوق محفوظة." },
 };

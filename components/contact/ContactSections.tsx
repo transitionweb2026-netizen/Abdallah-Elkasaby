@@ -110,41 +110,41 @@ export function ContactChannels({ locale }: { locale: Locale }) {
 
         <div className={styles.clinics}>
           {clinics.map((clinic, index) => (
-          <article key={clinic.id} className={`glass glass--teal ${styles.location}`} data-reveal style={{ "--d": index } as CSSProperties}>
-            <div className={styles.locationText}>
-              <span className="icon-badge icon-badge--round icon-badge--solid">
-                <Icon name="mapPin" size={20} />
-              </span>
-              <div>
-                <h3 className="title-card">{clinic.name[locale]}</h3>
-                <p>{clinic.address[locale]}</p>
-                <a href={telHref(clinic.phone)} className={styles.clinicPhone}><Icon name="phone" size={16} /><span className="ltr-run">{clinic.phone}</span></a>
-                <p className={styles.hours}><Icon name="clock" size={16} />{clinic.hours[locale]}</p>
-                {isConfigured(clinic.mapLink) && (
-                  <a href={clinic.mapLink} className="link-underline" target="_blank" rel="noopener noreferrer">
-                    {copy.directions[locale]}
-                    <span className="visually-hidden"> ({ui.opensInNewTab[locale]})</span>
-                  </a>
-                )}
+            <article key={clinic.id} className={`glass glass--teal ${styles.location}`} data-reveal style={{ "--d": index } as CSSProperties}>
+              <div className={styles.locationText}>
+                <span className="icon-badge icon-badge--round icon-badge--solid">
+                  <Icon name="mapPin" size={20} />
+                </span>
+                <div>
+                  <h3 className="title-card">{clinic.name[locale]}</h3>
+                  <p>{clinic.address[locale]}</p>
+                  <a href={telHref(clinic.phone)} className={styles.clinicPhone}><Icon name="phone" size={16} /><span className="ltr-run">{clinic.phone}</span></a>
+                  <p className={styles.hours}><Icon name="clock" size={16} />{clinic.hours[locale]}</p>
+                  {isConfigured(clinic.mapLink) && (
+                    <a href={clinic.mapLink} className="link-underline" target="_blank" rel="noopener noreferrer">
+                      {copy.directions[locale]}
+                      <span className="visually-hidden"> ({ui.opensInNewTab[locale]})</span>
+                    </a>
+                  )}
+                </div>
               </div>
-            </div>
-            <iframe src={clinic.mapEmbedUrl} title={`${copy.location[locale]}: ${clinic.name[locale]}`} className={styles.map} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-          </article>
+              <iframe src={clinic.mapEmbedUrl} title={`${copy.location[locale]}: ${clinic.name[locale]}`} className={styles.map} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+            </article>
           ))}
         </div>
         <div className={styles.notes}>
-            <p className={`glass ${styles.note}`} data-reveal style={{ "--d": 1 } as CSSProperties}>
-              <span className="icon-badge icon-badge--round">
-                <Icon name="lock" size={17} />
-              </span>
-              <span>{copy.privacy[locale]}</span>
-            </p>
-            <p className={`glass glass--mint ${styles.note}`} data-reveal style={{ "--d": 2 } as CSSProperties}>
-              <span className={`icon-badge icon-badge--round ${styles.alert}`}>
-                <Icon name="info" size={17} />
-              </span>
-              <span>{copy.emergency[locale]}</span>
-            </p>
+          <p className={`glass ${styles.note}`} data-reveal style={{ "--d": 1 } as CSSProperties}>
+            <span className="icon-badge icon-badge--round">
+              <Icon name="lock" size={17} />
+            </span>
+            <span>{copy.privacy[locale]}</span>
+          </p>
+          <p className={`glass glass--mint ${styles.note}`} data-reveal style={{ "--d": 2 } as CSSProperties}>
+            <span className={`icon-badge icon-badge--round ${styles.alert}`}>
+              <Icon name="info" size={17} />
+            </span>
+            <span>{copy.emergency[locale]}</span>
+          </p>
         </div>
       </div>
     </section>

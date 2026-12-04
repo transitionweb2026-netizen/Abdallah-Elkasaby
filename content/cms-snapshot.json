@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "syncedAt": "2026-11-30T11:05:10.320Z",
-  "version": "2026-11-25T10:09:21.981592+00:00",
+  "syncedAt": "2026-12-04T11:40:10.114Z",
+  "version": "2026-12-03T11:59:36.704237+00:00",
   "documents": {
     "home.intro": {
       "link": {
@@ -832,8 +832,8 @@
     "pages.articles": {
       "hero": {
         "lead": {
-          "ar": "أدلة واضحة ومكتوبة بعناية عن العلاج الجراحي وجراحات السمنة والتعافي؛ معلومات عامة تدعم الاستشارة الشخصية ولا تحلّ محلها.",
-          "en": "Clear, carefully written guides to surgical treatment, weight-management surgery and recovery — general information to support, not replace, a personal consultation."
+          "ar": "اكتشف مجموعة من المقالات الطبية التي يقدمها د. عبد الله القصبي حول الجراحة العامة وجراحات المنظار والسمنة، للتعرف على أسباب الأمراض وأعراضها وطرق تشخيصها وأحدث الخيارات العلاجية، بأسلوب واضح يساعدك على فهم حالتك الصحية.",
+          "en": "Explore a collection of medical articles by Dr. Abdullah Al Qasabi covering general, laparoscopic, and bariatric surgery. Gain a clearer understanding of medical conditions, their causes, symptoms, diagnostic methods, and modern treatment options."
         },
         "badge": {
           "items": [
@@ -860,17 +860,17 @@
         "image": "heroArticles",
         "title": [
           {
-            "ar": "مقالات تساعدك",
-            "en": "Articles that help you"
+            "ar": "مقالات طبية متخصصة حول الجراحة و",
+            "en": "Specialized Medical Articles on Surgery and "
           },
           {
-            "ar": "على فهم خياراتك",
-            "en": "understand your options"
+            "ar": "أحدث الخيارات العلاجية",
+            "en": "Modern Treatment Options"
           }
         ],
         "eyebrow": {
-          "ar": "التثقيف الصحي",
-          "en": "Patient education"
+          "ar": "المعرفة الطبية",
+          "en": "Medical Knowledge"
         },
         "primary": {
           "label": {
@@ -1134,7 +1134,7 @@
       "hours": null,
       "phone": "REPLACE_WITH_REAL_PHONE",
       "address": {
-        "ar": "REPLACE_WITH_CLINIC_ADDRESS",
+        "ar": "المنزلة",
         "en": "REPLACE_WITH_CLINIC_ADDRESS"
       },
       "mapLink": "REPLACE_WITH_MAP_LINK",
@@ -1231,6 +1231,24 @@
           }
         }
       ]
+    },
+    "settings.identity": {
+      "name": {
+        "ar": "د. عبدالله القصبي",
+        "en": "Dr. Abdullah Elkasaby"
+      },
+      "shortName": {
+        "ar": "د. القصبي",
+        "en": "Dr. Elkasaby"
+      },
+      "specialty": {
+        "ar": "الجراحة العامة وجراحات السم",
+        "en": "General & Bariatric Surgery"
+      },
+      "description": {
+        "ar": "رعاية في الجراحة العامة وجراحات السمنة تقوم على تقييم دقيق وشرح واضح ومتابعة منظّمة.",
+        "en": "General and bariatric surgical care built on careful assessment, clear explanation and structured follow-up."
+      }
     },
     "services.expectations": [
       {
@@ -2524,29 +2542,29 @@
           "body": [
             {
               "text": {
-                "ar": "جراحات السمنة، أو ما يُعرف أحيانًا بجراحات إنقاص الوزن أو الجراحات الأيضية، هي عمليات تُجرى على المعدة والجهاز الهضمي لمساعدة المصابين بالسمنة على فقدان الوزن، وفي حالات كثيرة على تحسّن الأمراض المرتبطة بها. وهي علاج طبي وليست إجراءً تجميليًا، وتحقق أفضل فائدة عندما تكون جزءًا من خطة طويلة المدى.",
-                "en": "Bariatric surgery — sometimes called weight-loss or metabolic surgery — refers to operations on the stomach and digestive system that help people living with obesity lose weight and, in many cases, improve weight-related health conditions. It is a medical treatment, not a cosmetic one, and it works best as part of a long-term plan."
+                "ar": "السمنة ليست مجرد زيادة في الوزن أو تغير في الشكل الخارجي للجسم، بل هي حالة صحية مزمنة قد تؤثر على العديد من وظائف الجسم وترتبط بزيادة احتمالية الإصابة بمرض السكري من النوع الثاني وارتفاع ضغط الدم واضطرابات النوم ومشكلات المفاصل والقلب.\nوعلى الرغم من أهمية التغذية الصحية وممارسة النشاط البدني، فإن بعض المرضى يواجهون صعوبة في الوصول إلى وزن صحي أو الحفاظ عليه لفترات طويلة. وفي هذه الحالات، قد تكون جراحات السمنة جزءًا من خطة علاجية متكاملة تساعد على التحكم في الوزن وتحسين الحالة الصحية.\nتعتمد جراحات السمنة بالمنظار على استخدام أدوات جراحية دقيقة وكاميرا متخصصة من خلال فتحات صغيرة في البطن، مما قد يساعد على تقليل التأثير الجراحي على الأنسجة مقارنة بالجراحة المفتوحة.",
+                "en": "Obesity is more than excessive weight or a change in physical appearance. It is a chronic health condition that may affect multiple bodily functions and is associated with an increased risk of type 2 diabetes, high blood pressure, sleep disorders, joint problems, and cardiovascular disease.\nDespite the importance of healthy nutrition and physical activity, some patients experience difficulty achieving or maintaining a healthy weight over time. In these cases, bariatric surgery may form part of a comprehensive treatment plan designed to support weight management and improve overall health.\nLaparoscopic bariatric surgery uses specialized instruments and a surgical camera inserted through small abdominal incisions, potentially reducing tissue trauma compared with open surgery."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "كيف تعمل؟",
-                "en": "How it works"
+                "ar": "كيف تساعد عملية تكميم المعدة على فقدان الوزن؟\n",
+                "en": "How Does Sleeve Gastrectomy Support Weight Loss?\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "تعمل معظم الإجراءات على تقليل كمية الطعام التي تستوعبها المعدة، أو تغيير مسار الطعام داخل الأمعاء، أو الاثنين معًا. كما تؤثر هذه التغييرات في الهرمونات المسؤولة عن الشعور بالجوع والشبع، وهذا أحد أسباب نجاح الجراحة حيث يصعب الاستمرار على الحمية وحدها.",
-                "en": "Most procedures reduce the amount of food the stomach can hold, change the route food takes through the intestine, or both. These changes also influence hormones that affect hunger and fullness — one reason surgery can help where diet alone has been difficult to sustain."
+                "ar": "تعتمد عملية تكميم المعدة على استئصال جزء كبير من المعدة وتحويل الجزء المتبقي إلى شكل أنبوبي أصغر حجمًا، مما يقلل كمية الطعام التي يمكن تناولها خلال الوجبة الواحدة.\nولا يقتصر تأثير العملية على تقليل حجم المعدة فقط، بل يمتد إلى التأثير على بعض الهرمونات المرتبطة بالجوع والشبع، ومنها هرمون الجريلين، مما قد يساعد المريض على التحكم في الشهية وتغيير عاداته الغذائية تدريجيًا.\nوتتميز عملية التكميم بعدم الحاجة إلى تغيير المسار الطبيعي للأمعاء، إلا أن نجاحها على المدى الطويل يعتمد بصورة كبيرة على الالتزام بالتعليمات الغذائية والمتابعة الطبية.\n",
+                "en": "Sleeve gastrectomy involves removing a large portion of the stomach and reshaping the remaining section into a smaller, tube-like structure. This reduces the amount of food that can be consumed during a single meal.\nThe procedure not only decreases stomach capacity but also influences certain hormones associated with hunger and fullness, including ghrelin. These changes may help patients manage appetite and gradually modify their eating habits.\nUnlike gastric bypass, sleeve gastrectomy does not require rerouting the intestines. However, long term success depends significantly on adherence to dietary recommendations and regular medical follow up.\n"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "الإجراءات الشائعة",
-                "en": "Common procedures"
+                "ar": "أنواع جراحات السمنة بالمنظار\n\n\n",
+                "en": "Types of Laparoscopic Bariatric Surgery\n\n\n"
               },
               "type": "h2"
             },
@@ -2554,78 +2572,77 @@
               "type": "list",
               "items": [
                 {
-                  "ar": "تكميم المعدة: يُستأصل جزء كبير من المعدة لتبقى على شكل أنبوب ضيق.",
-                  "en": "Sleeve gastrectomy: a large part of the stomach is removed, leaving a narrow, tube-shaped stomach."
+                  "ar": "تكميم المعدة: يعتمد على تقليل حجم المعدة للمساعدة على الشعور بالشبع.",
+                  "en": "Sleeve gastrectomy: Reduces stomach capacity to promote fullness."
                 },
                 {
-                  "ar": "تحويل المسار: يُكوَّن جيب صغير من المعدة ويُوصل مباشرةً بجزء أبعد من الأمعاء الدقيقة.",
-                  "en": "Gastric bypass: a small stomach pouch is created and connected directly to a lower part of the small intestine."
+                  "ar": "تحويل مسار المعدة: يعتمد على إنشاء جيب صغير بالمعدة وتعديل مسار الطعام داخل الأمعاء.",
+                  "en": "Gastric bypass: Creates a small stomach pouch and modifies the pathway of food through the intestines."
                 },
                 {
-                  "ar": "توجد إجراءات أخرى قد تُناقش عندما تكون أنسب لحالة شخص بعينه.",
-                  "en": "Other procedures exist and may be discussed when they are more appropriate for a particular person."
+                  "ar": "عملية الساسي (SASI): تجمع بين تكميم المعدة وإنشاء مسار إضافي لمرور الطعام إلى جزء من الأمعاء الدقيقة.",
+                  "en": "Single Anastomosis Sleeve Ileal Bypass (SASI): Combines sleeve gastrectomy with an additional pathway for food to reach a section of the small intestine."
+                },
+                {
+                  "ar": "الجراحات التصحيحية: تُجرى لبعض المرضى الذين يعانون من مضاعفات أو عدم تحقيق النتائج المطلوبة بعد جراحة سمنة سابقة.",
+                  "en": "Revisional bariatric surgery: May be performed in selected patients experiencing complications or insufficient results following previous bariatric surgery."
                 }
               ]
             },
             {
               "text": {
-                "ar": "من قد يكون مرشّحًا؟",
-                "en": "Who may be considered"
+                "ar": "الحالات المناسبة لجراحات السمنة\n\n\n\n",
+                "en": "Suitable Candidates for Bariatric Surgery\n\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "تنظر الإرشادات الطبية عادةً في جراحات السمنة للبالغين المصابين بسمنة شديدة، أو بسمنة مصحوبة بأمراض مثل السكري من النوع الثاني أو ارتفاع ضغط الدم أو انقطاع النفس أثناء النوم، خاصةً عندما لا تحقق الوسائل الأخرى نتائج دائمة. ومؤشر كتلة الجسم نقطة بداية وليس الإجابة الكاملة؛ فالحالة الصحية العامة وأنماط الأكل والأدوية والصحة النفسية والاستعداد لتغيير دائم كلها جزء من التقييم.",
-                "en": "Guidelines generally consider bariatric surgery for adults with severe obesity, or with obesity alongside conditions such as type 2 diabetes, high blood pressure or sleep apnoea — particularly when other approaches have not led to lasting results. Body mass index (BMI) is a starting point, not the whole answer. Overall health, eating patterns, medications, mental wellbeing and readiness for lifelong change are all part of the assessment."
+                "ar": "\n\nيتم تحديد مدى ملاءمة المريض لجراحات السمنة بعد تقييم شامل يشمل مؤشر كتلة الجسم والحالة الصحية العامة والأمراض المصاحبة للسمنة ومحاولات إنقاص الوزن السابقة.\n\nوقد تكون الجراحة مناسبة لبعض المرضى الذين يعانون من السمنة المفرطة أو السمنة المصحوبة بمشكلات صحية، مثل السكري من النوع الثاني وارتفاع ضغط الدم وانقطاع التنفس أثناء النوم.\n\nكما يجب تقييم استعداد المريض للالتزام بالتغيرات الغذائية والسلوكية المطلوبة بعد الجراحة، لأن العملية تمثل بداية مرحلة جديدة من التحكم في الوزن وليست بديلًا عن نمط الحياة الصحي.",
+                "en": "Eligibility for bariatric surgery is determined through a comprehensive assessment of body mass index, overall health, obesity related conditions, and previous weight loss attempts.\n\nSurgery may be appropriate for selected patients with severe obesity or obesity associated with health conditions such as type 2 diabetes, hypertension, and obstructive sleep apnea.\n\nThe patient's readiness to follow postoperative dietary and behavioral changes must also be considered, as surgery represents the beginning of a new stage in weight management rather than a replacement for a healthy lifestyle"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "الفوائد والمخاطر",
-                "en": "Benefits and risks"
+                "ar": "الاستعداد قبل جراحات السمنة\n\n",
+                "en": "Preparation Before Bariatric Surgery\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "يحقق كثيرون فقدانًا ملحوظًا للوزن وتحسّنًا في الأمراض المرتبطة بالسمنة، لكن النتائج تختلف ولا يمكن ضمانها. وككل عملية جراحية، تحمل جراحات السمنة مخاطر منها النزيف والتسرّب والجلطات ونقص العناصر الغذائية. والاستشارة الجيدة تشرح هذه المخاطر بوضوح وتساعدك على موازنتها مع الفوائد المحتملة.",
-                "en": "Many people experience significant weight loss and improvement in related conditions, but results vary and are never guaranteed. Like any operation, bariatric surgery carries risks, including bleeding, leaks, blood clots and nutritional deficiencies. A good consultation explains these clearly and helps you weigh them against the potential benefits."
+                "ar": "تشمل مرحلة التحضير إجراء مجموعة من الفحوصات والتحاليل لتقييم الحالة الصحية واكتشاف أي مشكلات قد تؤثر على سلامة الجراحة وقد تشمل هذه المرحلة تقييم وظائف الكبد والكلى ومستويات السكر والعناصر الغذائية، بالإضافة إلى تقييم القلب والجهاز التنفسي عند الحاجة كما يتلقى المريض تعليمات خاصة بالتغذية والصيام والأدوية قبل العملية، بما يساعد على الاستعداد للجراحة وتقليل المخاطر المحتملة.",
+                "en": "Preoperative preparation includes a range of medical tests and assessments to evaluate overall health and identify conditions that may affect surgical safety.\nThis stage may involve assessing liver and kidney function, blood glucose levels, nutritional status, and cardiovascular and respiratory health when necessar \nPatients also receive specific instructions regarding nutrition, fasting, and medications before surgery to support preparation and reduce potential risk"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "الحياة بعد الجراحة",
-                "en": "Life after surgery"
+                "ar": "التعافي والمتابعة بعد جراحات السمنة\n\n",
+                "en": "Recovery and Follow Up After Bariatric Surgery\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "تتغير العادات الغذائية بشكل دائم بعد جراحات السمنة؛ فتصغر الكميات ويصبح البروتين أولوية، وغالبًا ما تلزم مكمّلات الفيتامينات والمعادن. والمتابعة المنتظمة، مع الاهتمام بالتغذية والنشاط والصحة النفسية، من أهم عوامل النجاح على المدى الطويل.",
-                "en": "Eating habits change permanently after bariatric surgery. Portions are smaller, protein becomes a priority and vitamin and mineral supplements are often needed. Regular follow-up — with attention to nutrition, activity and emotional wellbeing — is one of the most important factors in long-term success."
+                "ar": "يمر المريض بعد الجراحة بمراحل غذائية متدرجة تبدأ بالسوائل ثم الأطعمة اللينة، وصولًا إلى الأطعمة الصلبة وفقًا لتعليمات الفريق الطبي.\n\nوتشمل المتابعة المنتظمة مراقبة معدل فقدان الوزن ومستويات الفيتامينات والمعادن والحالة الصحية العامة، مع تناول المكملات الغذائية الموصوفة والالتزام بشرب المياه وممارسة النشاط البدني بصورة تدريجية.\n\nويُعد اختيار الإجراء المناسب والمتابعة المستمرة وتغيير العادات الغذائية والسلوكية من أهم العوامل التي تساعد على تحقيق نتائج مستدامة وتحسين جودة الحياة على المدى الطويل.",
+                "en": "Following surgery, patients progress through gradual dietary stages, beginning with liquids, followed by soft foods, and eventually solid foods according to medical guidance.\n\nRegular follow up includes monitoring weight loss, vitamin and mineral levels, and overall health, alongside taking prescribed nutritional supplements, maintaining hydration, and gradually increasing physical activity.\n\nAppropriate procedure selection, continuous medical follow up, and long term dietary and behavioral changes are key factors in achieving sustainable outcomes and improving quality of life."
               },
               "type": "p"
-            },
-            {
-              "text": {
-                "ar": "هذا المقال معلومات عامة، ولا يمكن تحديد مدى ملاءمة جراحات السمنة لك إلا بعد تقييم طبي شخصي.",
-                "en": "This article is general information. Whether bariatric surgery is appropriate for you can only be decided after a personal medical assessment."
-              },
-              "type": "note"
             }
           ],
           "slug": "understanding-bariatric-surgery",
-          "image": "activeLifestyle",
+          "image": {
+            "assetId": "eb109bca-cbec-403a-a600-2f319c998937"
+          },
           "title": {
-            "ar": "فهم جراحات السمنة",
-            "en": "Understanding bariatric surgery"
+            "ar": "جراحات السمنة بالمنظار وتكميم المعدة",
+            "en": "Laparoscopic Bariatric Surgery and Sleeve Gastrectomy"
           },
           "excerpt": {
-            "ar": "ما جراحات السمنة، وكيف تعمل الإجراءات الشائعة، ومن قد يكون مرشّحًا لها، ولماذا تُعد المتابعة طويلة المدى ضرورية.",
-            "en": "What bariatric surgery is, how the common procedures work, who may be considered and why long-term follow-up matters."
+            "ar": "تمثل جراحات السمنة بالمنظار أحد الخيارات العلاجية للتعامل مع السمنة المفرطة والمشكلات الصحية المرتبطة بها. وتتنوع الإجراءات بين تكميم المعدة وتحويل المسار وعملية الساسي، حيث يتم اختيار الإجراء المناسب بناءً على التقييم الطبي والحالة الصحية لكل مريض، بهدف تحقيق فقدان وزن مستدام وتحسين جودة الحياة.\n\n",
+            "en": "Laparoscopic bariatric surgery represents a treatment option for managing severe obesity and its associated health conditions. Procedures include sleeve gastrectomy, gastric bypass, and SASI surgery, with the appropriate approach selected according to individual medical assessment and health status to support sustainable weight loss and improve quality of life.\n\n"
           },
           "category": {
             "ar": "جراحات السمنة",
@@ -2640,15 +2657,29 @@
           "body": [
             {
               "text": {
-                "ar": "الاستشارة الجراحية الأولى فرصة لتفهم ما يحدث وما الخيارات المتاحة لك وما يتضمنه كل خيار. وقليل من الاستعداد يساعدك على الاستفادة من هذا الوقت والخروج بإجابات واضحة.",
-                "en": "A first surgical consultation is an opportunity to understand what is happening, what your options are and what each choice involves. A little preparation helps you use that time well and leave with clear answers."
+                "ar": "قد يواجه بعض الأشخاص صعوبة في التخلص من الدهون المتراكمة في مناطق معينة من الجسم رغم الالتزام بالأنظمة الغذائية وممارسة التمارين الرياضية. كما قد يؤدي فقدان الوزن بصورة كبيرة أو تكرار الحمل والولادة إلى ظهور ترهلات جلدية يصعب التعامل معها بالطرق التقليدية.\n\nوتأتي جراحات تنسيق القوام للتعامل مع هذه التغيرات من خلال إزالة الدهون الموضعية أو الجلد الزائد أو الجمع بين الإجراءين، وفقًا للاحتياجات الفعلية لكل حالة.\n\nولا تهدف هذه الجراحات إلى علاج السمنة أو إنقاص الوزن بصورة كبيرة، وإنما تركز على تحسين شكل الجسم والتناسق بين مناطقه المختلفة.",
+                "en": "Some individuals experience difficulty addressing fat accumulation in specific body areas despite following healthy diets and exercising regularly. Significant weight loss or repeated pregnancies may also lead to excess skin that cannot be effectively addressed through conventional methods.\n\nBody contouring surgery addresses these changes by removing localized fat deposits, excess skin, or a combination of both, depending on individual needs.\n\nThese procedures are not intended to treat obesity or achieve significant weight loss. Instead, they focus on improving body shape and restoring proportions between different areas."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "ماذا تحضر معك",
-                "en": "What to bring"
+                "ar": "ما الفرق بين شد البطن وشفط الدهون؟\n\n",
+                "en": "What Is the Difference Between Abdominoplasty and Liposuction?\n\n"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يختلف الهدف من كل إجراء وفقًا للمشكلة الأساسية التي يعاني منها المريض. ففي حالات تجمع الدهون الموضعية مع وجود مرونة جيدة بالجلد، قد يكون شفط الدهون خيارًا مناسبًا لتحسين شكل المنطقة المستهدفة.\n\nأما في الحالات المصحوبة بجلد زائد وترهلات واضحة أو انفصال في عضلات البطن، فقد تكون جراحة شد البطن أكثر ملاءمة، حيث يمكن من خلالها إزالة الجلد الزائد وإصلاح انفصال العضلات عند الحاجة.\n\nوفي بعض الحالات، يمكن الجمع بين شد البطن وشفط الدهون خلال خطة جراحية واحدة أو على مراحل، بعد تقييم مدى أمان الإجراء.\n\n",
+                "en": "The purpose of each procedure depends on the patient's underlying concern. In cases involving localized fat accumulation with good skin elasticity, liposuction may be an appropriate option for improving the contours of the targeted area.\n\nWhen excess skin, significant abdominal laxity, or separation of the abdominal muscles is present, abdominoplasty may be more suitable, as it allows excess skin removal and repair of separated muscles when necessary.\n\nIn selected cases, abdominoplasty and liposuction may be combined within a single surgical plan or performed in stages following an assessment of procedural safety.\n\n"
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "جراحة شد البطن وأنواعها\n\n",
+                "en": "Abdominoplasty and Its Types\n\n"
               },
               "type": "h2"
             },
@@ -2656,90 +2687,73 @@
               "type": "list",
               "items": [
                 {
-                  "ar": "التقارير الطبية السابقة وملخصات الخروج من المستشفى",
-                  "en": "Previous medical reports and hospital discharge summaries"
+                  "ar": "شد البطن الكامل: للتعامل مع الترهلات الممتدة في الجزء العلوي والسفلي من البطن.",
+                  "en": "Full abdominoplasty: Addresses excess skin in the upper and lower abdomen."
                 },
                 {
-                  "ar": "صور الأشعة أو أقراصها مع تقاريرها المكتوبة",
-                  "en": "Scan images or CDs, together with their written reports"
+                  "ar": "شد البطن المصغر: يُستخدم لبعض الحالات التي تتركز فيها الترهلات أسفل السرة.",
+                  "en": "Mini abdominoplasty: May be suitable for selected cases where laxity is concentrated below the navel."
                 },
                 {
-                  "ar": "نتائج تحاليل الدم الحديثة",
-                  "en": "Recent blood test results"
-                },
-                {
-                  "ar": "قائمة بجميع الأدوية والمكمّلات وجرعاتها",
-                  "en": "A list of all medications and supplements, with doses"
-                },
-                {
-                  "ar": "تفاصيل العمليات السابقة وأي تفاعلات مع التخدير",
-                  "en": "Details of previous operations and any reactions to anaesthesia"
-                },
-                {
-                  "ar": "في استشارات السمنة: نبذة عن تاريخ وزنك ومحاولاتك السابقة لإنقاصه",
-                  "en": "For weight-management consultations: a short history of your weight and previous attempts to lose it"
+                  "ar": "شد البطن الممتد: قد يكون مناسبًا للحالات التي تمتد فيها الترهلات إلى الجانبين، خاصة بعد فقدان وزن كبير.",
+                  "en": "Extended abdominoplasty: May be appropriate when excess skin extends toward the flanks, particularly after significant weight loss."
                 }
               ]
             },
             {
               "text": {
-                "ar": "فكّر في أعراضك",
-                "en": "Think about your symptoms"
+                "ar": "الحالات المناسبة لجراحات تنسيق القوام\n\n",
+                "en": "Suitable Candidates for Body Contouring Surgery"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "دوّن متى بدأت الأعراض، وما الذي يخففها أو يزيدها، وكيف تؤثر في حياتك اليومية. وإذا كانت الأعراض تأتي وتذهب، فإن مفكرة قصيرة في الأيام السابقة للزيارة قد تكون مفيدة جدًا.",
-                "en": "Note when your symptoms started, what makes them better or worse and how they affect your daily life. If symptoms come and go, a short diary in the days before your visit can be very helpful."
+                "ar": "تكون جراحات شد البطن وشفط الدهون أكثر ملاءمة للأشخاص الذين يتمتعون بحالة صحية مستقرة ووزن مستقر نسبيًا، مع وجود دهون موضعية أو ترهلات تؤثر على تناسق الجسم.\n\nوقد يستفيد منها الأشخاص بعد فقدان الوزن بصورة كبيرة، أو السيدات اللاتي يعانين من تغيرات بمنطقة البطن بعد الحمل والولادة، أو الأشخاص الذين يعانون من تجمعات دهنية يصعب التعامل معها بالطرق التقليدية.\n\nويجب تقييم التوقعات الخاصة بالنتائج ومناقشة احتمالية وجود ندبات جراحية، بالإضافة إلى تأثير تغيرات الوزن أو الحمل مستقبلًا على النتائج.",
+                "en": "Abdominoplasty and liposuction are generally more suitable for individuals with stable health and relatively stable body weight who have localized fat deposits or excess skin affecting body proportions.\n\nPotential candidates include individuals following significant weight loss, women experiencing abdominal changes after pregnancy and childbirth, and people with localized fat deposits that are difficult to address through conventional methods.\n\nExpected outcomes, potential surgical scars, and the effects of future weight fluctuations or pregnancy on results should also be discussed during medical assessment."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "اكتب أسئلتك",
-                "en": "Write down your questions"
+                "ar": "التقييم الطبي والاستعداد قبل الجراحة\n\n",
+                "en": "Medical Assessment and Surgical Preparation\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "من السهل أن تنسى أسئلتك أثناء الموعد. لذا فإن كتابتها مسبقًا، واصطحاب شخص تثق به إن رغبت، يساعدك على الخروج وأنت على دراية كاملة. ولا يوجد سؤال غير مهم.",
-                "en": "It is easy to forget questions during an appointment. Writing them down — and bringing someone you trust, if you would like — helps you leave feeling informed. There are no unimportant questions."
+                "ar": "يبدأ التخطيط للجراحة بالفحص السريري لتقييم توزيع الدهون ومرونة الجلد وحالة العضلات، بالإضافة إلى مراجعة التاريخ المرضي والأدوية المستخدمة وأي عمليات سابقة.\n\nوقد يحتاج المريض إلى إجراء تحاليل وفحوصات للتأكد من ملاءمته للتخدير والجراحة. كما قد يوصي الطبيب بالتوقف عن التدخين وتنظيم بعض الأدوية تحت إشراف طبي قبل العملية.\n\nوتساعد هذه المرحلة على وضع خطة جراحية مناسبة وتحديد الأهداف المتوقعة بصورة واقعية.",
+                "en": "Surgical planning begins with a clinical examination to evaluate fat distribution, skin elasticity, and muscle condition, along with a review of medical history, medications, and previous operations.\n\nPatients may require laboratory tests and additional assessments to determine their suitability for anesthesia and surgery. The surgeon may also recommend smoking cessation and medication adjustments under medical supervision.\n\nThis stage helps establish an appropriate surgical plan and realistic treatment objectives.\n\n"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "ماذا يحدث خلال الزيارة",
-                "en": "What happens during the visit"
+                "ar": "الحفاظ على نتائج شد البطن وشفط الدهون\n\n",
+                "en": "Maintaining Abdominoplasty and Liposuction Results\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "توقّع حوارًا حول تاريخك المرضي وأهدافك، ثم فحصًا سريريًا ونقاشًا حول الحاجة إلى فحوصات إضافية. وإذا كانت الجراحة خيارًا مطروحًا، تُشرح فوائدها ومخاطرها وبدائلها ومرحلة التعافي، لتتخذ قرارك في الوقت الذي يناسبك.",
-                "en": "Expect a conversation about your history and goals, a physical examination and a discussion of whether further tests are needed. If surgery is an option, its benefits, risks, alternatives and recovery are explained so you can decide in your own time."
+                "ar": "تظهر النتائج بصورة تدريجية مع انخفاض التورم والتئام الأنسجة، وقد يستغرق استقرار الشكل النهائي عدة أشهر.\n\nويساعد الحفاظ على وزن مستقر واتباع نظام غذائي متوازن وممارسة النشاط البدني بعد السماح الطبي على المحافظة على تناسق القوام.\n\nوتظل جراحات تنسيق القوام جزءًا من خطة متكاملة لتحسين شكل الجسم، وليست بديلًا عن التغذية الصحية أو الوسائل العلاجية المخصصة للسمنة.",
+                "en": "Results become progressively visible as swelling decreases and tissues heal. Final contours may take several months to stabilize.\n\nMaintaining a stable weight, following balanced nutrition, and engaging in physical activity after medical clearance can help preserve body proportions.\n\nBody contouring surgery remains part of a comprehensive approach to improving body shape rather than a substitute for healthy nutrition or medical obesity treatment."
               },
               "type": "p"
-            },
-            {
-              "text": {
-                "ar": "إذا اشتدت أعراضك فجأة، كألم شديد أو قيء مستمر أو حمى، فاطلب رعاية طبية عاجلة ولا تنتظر موعدك المحدد.",
-                "en": "If your symptoms suddenly become severe — for example intense pain, persistent vomiting or fever — seek urgent medical care rather than waiting for a scheduled appointment."
-              },
-              "type": "note"
             }
           ],
           "slug": "preparing-for-your-surgical-consultation",
-          "image": "consultation",
+          "image": {
+            "assetId": "a8c7fdca-88ad-4d5a-8884-db9efdd0fd31"
+          },
           "title": {
-            "ar": "كيف تستعد لاستشارتك الجراحية",
-            "en": "Preparing for your surgical consultation"
+            "ar": "شد البطن وشفط الدهون",
+            "en": "Abdominoplasty and Liposuction"
           },
           "excerpt": {
-            "ar": "دليل عملي لما تحضره معك وما تسأل عنه، وكيف تستفيد أقصى استفادة من موعدك الأول.",
-            "en": "A practical guide to what to bring, what to ask and how to get the most from your first appointment."
+            "ar": "تساعد جراحات شد البطن وشفط الدهون على التعامل مع التغيرات التي تطرأ على شكل الجسم نتيجة فقدان الوزن أو الحمل والولادة أو تراكم الدهون الموضعية. ويعتمد اختيار الإجراء المناسب على تقييم توزيع الدهون ومرونة الجلد وحالة عضلات البطن، بهدف تحسين تناسق القوام بصورة تتناسب مع طبيعة الجسم.\n\n",
+            "en": "Abdominoplasty and liposuction help address changes in body shape resulting from weight loss, pregnancy, childbirth, or localized fat accumulation. The appropriate procedure is selected based on fat distribution, skin elasticity, and abdominal muscle condition to improve body contours in harmony with individual anatomy.\n\n"
           },
           "category": {
             "ar": "الاستشارة",
@@ -2754,29 +2768,29 @@
           "body": [
             {
               "text": {
-                "ar": "جراحة المناظير، أو الجراحة طفيفة التوغل، هي طريقة لإجراء العمليات داخل البطن عبر عدة فتحات صغيرة بدلًا من شق جراحي واحد كبير.",
-                "en": "Laparoscopic surgery — often called keyhole or minimally invasive surgery — is a way of operating inside the abdomen through several small incisions instead of one larger opening."
+                "ar": "تضم أمراض منطقة الشرج مجموعة من الحالات التي تصيب الأنسجة والأوعية الدموية والعضلات المحيطة بفتحة الشرج. وقد تظهر هذه المشكلات في صورة ألم أثناء التبرز أو نزيف أو تورم أو إفرازات متكررة، مما يؤثر على راحة المريض وقدرته على ممارسة حياته بصورة طبيعية.\n\nوقد تتشابه الأعراض بين العديد من هذه الأمراض، إلا أن أسباب الإصابة وطرق العلاج تختلف بشكل كبير من حالة إلى أخرى. لذلك فإن الاعتماد على الأعراض وحدها أو استخدام الأدوية دون تشخيص قد يؤدي إلى تأخر العلاج المناسب.\nويساعد الفحص الطبي المتخصص على تحديد طبيعة المشكلة واستبعاد الحالات الأخرى التي قد تسبب أعراضًا مشابهة.",
+                "en": "Anorectal conditions include a range of disorders affecting the tissues, blood vessels, and muscles surrounding the anus. These problems may cause pain during bowel movements, bleeding, swelling, or recurrent discharge, affecting patients' comfort and ability to perform daily activities.\n\nAlthough several anorectal conditions share similar symptoms, their causes and treatment approaches can differ significantly. Relying solely on symptoms or using medications without a proper diagnosis may delay appropriate treatment.\nA specialized medical examination helps identify the underlying problem and rule out other conditions that may produce similar symptoms."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "كيف تتم؟",
-                "en": "How it works"
+                "ar": "الشرخ الشرجي الحاد والمزمن\n\n",
+                "en": "Acute and Chronic Anal Fissures\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "يُنفخ البطن بلطف بغاز ثاني أكسيد الكربون لتوفير مساحة للعمل، ثم تنقل كاميرا رفيعة تُسمى المنظار صورة مكبّرة إلى شاشة، ويستخدم الجرّاح أدوات طويلة ودقيقة تُدخل عبر فتحات صغيرة لإجراء العملية.",
-                "en": "The abdomen is gently inflated with carbon dioxide gas to create space. A thin camera, the laparoscope, sends a magnified image to a screen, and the surgeon uses long, fine instruments passed through small ports to carry out the operation."
+                "ar": "الشرخ الشرجي هو تمزق صغير في الأنسجة المبطنة للقناة الشرجية، ويحدث غالبًا نتيجة مرور براز صلب أو الإصابة بالإمساك المتكرر. وقد يرتبط أيضًا بالإسهال المستمر أو بعض الحالات المرضية الأخرى.\n\nويُعد الألم الحاد أثناء التبرز أو بعده من أبرز أعراض الشرخ الشرجي، وقد يكون مصحوبًا بظهور كمية بسيطة من الدم الأحمر.\n\nيمكن أن تلتئم بعض حالات الشرخ الحاد باستخدام العلاج التحفظي وتنظيم حركة الأمعاء، بينما قد يتحول الشرخ إلى حالة مزمنة نتيجة استمرار التقلص العضلي وضعف الالتئام، مما يستدعي تقييم الخيارات العلاجية الأخرى.\n\nوقد تشمل هذه الخيارات الأدوية الموضعية أو حقن البوتولينوم أو التدخل الجراحي في الحالات المناسبة، مع مراعاة الحفاظ على وظيفة العضلات المسؤولة عن التحكم في الإخراج.",
+                "en": "An anal fissure is a small tear in the lining of the anal canal, commonly caused by passing hard stools or recurrent constipation. It may also be associated with persistent diarrhea or certain underlying medical conditions.\n\nSharp pain during or after bowel movements is one of the main symptoms of an anal fissure and may be accompanied by a small amount of bright red blood.\n\nSome acute fissures heal with conservative treatment and improved bowel habits. However, persistent muscle spasm and impaired healing may lead to a chronic fissure, requiring evaluation of additional treatment options.\n\nThese options may include topical medications, botulinum toxin injections, or surgical intervention in suitable cases, with attention to preserving the muscles responsible for bowel control."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "عمليات تُجرى غالبًا بالمنظار",
-                "en": "Procedures often performed this way"
+                "ar": "أعراض تستدعي التقييم الطبي\n\n\n",
+                "en": "Symptoms Requiring Medical Assessment\n\n\n"
               },
               "type": "h2"
             },
@@ -2784,208 +2798,103 @@
               "type": "list",
               "items": [
                 {
-                  "ar": "استئصال المرارة",
-                  "en": "Gallbladder removal (cholecystectomy)"
+                  "ar": "نزيف متكرر أثناء التبرز.",
+                  "en": "Recurrent bleeding during bowel movements."
                 },
                 {
-                  "ar": "كثير من عمليات إصلاح الفتق",
-                  "en": "Many hernia repairs"
+                  "ar": "ألم مستمر أو متزايد في منطقة الشرج.",
+                  "en": "Persistent or increasing anal pain."
                 },
                 {
-                  "ar": "استئصال الزائدة الدودية",
-                  "en": "Appendix removal"
+                  "ar": "ظهور تورم أو كتلة حول فتحة الشرج.",
+                  "en": "Swelling or a lump around the anus."
                 },
                 {
-                  "ar": "معظم جراحات السمنة مثل تكميم المعدة",
-                  "en": "Most bariatric procedures, such as sleeve gastrectomy"
+                  "ar": "إفرازات متكررة أو خروج صديد.",
+                  "en": "Recurrent discharge or pus drainage."
+                },
+                {
+                  "ar": "تدلي الأنسجة خارج فتحة الشرج.",
+                  "en": "Prolapse of tissue outside the anus."
+                },
+                {
+                  "ar": "ارتفاع درجة الحرارة المصحوب بألم وتورم.",
+                  "en": "Fever accompanied by pain and swelling."
                 }
               ]
             },
             {
               "text": {
-                "ar": "المزايا المحتملة",
-                "en": "Potential advantages"
+                "ar": "الناسور الشرجي والخراج حول فتحة الشرج\n\n",
+                "en": "Anal Fistulas and Perianal Abscesses\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "مقارنةً بالجراحة المفتوحة، ترتبط جراحات المناظير غالبًا بألم أقل بعد العملية وندبات أصغر وإقامة أقصر في المستشفى وعودة أسرع إلى الأنشطة المعتادة. وهذه اتجاهات عامة، إذ تختلف التجربة من شخص لآخر.",
-                "en": "Compared with open surgery, laparoscopic procedures are often associated with less pain after the operation, smaller scars, a shorter hospital stay and a quicker return to normal activities. These are general tendencies; individual experiences differ."
+                "ar": "ينشأ الخراج الشرجي نتيجة تجمع الصديد في الأنسجة المحيطة بالقناة الشرجية، وغالبًا ما يرتبط بعدوى في إحدى الغدد الشرجية. وقد يؤدي ذلك إلى ألم شديد وتورم وارتفاع في درجة الحرارة.\n\nوفي بعض الحالات، قد يتكون بعد الخراج مسار غير طبيعي يصل بين القناة الشرجية والجلد المحيط بها، ويُعرف هذا المسار بالناسور الشرجي.\n\nوقد يتسبب الناسور في ظهور إفرازات متكررة أو التهابات أو تورم يعود بصورة مستمرة. ويحتاج العلاج إلى تقييم دقيق لمسار الناسور وعلاقته بالعضلات المحيطة بفتحة الشرج لاختيار الإجراء المناسب وتقليل احتمالية التأثير على التحكم في الإخراج.",
+                "en": "A perianal abscess develops when pus accumulates in tissues surrounding the anal canal, often due to an infection in one of the anal glands. This may cause severe pain, swelling, and fever.\n\nIn some cases, an abscess may lead to the development of an abnormal tract connecting the anal canal to the surrounding skin, known as an anal fistula.\n\nAnal fistulas may cause recurrent discharge, inflammation, or repeated swelling. Treatment requires careful assessment of the fistula's pathway and its relationship to the surrounding muscles to select an appropriate procedure and minimize the risk of impaired bowel control."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "لماذا لا تكون دائمًا الخيار الصحيح؟",
-                "en": "Why it is not always the right choice"
+                "ar": "متى تصبح جراحات الشرج والبواسير ضرورية؟\n\n",
+                "en": "When Is Anorectal and Hemorrhoid Surgery Necessary?\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "قد تجعل العمليات السابقة في البطن أو بعض الحالات الطبية أو ما يُكتشف أثناء الجراحة الأسلوبَ المفتوح أكثر أمانًا. وأحيانًا تبدأ العملية بالمنظار ثم تُحوَّل إلى جراحة مفتوحة، وهذا قرار يهدف إلى السلامة وليس فشلًا. ويُناقش معك الأسلوب الأنسب مسبقًا.",
-                "en": "Previous abdominal operations, certain medical conditions or findings during surgery can make an open approach safer. Sometimes an operation that starts laparoscopically is converted to open surgery — a safety decision, not a failure. The most suitable approach is discussed with you beforehand."
+                "ar": "لا تحتاج جميع أمراض الشرج إلى تدخل جراحي، إذ يمكن التعامل مع العديد من حالات البواسير والشرخ الشرجي من خلال تنظيم حركة الأمعاء وزيادة تناول الألياف والسوائل واستخدام العلاجات الموصوفة.\n\nومع ذلك، قد يصبح التدخل الجراحي أو أحد الإجراءات العلاجية ضروريًا عند استمرار الأعراض رغم العلاج التحفظي أو وجود تدلٍ متقدم للبواسير أو شرخ مزمن لا يستجيب للعلاج.\n\nكما تحتاج معظم حالات الخراج الشرجي إلى التصريف الجراحي، بينما يتطلب الناسور عادةً تقييمًا متخصصًا لاختيار الإجراء المناسب لطبيعة مساره.",
+                "en": "Not all anorectal conditions require surgical intervention. Many cases of hemorrhoids and anal fissures can be managed by regulating bowel habits, increasing fiber and fluid intake, and using prescribed treatments.\n\nHowever, surgery or another therapeutic procedure may become necessary when symptoms persist despite conservative management, advanced hemorrhoidal prolapse occurs, or a chronic fissure fails to respond to treatment.\n\nMost perianal abscesses require surgical drainage, while anal fistulas generally require specialized evaluation to determine the appropriate procedure according to the anatomy of the fistula"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "سيشرح لك الجرّاح الأسلوب الموصى به في حالتك وأسباب اختياره.",
-                "en": "Your surgeon will explain which approach is recommended in your case, and why."
+                "ar": "التقنيات العلاجية والجراحية المتاحة\n\n",
+                "en": "Available Medical and Surgical Techniques\n\n"
               },
-              "type": "note"
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تتنوع طرق العلاج وفقًا لطبيعة الإصابة ودرجتها، وقد تشمل الإجراءات المستخدمة لعلاج البواسير الربط باستخدام الحلقات المطاطية أو الاستئصال الجراحي أو بعض تقنيات الليزر للحالات المختارة.\n\nأما الناسور الشرجي، فتختلف طريقة علاجه بحسب مدى امتداده وعلاقته بالعضلات الشرجية، وقد تشمل فتح مسار الناسور أو استخدام الخيط الجراحي أو تقنيات تهدف إلى الحفاظ على العضلات.\n\nولا توجد تقنية واحدة تناسب جميع الحالات، إذ يعتمد القرار العلاجي على نتائج الفحص والتشخيص ومدى تعقيد الإصابة والموازنة بين الفوائد والمخاطر المحتملة.",
+                "en": "Treatment approaches vary according to the type and severity of the condition. Procedures used for hemorrhoids may include rubber band ligation, surgical hemorrhoidectomy, or selected laser techniques.\n\nAnal fistula treatment depends on the extent of the tract and its relationship to the anal sphincter muscles. Options may include fistulotomy, seton placement, or sphincter preserving techniques.\n\nNo single technique is suitable for every patient. Treatment decisions depend on clinical assessment, diagnostic findings, condition complexity, and the balance between potential benefits and risks. "
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الوقاية وتقليل احتمالية تكرار الإصابة\n\n",
+                "en": "Prevention and Reducing the Risk of Recurrence\n\n"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يساعد الحفاظ على حركة أمعاء منتظمة وتجنب الإمساك المزمن والضغط الشديد أثناء التبرز على تقليل احتمالية تكرار بعض أمراض الشرج.\n\nكما يُنصح بتجنب الجلوس لفترات طويلة على المرحاض، والاهتمام بالنشاط البدني والتغذية المتوازنة، وعدم تأجيل التقييم الطبي عند عودة الأعراض.\n\nويمثل التشخيص الدقيق واختيار العلاج المناسب والالتزام بالمتابعة الطبية الركائز الأساسية للتعامل مع أمراض الشرج وتحسين جودة حياة المريض.",
+                "en": "Maintaining regular bowel movements and avoiding chronic constipation and excessive straining can help reduce the risk of recurrence of certain anorectal conditions.\n\nPatients are also encouraged to avoid prolonged toilet sitting, maintain physical activity and balanced nutrition, and seek medical assessment if symptoms return.\n\nAccurate diagnosis, appropriate treatment selection, and adherence to medical follow up are fundamental to managing anorectal conditions and improving patients' quality of life."
+              },
+              "type": "p"
             }
           ],
           "slug": "what-is-laparoscopic-surgery",
-          "image": "surgicalTeam",
+          "image": {
+            "assetId": "052de99e-d9dd-463c-ad48-8d8b6a52ded5"
+          },
           "title": {
-            "ar": "ما هي جراحة المناظير؟",
-            "en": "What is laparoscopic surgery?"
+            "ar": "جراحات الشرج والبواسير",
+            "en": "Anorectal and Hemorrhoid Surgery"
           },
           "excerpt": {
-            "ar": "كيف تعمل جراحة المناظير، وما مزاياها المحتملة، ولماذا لا تكون الخيار الصحيح لكل مريض.",
-            "en": "How keyhole surgery works, its potential advantages, and why it is not the right choice for every patient."
+            "ar": "تُعد البواسير والشرخ الشرجي والناسور الشرجي من المشكلات الصحية التي قد تؤثر بصورة واضحة على الراحة وممارسة الأنشطة اليومية. وتتنوع طرق العلاج بين العلاج التحفظي والإجراءات محدودة التدخل والجراحات المختلفة، ويتم تحديد الطريقة المناسبة بعد التشخيص الدقيق وتقييم شدة الأعراض وطبيعة الإصابة.\n\n",
+            "en": "Hemorrhoids, anal fissures, and anal fistulas are common health conditions that can significantly affect comfort and daily activities. Treatment options range from conservative management to minimally invasive procedures and surgical interventions, with the appropriate approach determined following accurate diagnosis and assessment of symptom severity.\n\n"
           },
           "category": {
             "ar": "جراحة المناظير",
             "en": "Laparoscopic surgery"
-          },
-          "isPlaceholder": true
-        }
-      },
-      {
-        "slug": "questions-to-ask-before-surgery",
-        "content": {
-          "body": [
-            {
-              "text": {
-                "ar": "فهمك لعمليتك جزء من الرعاية الجيدة. وهذه الأسئلة تساعدك على توجيه الحوار مع جرّاحك؛ ولست مضطرًا لطرحها كلها، ويمكنك دائمًا أن تسأل المزيد.",
-                "en": "Understanding your operation is part of good care. These questions can help guide the conversation with your surgeon — you do not need to ask them all, and you can always ask more."
-              },
-              "type": "p"
-            },
-            {
-              "text": {
-                "ar": "عن التشخيص",
-                "en": "About the diagnosis"
-              },
-              "type": "h2"
-            },
-            {
-              "type": "list",
-              "items": [
-                {
-                  "ar": "ما المشكلة بالضبط، وكيف تم تأكيدها؟",
-                  "en": "What exactly is the problem, and how was it confirmed?"
-                },
-                {
-                  "ar": "ماذا يحدث إذا لم أُجرِ العملية أو إذا انتظرت؟",
-                  "en": "What happens if I do not have surgery, or if I wait?"
-                },
-                {
-                  "ar": "هل توجد خيارات غير جراحية تستحق التجربة أولًا؟",
-                  "en": "Are there non-surgical options worth trying first?"
-                }
-              ]
-            },
-            {
-              "text": {
-                "ar": "عن العملية",
-                "en": "About the operation"
-              },
-              "type": "h2"
-            },
-            {
-              "type": "list",
-              "items": [
-                {
-                  "ar": "ما الذي تتضمنه العملية، وهل ستكون بالمنظار أم مفتوحة؟",
-                  "en": "What does the operation involve — laparoscopic or open?"
-                },
-                {
-                  "ar": "ما أكثر المخاطر شيوعًا، وما أخطرها؟",
-                  "en": "What are the most common risks, and the most serious ones?"
-                },
-                {
-                  "ar": "ما نوع التخدير المستخدم؟",
-                  "en": "What type of anaesthesia will be used?"
-                },
-                {
-                  "ar": "كم سأبقى في المستشفى؟",
-                  "en": "How long will I stay in hospital?"
-                }
-              ]
-            },
-            {
-              "text": {
-                "ar": "عن التعافي",
-                "en": "About recovery"
-              },
-              "type": "h2"
-            },
-            {
-              "type": "list",
-              "items": [
-                {
-                  "ar": "ما مقدار الألم المتوقع، وكيف ستتم السيطرة عليه؟",
-                  "en": "How much pain should I expect, and how will it be managed?"
-                },
-                {
-                  "ar": "متى أعود إلى العمل والقيادة والرياضة وحمل الأشياء؟",
-                  "en": "When can I return to work, drive, exercise or lift?"
-                },
-                {
-                  "ar": "هل سيتغير نظامي الغذائي قبل العملية أو بعدها؟",
-                  "en": "Will my diet change before or after surgery?"
-                },
-                {
-                  "ar": "ما الأعراض التي تستدعي التواصل فورًا؟",
-                  "en": "Which symptoms mean I should get in touch straight away?"
-                }
-              ]
-            },
-            {
-              "text": {
-                "ar": "عن المتابعة",
-                "en": "About follow-up"
-              },
-              "type": "h2"
-            },
-            {
-              "type": "list",
-              "items": [
-                {
-                  "ar": "متى سيكون موعد المتابعة بعد العملية؟",
-                  "en": "When will I be seen again after the operation?"
-                },
-                {
-                  "ar": "بمن أتواصل إذا كان لديّ ما يقلقني؟",
-                  "en": "Who do I contact if I have a concern?"
-                }
-              ]
-            },
-            {
-              "text": {
-                "ar": "اصطحاب قائمة مكتوبة بأسئلتك إلى الموعد يضمن ألا يُنسى شيء مهم.",
-                "en": "Bringing a written list of questions to your appointment helps make sure nothing important is forgotten."
-              },
-              "type": "note"
-            }
-          ],
-          "slug": "questions-to-ask-before-surgery",
-          "image": "stethoscope",
-          "title": {
-            "ar": "أسئلة تطرحها قبل إجراء العملية",
-            "en": "Questions to ask before an operation"
-          },
-          "excerpt": {
-            "ar": "أسئلة واضحة تساعدك على فهم تشخيصك وخياراتك وما ستتضمنه مرحلة التعافي فعلًا.",
-            "en": "Clear questions that help you understand your diagnosis, your options and what recovery will really involve."
-          },
-          "category": {
-            "ar": "الاستعداد",
-            "en": "Preparation"
           },
           "isPlaceholder": true
         }
@@ -2996,43 +2905,57 @@
           "body": [
             {
               "text": {
-                "ar": "يبدأ التعافي فور انتهاء العملية، والأسابيع التالية لا تقل أهمية عن الإجراء نفسه. ويختلف التعافي من شخص لآخر، لكن بعض المبادئ تنطبق على معظم المرضى.",
-                "en": "Recovery begins as soon as an operation ends, and the weeks that follow matter as much as the procedure itself. Every recovery is different, but some principles apply to most patients."
+                "ar": "تحدث دوالي الخصية نتيجة توسع الأوردة الموجودة داخل كيس الصفن، والمسؤولة عن تصريف الدم من الخصية. ويشبه هذا التوسع في طبيعته الدوالي التي قد تظهر في أوردة الساقين، إلا أنه يحدث في منطقة لها دور مهم في الصحة الإنجابية.\n\nفي الظروف الطبيعية، تساعد الأوردة على نقل الدم بعيدًا عن الخصية والحفاظ على البيئة المناسبة لعملها. وعندما يحدث اضطراب في تدفق الدم الوريدي، قد يؤدي ذلك إلى تجمع الدم واتساع الأوردة وارتفاع درجة الحرارة المحيطة بالخصية.\n\nوقد تظهر دوالي الخصية دون أعراض واضحة لسنوات طويلة، بينما يعاني بعض المرضى من الألم أو الشعور بالثقل أو مشكلات مرتبطة بالخصوبة.",
+                "en": "Varicocele develops when the veins within the scrotum responsible for draining blood from the testicle become enlarged. This condition resembles varicose veins that may develop in the legs but occurs in an area that plays an important role in reproductive health.\n\nUnder normal circumstances, these veins help carry blood away from the testicle and maintain an appropriate environment for its function. Impaired venous blood flow may result in blood accumulation, vein enlargement, and increased temperature around the testicle.\n\nVaricocele may remain asymptomatic for many years, while some patients experience pain, heaviness, or fertility related problems.\n\n"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "في الأيام الأولى",
-                "en": "In the first days"
+                "ar": "أسباب الإصابة بدوالي الخصية\n\n",
+                "en": "Causes of Varicocele\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "اتبع التعليمات التي تتلقاها عند الخروج بشأن العناية بالجرح والأدوية والنشاط. ويُشجَّع عادةً على المشي الخفيف مبكرًا لأنه يدعم الدورة الدموية والتعافي. تناول المسكنات حسب الإرشادات، واسترح عندما تحتاج إلى ذلك.",
-                "en": "Follow the instructions you receive at discharge about wound care, medications and activity. Gentle walking is usually encouraged early, as it supports circulation and recovery. Take pain relief as advised, and rest when you need to."
+                "ar": "ترتبط دوالي الخصية في كثير من الحالات باضطراب آلية تصريف الدم عبر الأوردة المحيطة بالخصية، وقد تساهم طبيعة التكوين التشريحي للأوعية الدموية في ظهور هذه المشكلة.\n\nوتكون دوالي الخصية أكثر شيوعًا في الجانب الأيسر بسبب الاختلافات التشريحية في مسار الأوردة وطريقة اتصالها بالأوعية الدموية الأكبر، إلا أنها قد تظهر في الجانب الأيمن أو الجانبين معًا.\n\nوقد تبدأ الدوالي في مرحلة البلوغ وتزداد وضوحًا مع مرور الوقت، دون أن يعني ذلك بالضرورة حدوث تأثير على الخصوبة أو الحاجة إلى الجراحة.\n\nأما ظهور دوالي جديدة بصورة مفاجئة أو وجود علامات غير معتادة، فقد يستدعي إجراء فحوصات إضافية لاستبعاد أسباب أخرى.",
+                "en": "Varicocele is often associated with impaired venous drainage from the testicle. The anatomical structure of the surrounding blood vessels may contribute to the development of this condition.\n\nVaricoceles are more common on the left side due to anatomical differences in venous pathways and their connections to larger blood vessels. However, they may also occur on the right side or both sides.\n\nThe condition may begin during puberty and become more noticeable over time, without necessarily affecting fertility or requiring surgical intervention.\n\nSudden development of a varicocele or unusual clinical findings may require additional investigations to rule out other underlying causes."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "الأكل والشرب",
-                "en": "Eating and drinking"
+                "ar": "تأثير دوالي الخصية على الخصوبة\n\n",
+                "en": "Effects of Varicocele on Fertility\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "يعود كثير من المرضى إلى نظامهم الغذائي المعتاد بشكل تدريجي. أما بعد جراحات السمنة، فيتدرّج الغذاء على مراحل مخطّطة، من السوائل إلى الأطعمة اللينة ثم القوام العادي، ويبقى شرب كمية كافية من السوائل أمرًا أساسيًا.",
-                "en": "Many patients return to their usual diet gradually. After bariatric surgery, diet progresses in planned stages — from liquids to soft foods to regular textures — and staying well hydrated is essential."
+                "ar": "تحتاج عملية إنتاج الحيوانات المنوية إلى بيئة مناسبة داخل الخصية، بما يشمل الحفاظ على درجة حرارة أقل نسبيًا من درجة حرارة الجسم الداخلية.\n\nوقد يؤدي اضطراب تصريف الدم الناتج عن دوالي الخصية إلى تغير درجة الحرارة وزيادة الإجهاد التأكسدي داخل الأنسجة، مما قد يؤثر على عملية إنتاج الحيوانات المنوية.\n\nويختلف هذا التأثير من شخص إلى آخر، فقد يعاني بعض المرضى من انخفاض عدد الحيوانات المنوية أو ضعف حركتها أو تغير بعض خصائصها، بينما يحتفظ آخرون بقدرة إنجابية طبيعية رغم وجود الدوالي.\n\nلذلك فإن وجود دوالي الخصية لا يعني بالضرورة الإصابة بالعقم، ولا يمكن تقييم تأثيرها على الخصوبة دون الفحوصات المناسبة.",
+                "en": "Sperm production requires an appropriate testicular environment, including a temperature slightly lower than internal body temperature.\n\nImpaired venous drainage caused by varicocele may alter local temperature and increase oxidative stress within the tissues, potentially affecting sperm production.\n\nThese effects vary among individuals. Some patients may experience reduced sperm count, impaired motility, or changes in sperm characteristics, while others maintain normal fertility despite having a varicocele.\n\nTherefore, the presence of a varicocele does not necessarily indicate infertility, and its effects on reproductive health cannot be determined without appropriate investigation"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "العلامات التحذيرية",
-                "en": "Warning signs"
+                "ar": "تشخيص دوالي الخصية وتحديد درجتها\n\n\n",
+                "en": "Diagnosis and Grading of Varicocele\n\n\n"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يبدأ تشخيص دوالي الخصية بالفحص السريري، وقد يتم تقييم الأوردة أثناء الوقوف أو الاستلقاء لتحديد مدى وضوحها وطبيعة الإصابة.\n\nوقد يحتاج الطبيب إلى إجراء أشعة دوبلر بالموجات فوق الصوتية لتقييم حجم الأوردة واتجاه تدفق الدم وقياس حجم الخصيتين، خاصة إذا لم تكن نتائج الفحص السريري واضحة.\n\nوفي حالات تأخر الإنجاب، يمكن طلب تحليل السائل المنوي لتقييم العدد والحركة والشكل، وقد يحتاج المريض إلى تكرار التحليل أو إجراء فحوصات هرمونية عند الضرورة.\n\nويساعد الجمع بين نتائج هذه الفحوصات على تحديد مدى تأثير الدوالي واختيار خطة المتابعة أو العلاج المناسبة.\n\n",
+                "en": "Varicocele diagnosis begins with a clinical examination. The veins may be assessed while the patient is standing or lying down to determine their prominence and characteristics.\n\nDoppler ultrasound may be required to evaluate vein diameter, blood flow direction, and testicular size, particularly when clinical examination findings are unclear.\n\nIn cases involving fertility concerns, semen analysis may be requested to evaluate sperm count, motility, and morphology. Repeat testing or hormonal assessments may also be necessary.\n\nCombining these findings helps determine the impact of the condition and establish an appropriate monitoring or treatment plan."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "متى تحتاج دوالي الخصية إلى تدخل جراحي؟",
+                "en": "When Does Varicocele Require Surgery?\n\n"
               },
               "type": "h2"
             },
@@ -3040,69 +2963,81 @@
               "type": "list",
               "items": [
                 {
-                  "ar": "حمى أو قشعريرة",
-                  "en": "Fever or chills"
+                  "ar": "وجود ألم مستمر لا يتحسن بالوسائل التحفظية المناسبة.",
+                  "en": "Persistent pain that does not improve with appropriate conservative treatment."
                 },
                 {
-                  "ar": "ألم متزايد لا تسيطر عليه الأدوية",
-                  "en": "Increasing pain that your medication does not control"
+                  "ar": "تأخر الإنجاب المصحوب بدوالٍ يمكن اكتشافها بالفحص السريري واضطرابات في تحليل السائل المنوي.",
+                  "en": "Infertility associated with a clinically detectable varicocele and abnormal semen parameters."
                 },
                 {
-                  "ar": "احمرار أو تورّم أو إفرازات من الجرح",
-                  "en": "Redness, swelling or discharge from a wound"
+                  "ar": "تأثر نمو الخصية بصورة واضحة لدى بعض المراهقين.",
+                  "en": "Significant impairment of testicular growth in selected adolescents."
                 },
                 {
-                  "ar": "قيء مستمر أو عدم القدرة على الاحتفاظ بالسوائل",
-                  "en": "Persistent vomiting or being unable to keep fluids down"
-                },
-                {
-                  "ar": "ضيق في التنفس أو ألم في الصدر أو تورّم مؤلم في الساق",
-                  "en": "Shortness of breath, chest pain, or a painful, swollen leg"
+                  "ar": "وجود تأثير وظيفي يستدعي العلاج بعد التقييم المتخصص.",
+                  "en": "Functional impairment requiring treatment following specialized assessment."
                 }
               ]
             },
             {
               "text": {
-                "ar": "إذا لاحظت أيًا من هذه العلامات، فتواصل مع العيادة فورًا أو اطلب رعاية طبية عاجلة.",
-                "en": "If you notice any of these, contact the clinic promptly or seek urgent medical care."
+                "ar": "التقنيات المستخدمة في علاج دوالي الخصية\n\n",
+                "en": "Techniques Used in Varicocele Treatment"
               },
-              "type": "p"
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "الربط الجراحي للأوردة المتأثرة.",
+                  "en": "Surgical ligation of the affected veins."
+                },
+                {
+                  "ar": "الجراحة باستخدام الميكروسكوب الجراحي.",
+                  "en": "Microsurgical varicocelectomy."
+                },
+                {
+                  "ar": "علاج دوالي الخصية بالمنظار في بعض الحالات.",
+                  "en": "Laparoscopic varicocele repair in selected cases."
+                },
+                {
+                  "ar": "إغلاق الأوردة باستخدام القسطرة والأشعة التداخلية لدى التخصص المعني.",
+                  "en": "Venous embolization performed by the relevant interventional radiology specialty."
+                }
+              ]
             },
             {
               "text": {
-                "ar": "لماذا تهمّ المتابعة؟",
-                "en": "Why follow-up matters"
+                "ar": "المتابعة وتقييم النتائج بعد العلاج\n\n",
+                "en": "Follow-Up and Assessment of Treatment Outcomes\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "تتيح زيارات المتابعة الاطمئنان على التعافي ومراجعة النتائج ومعالجة أي مخاوف مبكرًا. وبعد جراحات السمنة تُعد المتابعة طويلة المدى، بما فيها فحوصات الحالة الغذائية، جزءًا أساسيًا من العلاج.",
-                "en": "Follow-up visits allow healing to be checked, results to be reviewed and concerns to be addressed early. After bariatric surgery, long-term follow-up — including nutritional checks — is an essential part of treatment."
+                "ar": "عند إجراء الجراحة بهدف تحسين الخصوبة، لا تظهر التغيرات في تحليل السائل المنوي بصورة فورية، إذ تحتاج عملية إنتاج الحيوانات المنوية إلى عدة أشهر.\n\nوقد يوصي الطبيب بإعادة تحليل السائل المنوي بعد نحو ثلاثة أشهر أو وفقًا لخطة المتابعة المحددة، لمقارنة النتائج وتقييم مدى الاستجابة للعلاج.\n\nوفي حالات الألم، تساعد المتابعة على تقييم درجة التحسن واستبعاد الأسباب الأخرى عند استمرار الأعراض.\n\nويظل التقييم الشامل واختيار العلاج المناسب والمتابعة المنتظمة من أهم العناصر التي تساعد على التعامل مع دوالي الخصية بصورة مدروسة.",
+                "en": "When surgery is performed to improve fertility, changes in semen analysis are not immediate, as sperm production requires several months.\n\nThe physician may recommend repeating semen analysis after approximately three months or according to the individual follow up plan to compare results and assess treatment response.\n\nIn cases involving pain, follow up helps evaluate symptom improvement and investigate other potential causes if discomfort persists.\n\nComprehensive assessment, appropriate treatment selection, and regular follow up remain essential components of effective varicocele management"
               },
               "type": "p"
-            },
-            {
-              "text": {
-                "ar": "خطة تعافيك الشخصية مقدّمة دائمًا على النصائح العامة. وإذا لم تكن متأكدًا، فاسأل.",
-                "en": "Your personal recovery plan always takes priority over general advice. If you are unsure, ask."
-              },
-              "type": "note"
             }
           ],
           "slug": "recovery-and-follow-up-after-surgery",
-          "image": "wardBeds",
+          "image": {
+            "assetId": "5a7c3c3b-8ab5-4a34-8aa7-6e9990c28a2b"
+          },
           "title": {
-            "ar": "التعافي والمتابعة بعد الجراحة",
-            "en": "Recovery and follow-up after surgery"
+            "ar": "دوالي الخصية",
+            "en": "Varicocele"
           },
           "excerpt": {
-            "ar": "ما الذي يساعد عادةً على التعافي، وما العلامات التحذيرية التي يجب معرفتها، ولماذا تهمّ مواعيد المتابعة.",
-            "en": "What usually helps recovery, the warning signs to know, and why follow-up appointments matter."
+            "ar": "دوالي الخصية من الحالات الصحية الشائعة لدى الرجال، وتحدث نتيجة توسع الأوردة المحيطة بالخصية، مما قد يؤثر على وظائفها وجودة الحيوانات المنوية لدى بعض المرضى. ويعتمد تحديد الحاجة إلى العلاج على الفحص السريري ونتائج الفحوصات ومدى تأثير الإصابة على الصحة الإنجابية والحياة اليومية.\n\n",
+            "en": "Varicocele is a common condition among men caused by enlargement of the veins surrounding the testicle. It may affect testicular function and sperm quality in certain patients. The need for treatment is determined through clinical examination, diagnostic findings, and assessment of its impact on reproductive health and daily life.\n\n"
           },
           "category": {
-            "ar": "التعافي",
-            "en": "Recovery"
+            "ar": "دوالي الخصية",
+            "en": "Varicocele"
           },
           "isPlaceholder": true
         }
@@ -3113,88 +3048,183 @@
           "body": [
             {
               "text": {
-                "ar": "السمنة حالة طبية طويلة المدى تتأثر بالعوامل الوراثية والهرمونات والبيئة والنوم والضغط النفسي وعوامل أخرى كثيرة. وهي ليست مجرد مسألة إرادة، وغالبًا ما يجمع العلاج الفعّال بين أكثر من أسلوب.",
-                "en": "Obesity is a long-term medical condition influenced by genetics, hormones, environment, sleep, stress and many other factors. It is not simply a matter of willpower, and effective treatment often combines more than one approach."
+                "ar": "تقع الغدة الدرقية في الجزء الأمامي من الرقبة، وتتكون من فصين يتصلان بجزء صغير من الأنسجة. وتفرز الغدة هرمونات تؤثر على عمليات التمثيل الغذائي ومستويات الطاقة ودرجة حرارة الجسم ومعدل ضربات القلب والعديد من الوظائف الحيوية الأخرى.\n\nوقد تتعرض الغدة الدرقية لاضطرابات تتعلق بزيادة أو نقص إفراز الهرمونات، أو تغيرات في حجم الغدة وتركيب أنسجتها، مثل التضخم وظهور العقيدات.\n\nوعلى الرغم من أن العديد من هذه الحالات يمكن التعامل معها بالعلاج الدوائي والمتابعة، فإن بعض الحالات تحتاج إلى التدخل الجراحي نتيجة طبيعة الإصابة أو تأثيرها على الأعضاء المحيطة.",
+                "en": "The thyroid gland is located at the front of the neck and consists of two lobes connected by a small section of tissue. It produces hormones that influence metabolism, energy levels, body temperature, heart rate, and numerous other vital functions.\n\nThe thyroid may be affected by disorders involving excessive or insufficient hormone production, as well as structural changes such as enlargement and nodule formation.\n\nAlthough many of these conditions can be managed with medications and monitoring, some require surgical intervention due to the nature of the disease or its effects on surrounding structures."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "نمط الحياة والتغذية",
-                "en": "Lifestyle and nutrition"
+                "ar": "تضخم الغدة الدرقية وتأثيره على الأعضاء المحيطة\n\n",
+                "en": "Thyroid Enlargement and Its Effects on Surrounding Structures\n\n"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "تشكّل التغييرات في أنماط الأكل والنشاط البدني والنوم أساس كل خطة علاجية. ويمكن لدعم أخصائي التغذية أو برنامج منظّم أن يجعل هذه التغييرات أكثر استدامة.",
-                "en": "Changes to eating patterns, physical activity and sleep form the foundation of every treatment plan. Support from a dietitian or a structured programme can make these changes more sustainable."
+                "ar": "قد يحدث تضخم الغدة الدرقية بصورة تدريجية نتيجة عدة أسباب، منها اضطرابات إفراز الهرمونات أو بعض أمراض المناعة الذاتية أو وجود عقيدات متعددة داخل الغدة.\n\nوفي بعض الحالات، يكون التضخم محدودًا ولا يسبب أعراضًا واضحة، بينما قد يؤدي التضخم الكبير إلى الضغط على القصبة الهوائية أو المريء، مما يسبب صعوبة في التنفس أو البلع أو الشعور بضغط مستمر في الرقبة.\n\nويعتمد التعامل مع تضخم الغدة على تحديد السبب وحجم التضخم ومدى تأثيره على وظائف الغدة والأعضاء المحيطة، وليس على حجمها فقط",
+                "en": "Thyroid enlargement may develop gradually due to various causes, including hormonal disorders, autoimmune conditions, or the presence of multiple thyroid nodules.\n\nIn some cases, enlargement is limited and causes no significant symptoms. Larger goiters may compress the trachea or esophagus, leading to breathing difficulties, swallowing problems, or a persistent sensation of pressure in the neck.\n\nManagement depends on the underlying cause, extent of enlargement, and its effects on thyroid function and surrounding structures rather than gland size alone.\n\n"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "الأدوية",
-                "en": "Medication"
+                "ar": "العقيدات الدرقية وتقييم طبيعتها\n\n",
+                "en": "Thyroid Nodules and Their Assessment"
               },
               "type": "h2"
             },
             {
               "text": {
-                "ar": "قد تساعد بعض الأدوية المرضى المناسبين على إدارة الوزن عند الجمع بينها وبين تغييرات نمط الحياة. ولها فوائدها وآثارها الجانبية وتكاليفها، ويجب أن يصفها الطبيب ويتابعها.",
-                "en": "Some medications can help with weight management for suitable patients when combined with lifestyle changes. They have their own benefits, side effects and costs, and should be prescribed and monitored by a doctor."
+                "ar": "العقيدات الدرقية هي تجمعات أو كتل تتكون داخل أنسجة الغدة، وقد تكون صلبة أو مملوءة بالسوائل أو تجمع بين النوعين.\n\nوتُكتشف بعض العقيدات أثناء الفحص السريري نتيجة ظهور تورم في الرقبة، بينما يتم اكتشاف البعض الآخر بصورة غير مقصودة خلال إجراء الأشعة لأسباب مختلفة.\n\nومعظم العقيدات الدرقية تكون حميدة، إلا أن بعضها قد يحتاج إلى فحوصات إضافية لتقييم احتمالية وجود تغيرات خبيثة.\n\nويعتمد التقييم على حجم العقيدة وخصائصها في الأشعة ونتائج الفحوصات الأخرى، بالإضافة إلى التاريخ المرضي وعوامل الخطورة لدى المريض.",
+                "en": "Thyroid nodules are growths or lumps that develop within thyroid tissue. They may be solid, fluid-filled, or contain a combination of both components.\n\nSome nodules are detected during clinical examination due to visible neck swelling, while others are discovered incidentally during imaging performed for unrelated reasons.\n\nMost thyroid nodules are benign, although some require additional investigations to assess the possibility of malignant changes.\n\nAssessment depends on nodule size, imaging characteristics, other diagnostic findings, medical history, and individual risk factors."
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "الخيارات الجراحية",
-                "en": "Surgical options"
+                "ar": "أعراض أمراض الغدة الدرقية\n\n",
+                "en": "Symptoms of Thyroid Disorders\n\n"
               },
               "type": "h2"
             },
             {
-              "text": {
-                "ar": "قد يُنظر في جراحات السمنة لبعض الأشخاص، خاصةً المصابين بسمنة شديدة أو بأمراض مرتبطة بالوزن. وهي تؤدي لدى كثير من المرضى إلى فقدان وزن أكبر وأكثر استدامة مقارنةً بالطرق الأخرى، لكنها تحمل مخاطر وتتطلب التزامًا بالمتابعة مدى الحياة.",
-                "en": "For some people — especially those with severe obesity or weight-related health conditions — bariatric surgery may be considered. For many patients it leads to greater and more sustained weight loss than other approaches, but it carries risks and requires a lifelong commitment to follow-up."
-              },
-              "type": "p"
+              "type": "list",
+              "items": [
+                {
+                  "ar": "ظهور تورم أو كتلة في الجزء الأمامي من الرقبة.",
+                  "en": "Swelling or a lump at the front of the neck."
+                },
+                {
+                  "ar": "صعوبة البلع أو الإحساس بوجود ضغط في الحلق.",
+                  "en": "Difficulty swallowing or a sensation of pressure in the throat."
+                },
+                {
+                  "ar": "صعوبة التنفس، خاصة مع التضخم الكبير.",
+                  "en": "Breathing difficulties, particularly with significant enlargement."
+                },
+                {
+                  "ar": "تغير الصوت أو استمرار بحة الصوت.",
+                  "en": "Voice changes or persistent hoarseness."
+                },
+                {
+                  "ar": "اضطرابات الوزن أو معدل ضربات القلب.",
+                  "en": "Changes in body weight or heart rate."
+                },
+                {
+                  "ar": "الشعور بالإرهاق أو تغير القدرة على تحمل الحرارة والبرودة.",
+                  "en": "Fatigue or altered tolerance to heat and cold."
+                }
+              ]
             },
             {
               "text": {
-                "ar": "اختيار المسار المناسب",
+                "ar": "متى يكون التدخل الجراحي للغدة الدرقية ضروريًا؟",
                 "en": "Choosing the right path"
               },
               "type": "h2"
             },
             {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "تضخم الغدة الذي يسبب ضغطًا على القصبة الهوائية أو المريء.",
+                  "en": "Thyroid enlargement causing compression of the trachea or esophagus."
+                },
+                {
+                  "ar": "وجود عقيدات تحمل خصائص مثيرة للاشتباه.",
+                  "en": "Nodules with suspicious characteristics."
+                },
+                {
+                  "ar": "تشخيص بعض أنواع أورام الغدة الدرقية الخبيثة.",
+                  "en": "Diagnosis of certain malignant thyroid tumors."
+                },
+                {
+                  "ar": "العقيدات الحميدة التي تسبب أعراضًا مستمرة.",
+                  "en": "Benign nodules causing persistent symptoms."
+                },
+                {
+                  "ar": "بعض حالات فرط نشاط الغدة التي تكون الجراحة خيارًا مناسبًا لعلاجها.",
+                  "en": "Selected cases of hyperthyroidism where surgery is an appropriate treatment option."
+                },
+                {
+                  "ar": "زيادة حجم بعض العقيدات مع وجود عوامل أخرى تستدعي التدخل.",
+                  "en": "Growth of certain nodules accompanied by additional factors requiring intervention."
+                }
+              ]
+            },
+            {
               "text": {
-                "ar": "يعتمد الأسلوب الأنسب على حالتك الصحية وتاريخك وأهدافك وتفضيلاتك. والتقييم الدقيق يأخذ في الاعتبار كل الخيارات وليس الجراحة فقط، وأفضل خطة هي التي تفهمها وتشعر بقدرتك على الالتزام بها.",
-                "en": "The most suitable approach depends on your health, history, goals and preferences. A careful assessment considers every option — not only surgery — and the best plan is the one you understand and feel able to commit to."
+                "ar": "أنواع جراحات الغدة الدرقية",
+                "en": "Types of Thyroid Surgery"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": "استئصال أحد فصي الغدة الدرقية: يتم خلاله إزالة الفص المصاب مع الحفاظ على الفص الآخر، وقد يكون مناسبًا لبعض العقيدات أو الأورام المحدودة.",
+                  "en": "Thyroid lobectomy: Removal of the affected thyroid lobe while preserving the other, which may be appropriate for certain localized nodules or tumors."
+                },
+                {
+                  "ar": "الاستئصال الكلي للغدة الدرقية: يتم خلاله إزالة الغدة بالكامل، وقد يكون مناسبًا لبعض الأورام أو حالات التضخم وفرط النشاط.",
+                  "en": "Total thyroidectomy: Removal of the entire thyroid gland, which may be suitable for selected tumors, goiters, or cases of hyperthyroidism."
+                },
+                {
+                  "ar": "الاستئصال التكميلي: قد يتم بعد جراحة سابقة لاستئصال الجزء المتبقي من الغدة عند وجود ضرورة علاجية.",
+                  "en": "Completion thyroidectomy: Removal of the remaining thyroid tissue after previous surgery when further treatment is necessary."
+                },
+                {
+                  "ar": "استئصال العقد الليمفاوية: يُجرى في بعض حالات أورام الغدة الدرقية وفقًا لمدى الإصابة.",
+                  "en": "Lymph node dissection: Performed in certain thyroid cancer cases according to the extent of disease."
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "أهمية الدقة الجراحية والحفاظ على الأنسجة المحيطة",
+                "en": "Surgical Precision and Preservation of Surrounding Structures\n\n"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تقع الغدة الدرقية بالقرب من عدد من الأعضاء والأعصاب المهمة، ومنها الأعصاب المسؤولة عن حركة الأحبال الصوتية والغدد جار الدرقية التي تساهم في تنظيم مستويات الكالسيوم داخل الجسم.\n\nلذلك تتطلب جراحات الغدة الدرقية التعامل الدقيق مع الأنسجة المحيطة والتعرف على هذه التراكيب أثناء العملية والحفاظ عليها قدر الإمكان.\n\nوتشمل المخاطر المحتملة للجراحة النزيف والعدوى وتغير الصوت وانخفاض مستويات الكالسيوم، وقد تكون بعض هذه المضاعفات مؤقتة أو مستمرة بحسب طبيعتها.",
+                "en": "The thyroid gland lies close to several important anatomical structures, including the nerves responsible for vocal cord movement and the parathyroid glands, which help regulate calcium levels in the body.\n\nThyroid surgery therefore requires careful tissue handling and identification of these structures during the procedure to preserve them whenever possible.\n\nPotential surgical risks include bleeding, infection, voice changes, and reduced calcium levels. Some complications may be temporary or persistent depending on their nature.\n\n"
               },
               "type": "p"
             },
             {
               "text": {
-                "ar": "هذا المقال للتثقيف العام ولا يُغني عن نصيحة مخصّصة لحالتك.",
-                "en": "This article is for general education and does not replace advice tailored to your situation."
+                "ar": "التعافي والمتابعة بعد استئصال الغدة الدرقية",
+                "en": "Recovery and Follow Up After Thyroid Surgery\n\n"
               },
-              "type": "note"
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تشمل مرحلة التعافي مراقبة التئام الجرح وتقييم الصوت والبلع والحالة الصحية العامة، بالإضافة إلى متابعة مستويات الكالسيوم عند الحاجة.\n\nوبعد الاستئصال الكلي للغدة، يحتاج المريض إلى تناول العلاج الهرموني التعويضي بصورة مستمرة لتعويض الهرمونات التي كانت تفرزها الغدة. وقد يحتاج بعض المرضى إلى العلاج الهرموني أيضًا بعد الاستئصال الجزئي.\n\nوتساعد تحاليل وظائف الغدة الدورية على تحديد الجرعة المناسبة من العلاج ومراقبة استجابة الجسم له.\n\nوفي حالات الأورام، يتم تقييم نتيجة الفحص النسيجي بعد الجراحة لتحديد الحاجة إلى إجراءات علاجية إضافية أو متابعة متخصصة، وفقًا لنوع الورم ودرجة خطورته.\n\n",
+                "en": "Recovery involves monitoring wound healing, voice and swallowing function, and general health, along with assessment of calcium levels when necessary.\n\nFollowing total thyroidectomy, patients require continuous thyroid hormone replacement to compensate for the hormones previously produced by the gland. Some patients may also require hormone replacement after partial thyroid removal.\n\nPeriodic thyroid function tests help determine the appropriate medication dosage and monitor the body's response.\n\nIn tumor cases, postoperative pathology findings are reviewed to determine the need for additional treatment or specialized follow up according to tumor type and risk classification."
+              },
+              "type": "p"
             }
           ],
           "slug": "understanding-obesity-treatment-options",
-          "image": "wellness",
+          "image": {
+            "assetId": "05ca9b35-07a6-4597-b98d-73fb2024f741"
+          },
           "title": {
-            "ar": "فهم خيارات علاج السمنة",
-            "en": "Understanding obesity treatment options"
+            "ar": "جراحات الغدة الدرقية",
+            "en": "Thyroid Surgery"
           },
           "excerpt": {
-            "ar": "السمنة حالة طبية مزمنة لها عدة طرق علاجية، وإليك كيف تتكامل هذه الطرق معًا.",
-            "en": "Obesity is a chronic medical condition with several treatment approaches. Here is how they fit together."
+            "ar": "تؤدي الغدة الدرقية دورًا أساسيًا في تنظيم العديد من الوظائف الحيوية داخل الجسم، وقد تتعرض لبعض الاضطرابات التي تستدعي التدخل الجراحي، مثل التضخم والعقيدات وبعض الأورام. ويعتمد اختيار نوع الجراحة ومدى الاستئصال على نتائج الفحوصات وطبيعة الإصابة، مع الاهتمام بالحفاظ على الأنسجة والأعصاب المحيطة بالغدة.\n\n",
+            "en": "The thyroid gland plays an essential role in regulating numerous vital bodily functions. Certain thyroid disorders, including enlargement, nodules, and tumors, may require surgical intervention. The type and extent of surgery depend on diagnostic findings and the underlying condition, with particular attention to preserving surrounding tissues and nerves.\n\n"
           },
           "category": {
-            "ar": "إدارة الوزن",
-            "en": "Weight management"
+            "ar": "جراحات الغدة الدرقية",
+            "en": "Thyroid Surgery"
           },
           "isPlaceholder": true
         }
@@ -3512,7 +3542,6 @@
     "articles \"understanding-bariatric-surgery\"",
     "articles \"preparing-for-your-surgical-consultation\"",
     "articles \"what-is-laparoscopic-surgery\"",
-    "articles \"questions-to-ask-before-surgery\"",
     "articles \"recovery-and-follow-up-after-surgery\"",
     "articles \"understanding-obesity-treatment-options\"",
     "beforeAfterCases \"sample-1\"",
