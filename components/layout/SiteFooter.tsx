@@ -98,7 +98,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
 
           <div data-reveal style={reveal(3)}>
             <h2 className={`micro ${styles.title}`}>{footer.contactTitle[locale]}</h2>
-            <ul className={styles.contact}>
+            <ul className={styles.clinics}>
               {clinics.map((clinic, index) => (
                 <li key={clinic.id} className={styles.clinicRow}>
                   <span
@@ -116,26 +116,30 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                   </div>
                 </li>
               ))}
-              {hasWhatsapp && (
-                <li>
-                  <span className="icon-badge icon-badge--round icon-badge--green">
-                    <SocialIcon platform="whatsapp" size={16} />
-                  </span>
-                  <a href={whatsappHref(contact.whatsapp, contact.whatsappMessage[locale])} target="_blank" rel="noopener noreferrer">
-                    {ui.whatsappUs[locale]}
-                    <span className="visually-hidden"> ({ui.opensInNewTab[locale]})</span>
-                  </a>
-                </li>
-              )}
-              {hasEmail && (
-                <li>
-                  <span className="icon-badge icon-badge--round">
-                    <Icon name="mail" size={16} />
-                  </span>
-                  <a href={mailHref(contact.email)}>{contact.email}</a>
-                </li>
-              )}
             </ul>
+            {(hasWhatsapp || hasEmail) && (
+              <ul className={styles.contact}>
+                {hasWhatsapp && (
+                  <li>
+                    <span className="icon-badge icon-badge--round icon-badge--green">
+                      <SocialIcon platform="whatsapp" size={16} />
+                    </span>
+                    <a href={whatsappHref(contact.whatsapp, contact.whatsappMessage[locale])} target="_blank" rel="noopener noreferrer">
+                      {ui.whatsappUs[locale]}
+                      <span className="visually-hidden"> ({ui.opensInNewTab[locale]})</span>
+                    </a>
+                  </li>
+                )}
+                {hasEmail && (
+                  <li>
+                    <span className="icon-badge icon-badge--round">
+                      <Icon name="mail" size={16} />
+                    </span>
+                    <a href={mailHref(contact.email)}>{contact.email}</a>
+                  </li>
+                )}
+              </ul>
+            )}
           </div>
         </div>
 

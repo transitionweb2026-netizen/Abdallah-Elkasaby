@@ -138,28 +138,51 @@
   translate: -4px 0;
 }
 
-.contact {
+.contact,
+.clinics {
   display: grid;
   gap: 0.85rem;
   list-style: none;
 }
 
-.contact li {
+.clinics {
+  margin-bottom: 0.85rem;
+}
+
+.contact li,
+.clinics li {
   display: flex;
   align-items: center;
   gap: 0.75rem;
 }
 
-.contact :global(.icon-badge) {
+.contact :global(.icon-badge),
+.clinics :global(.icon-badge) {
   --badge: 2.4rem;
 }
 
-.contact a:hover {
+.contact a:hover,
+.clinics a:hover {
   color: var(--teal-700);
 }
 
-.contact li.clinicRow {
+.clinicRow {
   align-items: flex-start;
+}
+
+/* Two columns at the breakpoint where the footer itself goes 4-up, so the
+   clinic list stays roughly as tall as the Pages/Services columns beside it. */
+@media (min-width: 1024px) {
+  .clinics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 0.6rem;
+  }
+  .clinics :global(.icon-badge) {
+    --badge: 2rem;
+  }
+  .clinicRow {
+    gap: 0.5rem;
+  }
 }
 
 .clinicBlock {
