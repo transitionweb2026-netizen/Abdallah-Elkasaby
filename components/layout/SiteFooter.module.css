@@ -158,16 +158,26 @@
   color: var(--teal-700);
 }
 
-.clinicLine {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.4rem;
+.contact li.clinicRow {
+  align-items: flex-start;
+}
+
+.clinicBlock {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.clinicBlock a {
+  font-weight: 700;
 }
 
 .clinicName {
   font-size: var(--fs-small);
   color: var(--muted);
+}
+
+.clinicAddress {
+  font-size: var(--fs-small);
 }
 
 /* Night-LED glow: an alternating teal/green bloom that breathes, brand colors only. */

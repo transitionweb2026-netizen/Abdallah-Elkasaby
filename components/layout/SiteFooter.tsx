@@ -99,15 +99,21 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <div data-reveal style={reveal(3)}>
             <h2 className={`micro ${styles.title}`}>{footer.contactTitle[locale]}</h2>
             <ul className={styles.contact}>
-              {clinics.map((clinic) => (
-                <li key={clinic.id}>
-                  <span className="icon-badge icon-badge--round">
-                    <Icon name="phone" size={16} />
+              {clinics.map((clinic, index) => (
+                <li key={clinic.id} className={styles.clinicRow}>
+                  <span
+                    className={`icon-badge icon-badge--round icon-badge--green ${styles.ledIcon}`}
+                    style={{ animationDelay: `${index * 0.5}s` }}
+                  >
+                    <Icon name="mapPin" size={16} />
                   </span>
-                  <a href={telHref(clinic.phone)} className={styles.clinicLine}>
+                  <div className={styles.clinicBlock}>
                     <span className={styles.clinicName}>{clinic.name[locale]}</span>
-                    <span className="ltr-run">{clinic.phone}</span>
-                  </a>
+                    <a href={telHref(clinic.phone)} className="ltr-run">
+                      {clinic.phone}
+                    </a>
+                    <span className={styles.clinicAddress}>{clinic.address[locale]}</span>
+                  </div>
                 </li>
               ))}
               {hasWhatsapp && (
@@ -129,20 +135,6 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                   <a href={mailHref(contact.email)}>{contact.email}</a>
                 </li>
               )}
-              {clinics.map((clinic, index) => (
-                <li key={`address-${clinic.id}`}>
-                  <span
-                    className={`icon-badge icon-badge--round icon-badge--green ${styles.ledIcon}`}
-                    style={{ animationDelay: `${index * 0.5}s` }}
-                  >
-                    <Icon name="mapPin" size={16} />
-                  </span>
-                  <span className={styles.clinicLine}>
-                    <span className={styles.clinicName}>{clinic.name[locale]}</span>
-                    <span>{clinic.address[locale]}</span>
-                  </span>
-                </li>
-              ))}
             </ul>
           </div>
         </div>
