@@ -158,7 +158,7 @@
   color: var(--teal-700);
 }
 
-.clinicPhone {
+.clinicLine {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -170,9 +170,29 @@
   color: var(--muted);
 }
 
-.muted {
-  font-size: var(--fs-small);
-  color: var(--muted);
+/* Night-LED glow: an alternating teal/green bloom that breathes, brand colors only. */
+@keyframes footerLed {
+  0%,
+  100% {
+    scale: 1;
+    border-color: rgba(57, 181, 74, 0.5);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+      0 0 12px rgba(57, 181, 74, 0.6),
+      0 0 28px rgba(57, 181, 74, 0.38);
+  }
+  50% {
+    scale: 1.08;
+    border-color: rgba(7, 126, 163, 0.6);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+      0 0 18px rgba(7, 126, 163, 0.8),
+      0 0 40px rgba(7, 126, 163, 0.6);
+  }
+}
+
+.ledIcon {
+  animation: footerLed 2.2s ease-in-out infinite;
 }
 
 .bottom {

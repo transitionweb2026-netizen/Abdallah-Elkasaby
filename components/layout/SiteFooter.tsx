@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { getContent } from "@/lib/content";
-import { hasAddress, hasEmail, hasWhatsapp, isConfigured, mailHref, telHref, whatsappHref } from "@/lib/contact";
+import { hasEmail, hasWhatsapp, isConfigured, mailHref, telHref, whatsappHref } from "@/lib/contact";
 import type { Locale } from "@/lib/i18n";
 import { pageHref, pageKeys } from "@/lib/routes";
 import { Monogram } from "../brand/Logo";
@@ -104,7 +104,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                   <span className="icon-badge icon-badge--round">
                     <Icon name="phone" size={16} />
                   </span>
-                  <a href={telHref(clinic.phone)} className={styles.clinicPhone}>
+                  <a href={telHref(clinic.phone)} className={styles.clinicLine}>
                     <span className={styles.clinicName}>{clinic.name[locale]}</span>
                     <span className="ltr-run">{clinic.phone}</span>
                   </a>
@@ -129,12 +129,20 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                   <a href={mailHref(contact.email)}>{contact.email}</a>
                 </li>
               )}
-              <li>
-                <span className="icon-badge icon-badge--round icon-badge--green">
-                  <Icon name="mapPin" size={16} />
-                </span>
-                {hasAddress ? <span>{contact.address[locale]}</span> : <span className={styles.muted}>{footer.addressComingSoon[locale]}</span>}
-              </li>
+              {clinics.map((clinic, index) => (
+                <li key={`address-${clinic.id}`}>
+                  <span
+                    className={`icon-badge icon-badge--round icon-badge--green ${styles.ledIcon}`}
+                    style={{ animationDelay: `${index * 0.5}s` }}
+                  >
+                    <Icon name="mapPin" size={16} />
+                  </span>
+                  <span className={styles.clinicLine}>
+                    <span className={styles.clinicName}>{clinic.name[locale]}</span>
+                    <span>{clinic.address[locale]}</span>
+                  </span>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
