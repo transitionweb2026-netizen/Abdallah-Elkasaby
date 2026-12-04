@@ -108,10 +108,12 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                     <Icon name="mapPin" size={16} />
                   </span>
                   <div className={styles.clinicBlock}>
-                    <span className={styles.clinicName}>{clinic.name[locale]}</span>
-                    <a href={telHref(clinic.phone)} className="ltr-run">
-                      {clinic.phone}
-                    </a>
+                    <span className={styles.clinicHeadline}>
+                      <span className={styles.clinicName}>{clinic.name[locale]}</span>
+                      <a href={telHref(clinic.phone)} className="ltr-run">
+                        {clinic.phone}
+                      </a>
+                    </span>
                     <span className={styles.clinicAddress}>{clinic.address[locale]}</span>
                   </div>
                 </li>
