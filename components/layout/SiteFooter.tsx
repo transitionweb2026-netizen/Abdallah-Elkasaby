@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { getContent } from "@/lib/content";
-import { hasAddress, hasEmail, hasPhone, hasWhatsapp, isConfigured, mailHref, telHref, whatsappHref } from "@/lib/contact";
+import { hasAddress, hasEmail, hasWhatsapp, isConfigured, mailHref, telHref, whatsappHref } from "@/lib/contact";
 import type { Locale } from "@/lib/i18n";
 import { pageHref, pageKeys } from "@/lib/routes";
 import { Monogram } from "../brand/Logo";
@@ -15,7 +15,7 @@ const footerServices = ["bariatric-surgery", "sleeve-gastrectomy", "laparoscopic
 export function SiteFooter({ locale }: { locale: Locale }) {
   const { practice, site } = getContent();
   const { services } = practice;
-  const { contact, doctor, footer, navLabels, socials, ui } = site;
+  const { clinics, contact, doctor, footer, navLabels, socials, ui } = site;
   const year = new Date().getFullYear();
   const reveal = (d: number) => ({ "--d": d }) as CSSProperties;
 
@@ -99,18 +99,17 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <div data-reveal style={reveal(3)}>
             <h2 className={`micro ${styles.title}`}>{footer.contactTitle[locale]}</h2>
             <ul className={styles.contact}>
-              <li>
-                <span className="icon-badge icon-badge--round">
-                  <Icon name="phone" size={16} />
-                </span>
-                {hasPhone ? (
-                  <a href={telHref(contact.phone)} className="ltr-run">
-                    {contact.phone}
+              {clinics.map((clinic) => (
+                <li key={clinic.id}>
+                  <span className="icon-badge icon-badge--round">
+                    <Icon name="phone" size={16} />
+                  </span>
+                  <a href={telHref(clinic.phone)} className={styles.clinicPhone}>
+                    <span className={styles.clinicName}>{clinic.name[locale]}</span>
+                    <span className="ltr-run">{clinic.phone}</span>
                   </a>
-                ) : (
-                  <span className={styles.muted}>{ui.phoneComingSoon[locale]}</span>
-                )}
-              </li>
+                </li>
+              ))}
               {hasWhatsapp && (
                 <li>
                   <span className="icon-badge icon-badge--round icon-badge--green">

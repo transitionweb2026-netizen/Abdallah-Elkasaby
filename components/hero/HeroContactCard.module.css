@@ -148,6 +148,35 @@ a.phone:hover .phoneIcon {
   display: none;
 }
 
+.phoneMulti {
+  align-items: flex-start;
+  padding-block: 0.5rem;
+}
+
+.phoneList {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: 0.1rem;
+}
+
+.phoneList a {
+  display: flex;
+  gap: 0.5rem;
+  font-size: var(--fs-small);
+  font-weight: 800;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.phoneList a:hover {
+  color: var(--brand-primary);
+}
+
+.phoneList a span:first-child {
+  font-weight: 600;
+  color: var(--muted);
+}
+
 /* Small phones: compact row so socials │ divider │ phone stay on one line to 360px */
 @media (max-width: 440px) {
   .card {

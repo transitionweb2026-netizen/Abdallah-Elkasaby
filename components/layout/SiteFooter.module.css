@@ -158,6 +158,18 @@
   color: var(--teal-700);
 }
 
+.clinicPhone {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.clinicName {
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+
 .muted {
   font-size: var(--fs-small);
   color: var(--muted);

@@ -4,7 +4,7 @@ import type { CSSProperties } from "react";
 import type { ImageRef } from "@/content/media";
 import type { HeroCta } from "@/content/pages";
 import { getContent } from "@/lib/content";
-import { bookingAction, hasPhone, isConfigured, telHref } from "@/lib/contact";
+import { bookingAction, isConfigured, telHref } from "@/lib/contact";
 import type { L10n, Locale } from "@/lib/i18n";
 import { pageHref, type PageKey } from "@/lib/routes";
 import { Icon, type IconName } from "../ui/Icon";
@@ -42,7 +42,7 @@ const delay = (s: number) => ({ animationDelay: `${s}s` }) as CSSProperties;
  */
 export function Hero({ locale, variant = "page", eyebrow, title, lead, primary, secondary, image, highlight, trust, breadcrumb }: HeroProps) {
   const home = variant === "home";
-  const { contact, navLabels, socials, ui } = getContent().site;
+  const { clinics, navLabels, socials, ui } = getContent().site;
 
   return (
     <section className={`${styles.hero} ${home ? styles.home : styles.page}`} aria-labelledby="page-title">
@@ -151,7 +151,7 @@ export function Hero({ locale, variant = "page", eyebrow, title, lead, primary, 
         <div className={styles.contactAnchor}>
           <HeroContactCard
             socials={socials.map((s) => ({ platform: s.platform, label: s.label, url: isConfigured(s.url) ? s.url : null }))}
-            phone={hasPhone ? { href: telHref(contact.phone), display: contact.phone } : null}
+            phones={clinics.map((c) => ({ id: c.id, label: c.name[locale], href: telHref(c.phone), display: c.phone }))}
             text={{
               heading: locale === "ar" ? "تواصل معنا" : "Connect with us",
               socialProfiles: ui.socialProfiles[locale],

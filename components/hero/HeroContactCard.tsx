@@ -8,10 +8,11 @@ import { SocialIcon } from "../ui/SocialIcon";
 import styles from "./HeroContactCard.module.css";
 
 type Social = { platform: SocialPlatform; label: string; url: string | null };
+type Phone = { id: string; label: string; href: string; display: string };
 
 type HeroContactCardProps = {
   socials: Social[];
-  phone: { href: string; display: string } | null;
+  phones: Phone[];
   text: {
     heading: string;
     socialProfiles: string;
@@ -60,11 +61,12 @@ function Magnetic({ href, label, children }: { href: string; label: string; chil
 }
 
 /**
- * "Connect with us" — social icons, a divider and the phone number on ONE
- * line (wraps only below 360px). Platforms or numbers that have not been
- * supplied render as muted, non-interactive placeholders.
+ * "Connect with us" — social icons, a divider and the clinic phone number(s)
+ * on ONE line (wraps only below 360px). With more than one clinic, the
+ * numbers stack into a compact list instead. Platforms or numbers that have
+ * not been supplied render as muted, non-interactive placeholders.
  */
-export function HeroContactCard({ socials, phone, text }: HeroContactCardProps) {
+export function HeroContactCard({ socials, phones, text }: HeroContactCardProps) {
   return (
     <div className={`glass glass--strong ${styles.card}`}>
       <p className={`micro ${styles.heading}`}>{text.heading}</p>
@@ -93,6 +95,26 @@ export function HeroContactCard({ socials, phone, text }: HeroContactCardProps) 
         <span className={styles.divider} aria-hidden="true" />
 
         {(() => {
+          const content =
+            phones.length === 0 ? (
+              <span className={`${styles.phoneNumber} ${styles.phonePending}`}>
+                <span className={styles.pendingLong}>{text.phoneComingSoon}</span>
+                <span className={styles.pendingShort} aria-hidden="true">
+                  {text.comingSoon}
+                </span>
+              </span>
+            ) : phones.length === 1 ? (
+              <span className={`${styles.phoneNumber} ltr-run`}>{phones[0].display}</span>
+            ) : (
+              <span className={styles.phoneList}>
+                {phones.map((p) => (
+                  <a key={p.id} href={p.href} className="ltr-run">
+                    <span>{p.label}</span>
+                    <span>{p.display}</span>
+                  </a>
+                ))}
+              </span>
+            );
           const inner = (
             <>
               <span className={`icon-badge icon-badge--round icon-badge--solid ${styles.phoneIcon}`}>
@@ -100,25 +122,16 @@ export function HeroContactCard({ socials, phone, text }: HeroContactCardProps) 
               </span>
               <span className={styles.phoneText}>
                 <span className={styles.phoneLabel}>{text.callClinic}</span>
-                {phone ? (
-                  <span className={`${styles.phoneNumber} ltr-run`}>{phone.display}</span>
-                ) : (
-                  <span className={`${styles.phoneNumber} ${styles.phonePending}`}>
-                    <span className={styles.pendingLong}>{text.phoneComingSoon}</span>
-                    <span className={styles.pendingShort} aria-hidden="true">
-                      {text.comingSoon}
-                    </span>
-                  </span>
-                )}
+                {content}
               </span>
             </>
           );
-          return phone ? (
-            <a href={phone.href} className={`icon-trigger ${styles.phone}`}>
+          return phones.length === 1 ? (
+            <a href={phones[0].href} className={`icon-trigger ${styles.phone}`}>
               {inner}
             </a>
           ) : (
-            <span className={styles.phone}>{inner}</span>
+            <span className={`${styles.phone} ${phones.length > 1 ? styles.phoneMulti : ""}`}>{inner}</span>
           );
         })()}
       </div>
