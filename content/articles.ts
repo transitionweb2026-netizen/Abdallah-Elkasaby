@@ -305,6 +305,28 @@ export const articles: Article[] = [
       ),
     ],
   },
+  {
+    slug: "new-article-1",
+    category: { en: "General", ar: "عام" },
+    title: { en: "Article title (to be added)", ar: "عنوان المقال (سيتم إضافته)" },
+    excerpt: {
+      en: "The article summary will be added from the dashboard.",
+      ar: "سيتم إضافة ملخص المقال من لوحة التحكم.",
+    },
+    image: "clinicalReview",
+    body: [p("This article's content will be added from the dashboard.", "سيتم إضافة محتوى هذا المقال من لوحة التحكم.")],
+  },
+  {
+    slug: "new-article-2",
+    category: { en: "General", ar: "عام" },
+    title: { en: "Article title (to be added)", ar: "عنوان المقال (سيتم إضافته)" },
+    excerpt: {
+      en: "The article summary will be added from the dashboard.",
+      ar: "سيتم إضافة ملخص المقال من لوحة التحكم.",
+    },
+    image: "wellness",
+    body: [p("This article's content will be added from the dashboard.", "سيتم إضافة محتوى هذا المقال من لوحة التحكم.")],
+  },
 ];
 
 /** Estimated reading time in whole minutes, calculated from the article text. */

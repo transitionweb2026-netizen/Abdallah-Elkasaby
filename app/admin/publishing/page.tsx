@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { AdminShell } from "@/components/admin/AdminShell";
 import { useAdmin } from "@/components/admin/AdminProvider";
+import { PublishButton } from "@/components/admin/PublishButton";
 import { useAsync } from "@/components/admin/useAsync";
 import { importPayload } from "@/lib/cms/bundled";
 import type { ContentStatusRow, ImportProgress } from "@/lib/cms/store/types";
@@ -46,9 +47,12 @@ export default function PublishingPage() {
     <AdminShell>
       <h1 className="admin-title">Publishing</h1>
       <p className="admin-hint">
-        Publishing a draft here does not change the live website by itself. The static site reads a snapshot taken by{" "}
-        <code>npm run cms:sync</code> at build time — run that, then rebuild and redeploy <code>out/</code> to publish for real.
+        Publishing a draft here saves it, but does not change the live website by itself. Use &quot;Publish Live Site&quot; below to
+        rebuild the static site from the current content and deploy it on Vercel.
       </p>
+      <div className="admin-card" style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
+        <PublishButton />
+      </div>
 
       {action.error && <div className="banner banner--error">{action.error}</div>}
       {action.success && <div className="banner banner--success">{action.success}</div>}
