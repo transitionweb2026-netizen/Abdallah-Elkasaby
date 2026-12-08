@@ -175,6 +175,7 @@ for (const item of media) {
     const extension = item.path.endsWith(".webm") ? "webm" : "mp4";
     await writeFile(path.join(mediaDir, `${name}.${extension}`), bytes);
     keep.add(`${name}.${extension}`);
+    variants[item.id] = { extension };
     console.log(`${name.padEnd(44)} video (${(bytes.length / 1048576).toFixed(1)} MB)`);
     continue;
   }

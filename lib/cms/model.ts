@@ -196,7 +196,12 @@ function asArray<T>(value: unknown, fallback: T[]): T[] {
 // never a crash.
 
 export type MediaVariant = { width: number; height: number; widths: number[]; color: string };
-export type MediaVariants = Record<string, MediaVariant>;
+export type VideoVariant = { extension: string };
+export type MediaVariants = Record<string, MediaVariant | VideoVariant>;
+
+function isImageVariant(variant: MediaVariant | VideoVariant): variant is MediaVariant {
+  return "widths" in variant;
+}
 
 function isAssetRef(value: unknown): value is { assetId: string; alt?: unknown } {
   return isObject(value) && typeof value.assetId === "string";
@@ -204,9 +209,16 @@ function isAssetRef(value: unknown): value is { assetId: string; alt?: unknown }
 
 function resolveAssetSrc(assetId: string, variants: MediaVariants): string | null {
   const variant = variants[assetId];
-  if (!variant) return null;
+  if (!variant || !isImageVariant(variant)) return null;
   const biggest = variant.widths.at(-1) ?? variant.width;
   return `/media/cms/cms-${assetId}-${biggest}.webp`;
+}
+
+/** Same lookup as `resolveAssetSrc`, but for a video asset's own (unresized, non-webp) file. */
+function resolveVideoAssetSrc(assetId: string, variants: MediaVariants): string | null {
+  const variant = variants[assetId];
+  if (!variant || isImageVariant(variant)) return null;
+  return `/media/cms/cms-${assetId}.${variant.extension}`;
 }
 
 /** `{assetId}` -> a URL string; a plain string or `null` (the bundled shape) passes through unchanged. */
@@ -232,7 +244,7 @@ function resolveImageRef(value: unknown, variants: MediaVariants, fallback: Imag
   if (isKnownMediaKey(value)) return value;
   if (isAssetRef(value)) {
     const variant = variants[value.assetId];
-    if (!variant) return fallback;
+    if (!variant || !isImageVariant(variant)) return fallback;
     const base = `/media/cms/cms-${value.assetId}`;
     const biggest = variant.widths.at(-1) ?? variant.width;
     return {
@@ -285,7 +297,11 @@ function resolveVideoSource(value: unknown, variants: MediaVariants): ContentTre
     // resolved from its asset id, nested (legacy group shape) or flat
     // (the current `kind: "video"` field).
     if (typeof value.src === "string" && value.src) return { type: "file", src: value.src };
-    const src = isAssetRef(value.asset) ? resolveAssetSrc(value.asset.assetId, variants) : isAssetRef(value) ? resolveAssetSrc(value.assetId, variants) : null;
+    const src = isAssetRef(value.asset)
+      ? resolveVideoAssetSrc(value.asset.assetId, variants)
+      : isAssetRef(value)
+        ? resolveVideoAssetSrc(value.assetId, variants)
+        : null;
     if (src) return { type: "file", src };
   }
   return null;
