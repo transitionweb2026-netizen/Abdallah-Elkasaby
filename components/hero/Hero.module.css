@@ -407,7 +407,7 @@
   .contactSlot {
     position: absolute;
     inset-inline: 0;
-    bottom: clamp(2rem, 7vh, 4rem);
+    top: clamp(1.5rem, 6vh, 3rem);
     margin: 0;
     pointer-events: none;
   }

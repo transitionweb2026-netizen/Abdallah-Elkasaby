@@ -53,4 +53,40 @@ export const reviews: Review[] = [
     },
     sample: true,
   },
+  {
+    id: "new-review-1",
+    author: { en: "Review (to be added)", ar: "مراجعة (سيتم إضافتها)" },
+    context: { en: "Patient review — to be added", ar: "مراجعة مريض — سيتم إضافتها" },
+    text: { en: "This review will be added from the dashboard.", ar: "سيتم إضافة هذه المراجعة من لوحة التحكم." },
+  },
+  {
+    id: "new-review-2",
+    author: { en: "Review (to be added)", ar: "مراجعة (سيتم إضافتها)" },
+    context: { en: "Patient review — to be added", ar: "مراجعة مريض — سيتم إضافتها" },
+    text: { en: "This review will be added from the dashboard.", ar: "سيتم إضافة هذه المراجعة من لوحة التحكم." },
+  },
+  {
+    id: "new-review-3",
+    author: { en: "Review (to be added)", ar: "مراجعة (سيتم إضافتها)" },
+    context: { en: "Patient review — to be added", ar: "مراجعة مريض — سيتم إضافتها" },
+    text: { en: "This review will be added from the dashboard.", ar: "سيتم إضافة هذه المراجعة من لوحة التحكم." },
+  },
+  {
+    id: "new-review-4",
+    author: { en: "Review (to be added)", ar: "مراجعة (سيتم إضافتها)" },
+    context: { en: "Patient review — to be added", ar: "مراجعة مريض — سيتم إضافتها" },
+    text: { en: "This review will be added from the dashboard.", ar: "سيتم إضافة هذه المراجعة من لوحة التحكم." },
+  },
+  {
+    id: "new-review-5",
+    author: { en: "Review (to be added)", ar: "مراجعة (سيتم إضافتها)" },
+    context: { en: "Patient review — to be added", ar: "مراجعة مريض — سيتم إضافتها" },
+    text: { en: "This review will be added from the dashboard.", ar: "سيتم إضافة هذه المراجعة من لوحة التحكم." },
+  },
+  {
+    id: "new-review-6",
+    author: { en: "Review (to be added)", ar: "مراجعة (سيتم إضافتها)" },
+    context: { en: "Patient review — to be added", ar: "مراجعة مريض — سيتم إضافتها" },
+    text: { en: "This review will be added from the dashboard.", ar: "سيتم إضافة هذه المراجعة من لوحة التحكم." },
+  },
 ];
