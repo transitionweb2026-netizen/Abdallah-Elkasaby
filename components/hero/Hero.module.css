@@ -409,6 +409,8 @@
     inset-inline: 0;
     bottom: clamp(2rem, 7vh, 4rem);
     margin: 0;
+    max-width: none;
+    padding-inline: var(--margin);
     pointer-events: none;
   }
   .contactAnchor {
