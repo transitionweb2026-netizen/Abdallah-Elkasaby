@@ -54,6 +54,19 @@ const heading = (withCta = false): Field => ({
   },
 });
 
+const SECTION_HEADINGS_GROUP = L("Section headings", "عناوين الأقسام");
+
+/** Like `heading()`, but no eyebrow (most section headings never render one — see SectionHeading.tsx) and an optional lead. */
+const simpleHeading = (opts: { lead?: boolean; cta?: boolean } = {}): Field => ({
+  kind: "group",
+  label: L("Section heading", "عنوان القسم"),
+  fields: {
+    title: text(L("Title", "العنوان"), { required: true }),
+    ...(opts.lead === false ? {} : { lead: text(L("Lead text", "النص التمهيدي"), { multiline: true }) }),
+    ...(opts.cta ? { cta: text(L("Button label", "نص الزر"), { required: true }) } : {}),
+  },
+});
+
 /** Identical hero shape on every top-level page (content/pages.ts). */
 function pageHeroField(): Field {
   return {
@@ -285,8 +298,8 @@ export const documents: Record<DocumentKey, DocumentDef> = {
       },
     },
   },
-  "home.specialties": { label: L("Specialties heading", "عنوان التخصصات"), group: L("Home page", "الصفحة الرئيسية"), field: heading() },
-  "home.services": { label: L("Services heading", "عنوان الخدمات"), group: L("Home page", "الصفحة الرئيسية"), field: heading(true) },
+  "home.specialties": { label: L("Specialties heading", "عنوان التخصصات"), group: SECTION_HEADINGS_GROUP, field: heading() },
+  "home.services": { label: L("Services heading", "عنوان الخدمات"), group: SECTION_HEADINGS_GROUP, field: heading(true) },
   "home.results": {
     label: L("Before/after teaser", "معاينة قبل وبعد"),
     group: L("Home page", "الصفحة الرئيسية"),
@@ -305,7 +318,7 @@ export const documents: Record<DocumentKey, DocumentDef> = {
       },
     },
   },
-  "home.journey": { label: L("Patient-journey heading", "عنوان رحلة المريض"), group: L("Home page", "الصفحة الرئيسية"), field: heading() },
+  "home.journey": { label: L("Patient-journey heading", "عنوان رحلة المريض"), group: SECTION_HEADINGS_GROUP, field: heading() },
   "home.expectations": {
     label: L("\"What to expect\" heading", "عنوان ما يمكن توقعه"),
     group: L("Home page", "الصفحة الرئيسية"),
@@ -321,8 +334,8 @@ export const documents: Record<DocumentKey, DocumentDef> = {
       },
     },
   },
-  "home.reviews": { label: L("Reviews teaser heading", "عنوان معاينة المراجعات"), group: L("Home page", "الصفحة الرئيسية"), field: heading(true) },
-  "home.articles": { label: L("Articles teaser heading", "عنوان معاينة المقالات"), group: L("Home page", "الصفحة الرئيسية"), field: heading(true) },
+  "home.reviews": { label: L("Reviews teaser heading", "عنوان معاينة المراجعات"), group: SECTION_HEADINGS_GROUP, field: heading(true) },
+  "home.articles": { label: L("Articles teaser heading", "عنوان معاينة المقالات"), group: SECTION_HEADINGS_GROUP, field: heading(true) },
 
   "pages.home": { label: PAGE_LABELS.home, group: L("Page heroes", "بانرات الصفحات"), field: pageHeroField() },
   "pages.about": { label: PAGE_LABELS.about, group: L("Page heroes", "بانرات الصفحات"), field: pageHeroField() },
@@ -413,6 +426,22 @@ export const documents: Record<DocumentKey, DocumentDef> = {
       },
     },
   },
+
+  "services.groupsHeading": { label: L("Main services heading", "عنوان الخدمات الرئيسية"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "services.whyHeading": { label: L("\"Why trust us\" heading (Services page)", "عنوان «لماذا تثق بنا» (صفحة الخدمات)"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "services.journeyHeading": { label: L("Patient-journey heading (Services page)", "عنوان رحلة المريض (صفحة الخدمات)"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "about.credentialsHeading": { label: L("Credentials heading", "عنوان المؤهلات"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "about.timelineHeading": { label: L("Timeline heading", "عنوان المسار المهني"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "about.certificatesHeading": { label: L("Certificates heading", "عنوان الشهادات"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "reviews.heading": { label: L("Reviews page heading", "عنوان صفحة المراجعات"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "faq.heading": { label: L("FAQ page heading", "عنوان صفحة الأسئلة الشائعة"), group: SECTION_HEADINGS_GROUP, field: simpleHeading({ lead: false }) },
+  "results.galleryHeading": { label: L("Before/After gallery heading", "عنوان معرض قبل وبعد"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "results.policyHeading": { label: L("\"How results are shared\" heading", "عنوان «كيف نعرض النتائج»"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "articles.heading": { label: L("Articles library heading", "عنوان مكتبة المقالات"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "articles.relatedHeading": { label: L("\"Related articles\" heading", "عنوان «مقالات ذات صلة»"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "contact.channelsHeading": { label: L("Contact channels heading", "عنوان طرق التواصل"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "contact.prepareHeading": { label: L("\"What to prepare\" heading", "عنوان «معلومات مفيدة»"), group: SECTION_HEADINGS_GROUP, field: simpleHeading() },
+  "home.faqTeaser": { label: L("FAQ teaser heading (Homepage)", "عنوان معاينة الأسئلة الشائعة (الرئيسية)"), group: SECTION_HEADINGS_GROUP, field: simpleHeading({ lead: false, cta: true }) },
 };
 
 // ---- catalogs -----------------------------------------------------------------------------

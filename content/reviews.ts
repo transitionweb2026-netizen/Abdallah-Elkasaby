@@ -90,3 +90,11 @@ export const reviews: Review[] = [
     text: { en: "This review will be added from the dashboard.", ar: "سيتم إضافة هذه المراجعة من لوحة التحكم." },
   },
 ];
+
+export const reviewsHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Experiences shared by patients", ar: "تجارب يشاركها المرضى" },
+  lead: {
+    en: "Reviews are published with permission and without identifying details. Each reflects a personal experience; results differ between patients.",
+    ar: "تُنشر المراجعات بإذن أصحابها ودون بيانات تكشف هويتهم. وتعكس كل مراجعة تجربة شخصية، وتختلف النتائج من مريض لآخر.",
+  },
+};

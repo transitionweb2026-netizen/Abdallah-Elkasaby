@@ -17,7 +17,7 @@ export default async function ResultsPage({ params }: PageProps<"/[locale]/befor
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const { ui } = getContent().site;
-  const { disclaimer: resultsDisclaimer } = getContent().results;
+  const { disclaimer: resultsDisclaimer, galleryHeading, policyHeading } = getContent().results;
   const cases = visibleCases(locale);
   const ar = locale === "ar";
 
@@ -31,12 +31,8 @@ export default async function ResultsPage({ params }: PageProps<"/[locale]/befor
         <div className="container">
           <SectionHeading
             id="gallery-title"
-            title={ar ? "قارن بنفسك" : "Compare for yourself"}
-            subtitle={
-              ar
-                ? "اسحب الفاصل أو استخدم مفاتيح الأسهم للمقارنة، أو اعرض الصورتين جنبًا إلى جنب."
-                : "Drag the divider or use the arrow keys to compare — or view both photographs side by side."
-            }
+            title={galleryHeading.title[locale]}
+            subtitle={galleryHeading.lead[locale]}
           />
           {cases.length > 0 ? (
             <ResultsGallery
@@ -71,8 +67,8 @@ export default async function ResultsPage({ params }: PageProps<"/[locale]/befor
         id="policy-title"
         orb="green"
         columns={4}
-        title={ar ? "كيف نعرض النتائج" : "How results are shared"}
-        subtitle={ar ? "معايير ثابتة لكل صورة تُنشر في هذا المعرض." : "Fixed standards for every photograph published in this gallery."}
+        title={policyHeading.title[locale]}
+        subtitle={policyHeading.lead[locale]}
         features={[
           { icon: "shield", title: ar ? "موافقة كتابية" : "Written consent", text: ar ? "لا تُنشر أي صورة إلا بإذن كتابي من المريض." : "Every photograph is published only with the patient's written permission." },
           { icon: "lock", title: ar ? "دون ما يكشف الهوية" : "No identifying details", text: ar ? "لا تُعرض الوجوه أو الأسماء أو العلامات المميزة." : "Faces, names and distinguishing marks are never shown." },

@@ -452,3 +452,26 @@ export const approach = {
     { icon: "handshake", title: { en: "Follow through", ar: "المتابعة حتى النهاية" } },
   ] satisfies { icon: IconName; title: L10n }[],
 };
+
+/* ─────────────── Section headings (services page) ─────────────── */
+
+export const serviceGroupsHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Our main services", ar: "خدماتنا الرئيسية" },
+  lead: { en: "Choose a service to jump straight to its details.", ar: "اختر خدمة لتنزل مباشرة إلى تفاصيلها." },
+};
+
+export const whyServicesHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Why patients trust this approach", ar: "لماذا يثق المرضى بهذا النهج" },
+  lead: {
+    en: "Every treatment plan is built on careful assessment, safety and genuine care for the person behind the diagnosis.",
+    ar: "كل خطة علاجية تقوم على التقييم الدقيق والسلامة والرعاية الحقيقية للإنسان خلف التشخيص.",
+  },
+};
+
+export const servicesJourneyHeading: { title: L10n; lead: L10n } = {
+  title: { en: "From first consultation to follow-up", ar: "من الاستشارة الأولى إلى المتابعة" },
+  lead: {
+    en: "Every surgical service follows the same path — and always starts with assessment, not with an operation.",
+    ar: "كل خدمة جراحية تمر بالمراحل نفسها، وتبدأ دائمًا بالتقييم لا بالعملية.",
+  },
+};

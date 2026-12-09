@@ -16,7 +16,7 @@ export default async function ReviewsPage({ params }: PageProps<"/[locale]/revie
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const ar = locale === "ar";
-  const { reviews, site } = getContent();
+  const { reviews, reviewsIntro, site } = getContent();
   const shown = reviews.filter((r) => !r.sample || site.settings.showSampleContent);
 
   return (
@@ -27,12 +27,8 @@ export default async function ReviewsPage({ params }: PageProps<"/[locale]/revie
         <div className="container">
           <SectionHeading
             id="reviews-title"
-            title={ar ? "تجارب يشاركها المرضى" : "Experiences shared by patients"}
-            subtitle={
-              ar
-                ? "تُنشر المراجعات بإذن أصحابها ودون بيانات تكشف هويتهم. وتعكس كل مراجعة تجربة شخصية، وتختلف النتائج من مريض لآخر."
-                : "Reviews are published with permission and without identifying details. Each reflects a personal experience; results differ between patients."
-            }
+            title={reviewsIntro.title[locale]}
+            subtitle={reviewsIntro.lead[locale]}
           />
           {shown.length ? (
             <ul className={styles.grid}>

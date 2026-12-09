@@ -111,3 +111,21 @@ export const certificates: Certificate[] = Array.from({ length: 6 }, (_, i) => (
   height: i % 3 === 1 ? 1400 : 1000,
   alt: { en: `Certificate ${i + 1} (placeholder)`, ar: `الشهادة ${i + 1} (عنصر مؤقت)` },
 }));
+
+export const credentialsHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Qualifications & credentials", ar: "المؤهلات والشهادات" },
+  lead: {
+    en: "Degrees, training and professional memberships, listed as they are verified.",
+    ar: "الدرجات العلمية والتدريب والعضويات المهنية، تُدرج بعد التحقق منها.",
+  },
+};
+
+export const timelineHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Experience & training", ar: "الخبرة والتدريب" },
+  lead: { en: "", ar: "" },
+};
+
+export const certificatesHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Certificates", ar: "الشهادات" },
+  lead: { en: "Scans of the original certificates are added once supplied.", ar: "صور الشهادات الأصلية تُضاف بعد توفيرها." },
+};

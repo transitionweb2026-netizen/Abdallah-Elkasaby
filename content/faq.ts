@@ -101,3 +101,12 @@ export const faqGroups: FaqGroup[] = [
     ],
   },
 ];
+
+export const faqHeading: { title: L10n } = {
+  title: { en: "Answers to common questions", ar: "إجابات عن أكثر الأسئلة شيوعًا" },
+};
+
+export const faqTeaserHeading: { title: L10n; cta: L10n } = {
+  title: { en: "Common questions", ar: "أسئلة شائعة" },
+  cta: { en: "View all", ar: "عرض الكل" },
+};

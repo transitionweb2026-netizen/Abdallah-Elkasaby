@@ -9,7 +9,7 @@ import styles from "./ReviewsFaq.module.css";
 
 /** Reviews panel beside a compact FAQ panel — the reference's paired-panel row. */
 export function ReviewsFaq({ locale }: { locale: Locale }) {
-  const { home, reviews: allReviews, faq: faqGroups, site } = getContent();
+  const { home, reviews: allReviews, faq: faqGroups, faqTeaser, site } = getContent();
   const shown = allReviews.filter((r) => !r.sample || site.settings.showSampleContent).slice(0, 3);
   const faq = faqGroups.flatMap((g) => g.items).slice(0, 5);
 
@@ -42,9 +42,9 @@ export function ReviewsFaq({ locale }: { locale: Locale }) {
 
         <div className={`glass glass--teal ${styles.faq}`} data-reveal style={{ "--d": 2 } as CSSProperties}>
           <div className={styles.faqHead}>
-            <h2 className={styles.title}>{locale === "ar" ? "أسئلة شائعة" : "Common questions"}</h2>
+            <h2 className={styles.title}>{faqTeaser.title[locale]}</h2>
             <Link href={pageHref(locale, "reviews", "faq")} className="link-underline">
-              {locale === "ar" ? "عرض الكل" : "View all"}
+              {faqTeaser.cta[locale]}
             </Link>
           </div>
           <Accordion compact items={faq.map((item) => ({ question: item.q[locale], answer: item.a[locale] }))} />

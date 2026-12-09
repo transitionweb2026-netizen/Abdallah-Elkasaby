@@ -329,6 +329,19 @@ export const articles: Article[] = [
   },
 ];
 
+export const articlesHeading: { title: L10n; lead: L10n } = {
+  title: { en: "The patient education library", ar: "مكتبة التثقيف الصحي" },
+  lead: {
+    en: "Carefully written general information — never a substitute for personal medical advice.",
+    ar: "معلومات عامة مكتوبة بعناية، لا تُغني عن الاستشارة الطبية الشخصية.",
+  },
+};
+
+export const relatedArticlesHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Related articles", ar: "مقالات ذات صلة" },
+  lead: { en: "", ar: "" },
+};
+
 /** Estimated reading time in whole minutes, calculated from the article text. */
 export function readingMinutes(article: Article, locale: "en" | "ar"): number {
   const text = article.body

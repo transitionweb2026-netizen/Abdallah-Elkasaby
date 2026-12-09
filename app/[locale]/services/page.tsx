@@ -22,7 +22,7 @@ export default async function ServicesPage({ params }: PageProps<"/[locale]/serv
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const { practice, site } = getContent();
-  const { expectations, serviceGroups, servicesNote } = practice;
+  const { expectations, serviceGroups, servicesNote, serviceGroupsHeading, whyServicesHeading, servicesJourneyHeading } = practice;
   const { ui } = site;
   const booking = bookingAction(locale);
   const groupOrder = Object.keys(serviceGroups) as ServiceGroupKey[];
@@ -33,8 +33,8 @@ export default async function ServicesPage({ params }: PageProps<"/[locale]/serv
 
       <ServiceGroupNav
         id="service-groups-title"
-        title={locale === "ar" ? "خدماتنا الرئيسية" : "Our main services"}
-        subtitle={locale === "ar" ? "اختر خدمة لتنزل مباشرة إلى تفاصيلها." : "Choose a service to jump straight to its details."}
+        title={serviceGroupsHeading.title[locale]}
+        subtitle={serviceGroupsHeading.lead[locale]}
         items={groupOrder.map((key) => ({
           key,
           icon: serviceGroups[key].icon,
@@ -70,24 +70,16 @@ export default async function ServicesPage({ params }: PageProps<"/[locale]/serv
       <FeatureGrid
         id="why-services-title"
         orb="green"
-        title={locale === "ar" ? "لماذا يثق المرضى بهذا النهج" : "Why patients trust this approach"}
-        subtitle={
-          locale === "ar"
-            ? "كل خطة علاجية تقوم على التقييم الدقيق والسلامة والرعاية الحقيقية للإنسان خلف التشخيص."
-            : "Every treatment plan is built on careful assessment, safety and genuine care for the person behind the diagnosis."
-        }
+        title={whyServicesHeading.title[locale]}
+        subtitle={whyServicesHeading.lead[locale]}
         features={expectations.map((e) => ({ icon: e.icon, title: e.title[locale], text: e.text[locale] }))}
       />
 
       <JourneyPanel
         locale={locale}
         id="approach"
-        title={locale === "ar" ? "من الاستشارة الأولى إلى المتابعة" : "From first consultation to follow-up"}
-        subtitle={
-          locale === "ar"
-            ? "كل خدمة جراحية تمر بالمراحل نفسها، وتبدأ دائمًا بالتقييم لا بالعملية."
-            : "Every surgical service follows the same path — and always starts with assessment, not with an operation."
-        }
+        title={servicesJourneyHeading.title[locale]}
+        subtitle={servicesJourneyHeading.lead[locale]}
       />
 
       <FinalCta locale={locale} />

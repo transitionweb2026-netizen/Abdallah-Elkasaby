@@ -12,7 +12,8 @@ export const generateMetadata = topLevelMetadata("articles");
 export default async function ArticlesPage({ params }: PageProps<"/[locale]/articles">) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  const [featured, ...rest] = getContent().articles;
+  const { articles, articlesIntro } = getContent();
+  const [featured, ...rest] = articles;
   const ar = locale === "ar";
 
   return (
@@ -29,8 +30,8 @@ export default async function ArticlesPage({ params }: PageProps<"/[locale]/arti
         <div className="container">
           <SectionHeading
             id="all-articles-title"
-            title={ar ? "مكتبة التثقيف الصحي" : "The patient education library"}
-            subtitle={ar ? "معلومات عامة مكتوبة بعناية، لا تُغني عن الاستشارة الطبية الشخصية." : "Carefully written general information — never a substitute for personal medical advice."}
+            title={articlesIntro.title[locale]}
+            subtitle={articlesIntro.lead[locale]}
           />
           <ArticleGrid articles={rest} locale={locale} />
         </div>

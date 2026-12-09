@@ -35,7 +35,7 @@ const headingId = (index: number) => `section-${index + 1}`;
 
 export default async function ArticlePage({ params }: PageProps<"/[locale]/articles/[slug]">) {
   const { locale, slug } = await params;
-  const { articles, site } = getContent();
+  const { articles, articlesRelated, site } = getContent();
   const { doctor, navLabels, ui } = site;
   const article = articles.find((a) => a.slug === slug);
   if (!isLocale(locale) || !article) notFound();
@@ -143,7 +143,7 @@ export default async function ArticlePage({ params }: PageProps<"/[locale]/artic
       <section className="section" aria-labelledby="related-title">
         <div className="orb-layer" aria-hidden="true"><div className="orb orb--green orb--cr" /></div>
         <div className="container">
-          <SectionHeading id="related-title" title={ar ? "مقالات ذات صلة" : "Related articles"} />
+          <SectionHeading id="related-title" title={articlesRelated.title[locale]} subtitle={articlesRelated.lead[locale] || undefined} />
           <ArticleGrid articles={related} locale={locale} />
         </div>
       </section>

@@ -22,7 +22,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
   if (!isLocale(locale)) notFound();
 
   const { about, home, site } = getContent();
-  const { biography, certificates, credentials, timeline } = about;
+  const { biography, certificates, credentials, timeline, credentialsHeading, timelineHeading, certificatesHeading } = about;
   const { settings, ui } = site;
   const shownCredentials = credentials.filter((c) => !c.sample || settings.showSampleContent);
   const shownTimeline = timeline.filter((e) => !e.sample || settings.showSampleContent);
@@ -50,12 +50,8 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       {shownCredentials.length > 0 && (
         <FeatureGrid
           id="credentials-title"
-          title={locale === "ar" ? "المؤهلات والشهادات" : "Qualifications & credentials"}
-          subtitle={
-            locale === "ar"
-              ? "الدرجات العلمية والتدريب والعضويات المهنية، تُدرج بعد التحقق منها."
-              : "Degrees, training and professional memberships, listed as they are verified."
-          }
+          title={credentialsHeading.title[locale]}
+          subtitle={credentialsHeading.lead[locale]}
           columns={4}
           features={shownCredentials.map((c) => ({
             icon: c.icon,
@@ -70,7 +66,8 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         <Timeline
           locale={locale}
           id="timeline-title"
-          title={locale === "ar" ? "الخبرة والتدريب" : "Experience & training"}
+          title={timelineHeading.title[locale]}
+          subtitle={timelineHeading.lead[locale]}
           entries={shownTimeline.map((e) => ({ period: e.period[locale], title: e.title[locale], detail: e.detail[locale], sample: e.sample }))}
         />
       )}
@@ -83,8 +80,8 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
           <div className="container">
             <SectionHeading
               id="certificates-title"
-              title={locale === "ar" ? "الشهادات" : "Certificates"}
-              subtitle={locale === "ar" ? "صور الشهادات الأصلية تُضاف بعد توفيرها." : "Scans of the original certificates are added once supplied."}
+              title={certificatesHeading.title[locale]}
+              subtitle={certificatesHeading.lead[locale]}
             />
             <CertificateCarousel
               items={shownCertificates.map((c) => ({ src: c.src, width: c.width, height: c.height, alt: c.alt[locale] }))}

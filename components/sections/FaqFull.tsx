@@ -6,7 +6,7 @@ import styles from "./FaqFull.module.css";
 
 /** Every FAQ question, in one continuous list (no per-topic separation). */
 export function FaqFull({ locale }: { locale: Locale }) {
-  const { faq: faqGroups, site } = getContent();
+  const { faq: faqGroups, faqIntro, site } = getContent();
   const { ui } = site;
   const items = faqGroups.flatMap((group) => group.items.map((item) => ({ question: item.q[locale], answer: item.a[locale] })));
   return (
@@ -14,11 +14,7 @@ export function FaqFull({ locale }: { locale: Locale }) {
       <div className="orb-layer" aria-hidden="true"><div className="orb orb--teal orb--cl" /></div>
       <div className="orb-layer" aria-hidden="true"><div className="orb orb--green orb--br" /></div>
       <div className="container">
-        <SectionHeading
-          id="faq-title"
-          title={locale === "ar" ? "إجابات عن أكثر الأسئلة شيوعًا" : "Answers to common questions"}
-          subtitle={ui.medicalDisclaimer[locale]}
-        />
+        <SectionHeading id="faq-title" title={faqIntro.title[locale]} subtitle={ui.medicalDisclaimer[locale]} />
         <div className={styles.list} data-reveal>
           <Accordion items={items} />
         </div>

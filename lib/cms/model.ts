@@ -46,6 +46,21 @@ export const documentKeys = [
   "about.biography",
   "results.gallery",
   "videos.library",
+  "services.groupsHeading",
+  "services.whyHeading",
+  "services.journeyHeading",
+  "about.credentialsHeading",
+  "about.timelineHeading",
+  "about.certificatesHeading",
+  "reviews.heading",
+  "faq.heading",
+  "results.galleryHeading",
+  "results.policyHeading",
+  "articles.heading",
+  "articles.relatedHeading",
+  "contact.channelsHeading",
+  "contact.prepareHeading",
+  "home.faqTeaser",
 ] as const;
 
 export type DocumentKey = (typeof documentKeys)[number];
@@ -85,6 +100,21 @@ export const documentPaths: Record<DocumentKey, string> = {
   "about.biography": "about.biography",
   "results.gallery": "results.disclaimer",
   "videos.library": "videosLibrary",
+  "services.groupsHeading": "practice.serviceGroupsHeading",
+  "services.whyHeading": "practice.whyServicesHeading",
+  "services.journeyHeading": "practice.servicesJourneyHeading",
+  "about.credentialsHeading": "about.credentialsHeading",
+  "about.timelineHeading": "about.timelineHeading",
+  "about.certificatesHeading": "about.certificatesHeading",
+  "reviews.heading": "reviewsIntro",
+  "faq.heading": "faqIntro",
+  "results.galleryHeading": "results.galleryHeading",
+  "results.policyHeading": "results.policyHeading",
+  "articles.heading": "articlesIntro",
+  "articles.relatedHeading": "articlesRelated",
+  "contact.channelsHeading": "site.contactChannelsHeading",
+  "contact.prepareHeading": "site.contactPrepareHeading",
+  "home.faqTeaser": "faqTeaser",
 };
 
 export function getPath(tree: unknown, path: string): unknown {

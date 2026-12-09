@@ -53,3 +53,16 @@ export const resultsDisclaimer: L10n = {
   en: "Results differ from patient to patient and depend on many factors, including health before surgery, adherence to follow-up and lifestyle. These images do not guarantee a similar result. Photographs are published only with the patient's written consent.",
   ar: "تختلف النتائج من مريض لآخر وتعتمد على عوامل عديدة، منها الحالة الصحية قبل الجراحة والالتزام بالمتابعة ونمط الحياة. ولا تضمن هذه الصور الحصول على نتيجة مماثلة. وتُنشر الصور فقط بموافقة كتابية من المريض.",
 };
+
+export const galleryHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Compare for yourself", ar: "قارن بنفسك" },
+  lead: {
+    en: "Drag the divider or use the arrow keys to compare — or view both photographs side by side.",
+    ar: "اسحب الفاصل أو استخدم مفاتيح الأسهم للمقارنة، أو اعرض الصورتين جنبًا إلى جنب.",
+  },
+};
+
+export const policyHeading: { title: L10n; lead: L10n } = {
+  title: { en: "How results are shared", ar: "كيف نعرض النتائج" },
+  lead: { en: "Fixed standards for every photograph published in this gallery.", ar: "معايير ثابتة لكل صورة تُنشر في هذا المعرض." },
+};

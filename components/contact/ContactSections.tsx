@@ -8,11 +8,6 @@ import { SocialIcon } from "../ui/SocialIcon";
 import styles from "./ContactSections.module.css";
 
 const copy = {
-  title: { en: "Ways to reach the clinic", ar: "طرق التواصل مع العيادة" },
-  subtitle: {
-    en: "Consultations are arranged by phone or WhatsApp. Details not yet published are marked “coming soon”.",
-    ar: "تُرتّب الاستشارات عبر الهاتف أو واتساب. والبيانات التي لم تُنشر بعد مُشار إليها بعبارة «قريبًا».",
-  },
   phone: { en: "Call to book or ask a question", ar: "اتصل للحجز أو للاستفسار" },
   whatsapp: { en: "Message us, or send photos of reports", ar: "راسلنا أو أرسل صور التقارير" },
   email: { en: "For non-urgent questions and documents", ar: "للاستفسارات غير العاجلة والمستندات" },
@@ -28,8 +23,6 @@ const copy = {
     ar: "في الطوارئ، مثل الألم الشديد أو النزيف الغزير أو صعوبة التنفس، توجّه إلى أقرب قسم طوارئ.",
   },
   prepare: {
-    title: { en: "Helpful to share when you get in touch", ar: "معلومات مفيدة عند التواصل" },
-    subtitle: { en: "A little information in advance helps the clinic arrange the right appointment.", ar: "تساعد بعض المعلومات المسبقة العيادة على ترتيب الموعد المناسب." },
     steps: [
       { icon: "user", text: { en: "Your name and a phone number we can reach", ar: "اسمك ورقم هاتف يمكن التواصل معك عليه" } },
       { icon: "clipboardList", text: { en: "A short description of your symptoms or the procedure you are asking about", ar: "وصف مختصر لأعراضك أو للإجراء الذي تستفسر عنه" } },
@@ -53,13 +46,13 @@ function Channel({ icon, title, hint, children, index, green }: { icon: ReactNod
 }
 
 export function ContactChannels({ locale }: { locale: Locale }) {
-  const { contact, clinics, socials, ui } = getContent().site;
+  const { contact, clinics, socials, ui, contactChannelsHeading } = getContent().site;
   const soon = <span className={styles.pending}>{ui.comingSoon[locale]}</span>;
   return (
     <section className="section" aria-labelledby="channels-title">
       <div className="orb-layer" aria-hidden="true"><div className="orb orb--teal orb--tl" /></div>
       <div className="container">
-        <SectionHeading id="channels-title" title={copy.title[locale]} subtitle={copy.subtitle[locale]} />
+        <SectionHeading id="channels-title" title={contactChannelsHeading.title[locale]} subtitle={contactChannelsHeading.lead[locale]} />
         <ul className={styles.channels}>
           <Channel index={0} icon={<Icon name="phone" size={26} strokeWidth={1.6} />} title={ui.phone[locale]} hint={copy.phone[locale]}>
             <div className={styles.phoneList}>
@@ -153,11 +146,12 @@ export function ContactChannels({ locale }: { locale: Locale }) {
 
 export function PrepareSection({ locale }: { locale: Locale }) {
   const c = copy.prepare;
+  const { contactPrepareHeading } = getContent().site;
   return (
     <section id="prepare" className="section" aria-labelledby="prepare-title">
       <div className="orb-layer" aria-hidden="true"><div className="orb orb--green orb--cr" /></div>
       <div className="container">
-        <SectionHeading id="prepare-title" title={c.title[locale]} subtitle={c.subtitle[locale]} />
+        <SectionHeading id="prepare-title" title={contactPrepareHeading.title[locale]} subtitle={contactPrepareHeading.lead[locale]} />
         <ol className={styles.steps}>
           {c.steps.map((step, i) => (
             <li key={step.text.en} className={`glass ${i % 2 ? "glass--mint" : "glass--teal"} ${styles.step}`} data-reveal style={{ "--d": i } as CSSProperties}>

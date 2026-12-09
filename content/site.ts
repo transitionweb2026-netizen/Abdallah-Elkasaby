@@ -41,6 +41,22 @@ export const contact = {
   hours: null as L10n | null,
 };
 
+export const contactChannelsHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Ways to reach the clinic", ar: "طرق التواصل مع العيادة" },
+  lead: {
+    en: 'Consultations are arranged by phone or WhatsApp. Details not yet published are marked "coming soon".',
+    ar: "تُرتّب الاستشارات عبر الهاتف أو واتساب. والبيانات التي لم تُنشر بعد مُشار إليها بعبارة «قريبًا».",
+  },
+};
+
+export const contactPrepareHeading: { title: L10n; lead: L10n } = {
+  title: { en: "Helpful to share when you get in touch", ar: "معلومات مفيدة عند التواصل" },
+  lead: {
+    en: "A little information in advance helps the clinic arrange the right appointment.",
+    ar: "تساعد بعض المعلومات المسبقة العيادة على ترتيب الموعد المناسب.",
+  },
+};
+
 export type SocialPlatform = "facebook" | "instagram" | "youtube" | "tiktok" | "x" | "linkedin";
 
 /** Order here is the order shown. Remove a row to hide that platform entirely. */
