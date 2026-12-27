@@ -11,6 +11,7 @@ import { SmartLink } from "@/components/ui/SmartLink";
 import { getContent } from "@/lib/content";
 import { bookingAction } from "@/lib/contact";
 import { isLocale } from "@/lib/i18n";
+import { jsonLdHtml } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/metadata";
 import { articleHref, articlePath, pageHref } from "@/lib/routes";
 import { hasProductionUrl, siteUrl } from "@/lib/site-url";
@@ -58,7 +59,7 @@ export default async function ArticlePage({ params }: PageProps<"/[locale]/artic
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(jsonLd)} />
       <Hero
         locale={locale}
         eyebrow={`${article.category[locale]} · ${minutesLabel(article, locale)}`}

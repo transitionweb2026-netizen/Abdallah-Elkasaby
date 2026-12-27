@@ -259,6 +259,19 @@
   animation: rise 0.8s var(--ease-premium) both;
 }
 
+/* The heading and lead are the likely LCP elements: they slide in but are
+   never hidden (no opacity fade), so they are painted on the first frame. */
+.title.enter,
+.lead.enter {
+  animation-name: rise-visible;
+}
+
+@keyframes rise-visible {
+  from {
+    translate: 0 28px;
+  }
+}
+
 .crumbs ol {
   display: flex;
   flex-wrap: wrap;

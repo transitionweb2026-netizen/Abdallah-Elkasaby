@@ -1079,9 +1079,9 @@ html[lang="ar"] .eyebrow-pill {
 /* Route change: soft fade + slide (app/[locale]/template.tsx). Only the
    start state is declared and fill-mode is `backwards`, so no transform is
    left on the wrapper afterwards. */
+/* Slide only — no opacity fade — so the page (and its LCP element) is painted on the first frame. */
 @keyframes page-in {
   from {
-    opacity: 0;
     translate: 0 12px;
   }
 }

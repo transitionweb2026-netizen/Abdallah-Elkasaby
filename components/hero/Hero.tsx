@@ -5,6 +5,7 @@ import type { ImageRef } from "@/content/media";
 import type { HeroCta } from "@/content/pages";
 import { getContent } from "@/lib/content";
 import { bookingAction, isConfigured, telHref } from "@/lib/contact";
+import { breadcrumbJsonLd, jsonLdHtml } from "@/lib/jsonld";
 import type { L10n, Locale } from "@/lib/i18n";
 import { pageHref, type PageKey } from "@/lib/routes";
 import { Icon, type IconName } from "../ui/Icon";
@@ -46,6 +47,14 @@ export function Hero({ locale, variant = "page", eyebrow, title, lead, primary, 
 
   return (
     <section className={`${styles.hero} ${home ? styles.home : styles.page}`} aria-labelledby="page-title">
+      {breadcrumb && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={jsonLdHtml(
+            breadcrumbJsonLd([{ name: navLabels.home[locale], href: pageHref(locale, "home") }, ...breadcrumb.map((c) => ({ name: c.label, href: c.href }))]),
+          )}
+        />
+      )}
       {/* Photo + overlays, alpha-masked at the bottom so the hero dissolves into the page's brand mesh */}
       <div className={styles.backdrop}>
         <div className={styles.media}>

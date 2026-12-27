@@ -10,6 +10,7 @@ import { getContent } from "@/lib/content";
 import { bookingAction, hasPhone, hasWhatsapp, isConfigured, telHref, whatsappHref } from "@/lib/contact";
 import { fontVariables } from "@/lib/fonts";
 import { isLocale, localeSettings, locales, type Locale } from "@/lib/i18n";
+import { jsonLdHtml } from "@/lib/jsonld";
 import { localeHref, pageHref, pageKeys } from "@/lib/routes";
 import { allowIndexing, hasProductionUrl, siteUrl } from "@/lib/site-url";
 import "../globals.css";
@@ -69,7 +70,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     <html lang={locale} dir={localeSettings[locale].dir} className={fontVariables} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: jsFlag }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(jsonLd)} />
       </head>
       <body>
         <MotionProvider>

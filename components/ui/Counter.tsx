@@ -17,7 +17,15 @@ type CounterProps = {
 export function Counter({ target, suffix = "", duration = 1.8, locale }: CounterProps) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.6 });
-  const [value, setValue] = useState(0);
+  // The final value is what the server renders (crawlers, no-JS, before
+  // hydration); once JavaScript runs it is reset to 0 and counts up on view.
+  const [value, setValue] = useState(target);
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const frame = requestAnimationFrame(() => setValue((current) => (current === target ? 0 : current)));
+    return () => cancelAnimationFrame(frame);
+  }, [target]);
 
   useEffect(() => {
     if (!inView) return;
