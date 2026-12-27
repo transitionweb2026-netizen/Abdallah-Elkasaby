@@ -8,19 +8,28 @@ import styles from "./Modal.module.css";
 type ModalProps = {
   open: boolean;
   onClose: () => void;
-  /** Accessible name of the dialog. */
+  /** Accessible name of the dialog (used when `labelledBy` isn't given). */
   label: string;
+  /** Id of the element (normally the dialog's own heading) that names the dialog. */
+  labelledBy?: string;
   closeLabel: string;
   children: ReactNode;
   size?: "md" | "lg";
+  /** Runs once the closing animation has finished and the dialog is closed (e.g. to return focus). */
+  onClosed?: () => void;
+};
+
+const unlockScroll = () => {
+  document.documentElement.style.removeProperty("overflow");
 };
 
 /**
  * Shared glass modal (service details, video player, enlarged before/after).
- * A native <dialog> provides focus trapping, Escape handling and an inert
- * page; motion provides the reference's fade + scale entrance and exit.
+ * A native <dialog> opened with showModal() provides focus trapping, Escape
+ * handling and an inert page; motion provides the reference's fade + scale
+ * entrance and exit.
  */
-export function Modal({ open, onClose, label, closeLabel, children, size = "md" }: ModalProps) {
+export function Modal({ open, onClose, label, labelledBy, closeLabel, children, size = "md", onClosed }: ModalProps) {
   const ref = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -31,17 +40,24 @@ export function Modal({ open, onClose, label, closeLabel, children, size = "md" 
     }
   }, [open]);
 
+  // Leaving the page from inside the dialog (a link in it) unmounts it
+  // without the exit animation: never leave the next page scroll-locked.
+  useEffect(() => unlockScroll, []);
+
   const finishClose = () => {
     const dialog = ref.current;
     if (dialog?.open) dialog.close();
-    document.documentElement.style.removeProperty("overflow");
+    unlockScroll();
+    onClosed?.();
   };
 
   return (
     <dialog
       ref={ref}
       className={styles.dialog}
-      aria-label={label}
+      aria-modal="true"
+      aria-label={labelledBy ? undefined : label}
+      aria-labelledby={labelledBy}
       onCancel={(event) => {
         event.preventDefault();
         onClose();

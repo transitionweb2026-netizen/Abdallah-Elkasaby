@@ -7,6 +7,7 @@ import { VideoLibrary } from "@/components/videos/VideoLibrary";
 import { getContent } from "@/lib/content";
 import { isLocale } from "@/lib/i18n";
 import { topLevelMetadata } from "@/lib/metadata";
+import { pageHref, videoHref } from "@/lib/routes";
 
 export const generateMetadata = topLevelMetadata("videos");
 
@@ -33,6 +34,7 @@ export default async function VideosPage({ params }: PageProps<"/[locale]/videos
           <VideoLibrary
             items={videos.map((v) => ({
               id: v.id,
+              href: v.source ? videoHref(locale, v.id) : null,
               topic: v.topic[locale],
               title: v.title[locale],
               summary: v.summary[locale],
@@ -46,6 +48,7 @@ export default async function VideosPage({ params }: PageProps<"/[locale]/videos
               comingSoon: ui.comingSoon[locale],
               close: ui.close[locale],
             }}
+            listingHref={pageHref(locale, "videos")}
           />
         </div>
       </section>

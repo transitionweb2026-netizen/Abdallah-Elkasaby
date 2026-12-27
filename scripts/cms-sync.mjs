@@ -165,6 +165,23 @@ async function download(storagePath) {
   return Buffer.from(await data.arrayBuffer());
 }
 
+/**
+ * When each video file was uploaded (storage object `created_at`), keyed by
+ * storage path — the real `uploadDate` for the watch pages' VideoObject
+ * structured data. Read-only; if the listing isn't available the pages simply
+ * omit VideoObject rather than inventing a date.
+ */
+async function videoUploadTimes() {
+  if (fromFile || !media.some((item) => item.kind === "video")) return {};
+  const { data, error } = await supabase.storage.from(BUCKET).list("videos", { limit: 1000 });
+  if (error || !Array.isArray(data)) {
+    console.warn(`Could not read video upload dates (${error?.message ?? "no data"}); VideoObject structured data will be omitted.`);
+    return {};
+  }
+  return Object.fromEntries(data.filter((object) => object.created_at).map((object) => [`videos/${object.name}`, object.created_at]));
+}
+const uploadedAt = await videoUploadTimes();
+
 await mkdir(mediaDir, { recursive: true });
 for (const item of media) {
   if (!UUID.test(item.id) || !STORAGE_PATH.test(item.path ?? "")) fail(`unexpected media record ${JSON.stringify(item)}`);
@@ -175,7 +192,7 @@ for (const item of media) {
     const extension = item.path.endsWith(".webm") ? "webm" : "mp4";
     await writeFile(path.join(mediaDir, `${name}.${extension}`), bytes);
     keep.add(`${name}.${extension}`);
-    variants[item.id] = { extension };
+    variants[item.id] = uploadedAt[item.path] ? { extension, uploadedAt: uploadedAt[item.path] } : { extension };
     console.log(`${name.padEnd(44)} video (${(bytes.length / 1048576).toFixed(1)} MB)`);
     continue;
   }

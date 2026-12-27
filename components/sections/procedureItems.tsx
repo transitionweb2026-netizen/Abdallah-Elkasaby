@@ -1,5 +1,6 @@
 import { getContent } from "@/lib/content";
 import type { Locale } from "@/lib/i18n";
+import { serviceHref } from "@/lib/routes";
 import { Media } from "../ui/Media";
 import type { ProcedureItem } from "./ProcedureGrid";
 
@@ -10,6 +11,7 @@ export function procedureItems(locale: Locale, filter: (slug: string, group: str
     .filter((s) => filter(s.slug, s.group))
     .map((s) => ({
       id: s.slug,
+      href: serviceHref(locale, s.slug),
       // Falls back to the raw slug if a service references a group that
       // isn't published yet — never crashes the page over it.
       group: serviceGroups[s.group]?.short[locale] ?? s.group,

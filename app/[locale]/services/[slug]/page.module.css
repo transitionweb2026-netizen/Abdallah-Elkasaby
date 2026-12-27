@@ -1,0 +1,5 @@
+.card {
+  max-width: 56rem;
+  margin-inline: auto;
+  border-radius: var(--r-2xl);
+}

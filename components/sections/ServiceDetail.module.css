@@ -1,0 +1,52 @@
+.detail {
+  display: grid;
+  justify-items: start;
+  gap: 0.9rem;
+  padding: 1.5rem clamp(1.5rem, 1rem + 2vw, 2.25rem) 2rem;
+}
+
+.page {
+  gap: 1.25rem;
+  padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+}
+
+.title {
+  font-size: var(--fs-section);
+}
+
+.lead {
+  font-size: var(--fs-body-lg);
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.bodyLarge {
+  font-size: var(--fs-body-lg);
+  line-height: 1.8;
+  color: var(--ink-soft);
+}
+
+.points {
+  display: grid;
+  gap: 0.6rem;
+  list-style: none;
+}
+
+.points li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 600;
+}
+
+.points :global(.icon-badge) {
+  --badge: 1.75rem;
+  flex: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}

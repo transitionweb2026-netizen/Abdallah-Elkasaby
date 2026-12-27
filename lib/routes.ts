@@ -33,6 +33,24 @@ export function articleHref(locale: Locale, slug: string): string {
   return localeHref(locale, articlePath(slug));
 }
 
+/** `services/<slug>` — each service's own standalone page (also the URL its card modal shows). */
+export function servicePath(slug: string): string {
+  return `${pagePaths.services}/${slug}`;
+}
+
+export function serviceHref(locale: Locale, slug: string): string {
+  return localeHref(locale, servicePath(slug));
+}
+
+/** `videos/<slug>` — each published video's own watch page (also the URL its lightbox shows). */
+export function videoPath(slug: string): string {
+  return `${pagePaths.videos}/${slug}`;
+}
+
+export function videoHref(locale: Locale, slug: string): string {
+  return localeHref(locale, videoPath(slug));
+}
+
 /** Strips the locale prefix and slashes: `/en/about/` → `about`. */
 export function pathWithoutLocale(pathname: string): string {
   return pathname.replace(/^\/(ar|en)(?=\/|$)/, "").replace(/^\/+|\/+$/g, "");

@@ -19,6 +19,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { getContent } from "@/lib/content";
 import { bookingAction } from "@/lib/contact";
 import { isLocale } from "@/lib/i18n";
+import { absoluteUrl, jsonLdHtml } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/metadata";
 import { pageHref } from "@/lib/routes";
 
@@ -38,8 +39,17 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { ui } = site;
   const booking = bookingAction(locale);
 
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: site.doctor.name[locale],
+    url: absoluteUrl(pageHref(locale, "home")),
+    inLanguage: locale,
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(websiteJsonLd)} />
       {/* 1 · Hero (+ stats strip) */}
       <Hero {...heroProps("home", locale)} />
       <StatsStrip locale={locale} />
@@ -78,6 +88,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             items={procedureItems(locale, (slug) => PREVIEW_SERVICES.includes(slug))}
             booking={{ href: booking.href, external: booking.external, label: ui.bookConsultation[locale] }}
             labels={{ open: ui.learnMore[locale], close: ui.close[locale], details: home.services.cta[locale] }}
+            listingHref={pageHref(locale, "home")}
             detailsBase={pageHref(locale, "services")}
           />
         </div>

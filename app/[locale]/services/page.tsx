@@ -14,6 +14,7 @@ import { getContent } from "@/lib/content";
 import { bookingAction } from "@/lib/contact";
 import { isLocale } from "@/lib/i18n";
 import { topLevelMetadata } from "@/lib/metadata";
+import { pageHref } from "@/lib/routes";
 import styles from "./page.module.css";
 
 export const generateMetadata = topLevelMetadata("services");
@@ -53,6 +54,7 @@ export default async function ServicesPage({ params }: PageProps<"/[locale]/serv
               items={procedureItems(locale, (_, group) => group === key)}
               booking={{ href: booking.href, external: booking.external, label: ui.bookConsultation[locale] }}
               labels={{ open: ui.learnMore[locale], close: ui.close[locale] }}
+              listingHref={pageHref(locale, "services")}
             />
           </div>
         </section>

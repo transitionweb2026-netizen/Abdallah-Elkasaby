@@ -226,7 +226,8 @@ function asArray<T>(value: unknown, fallback: T[]): T[] {
 // never a crash.
 
 export type MediaVariant = { width: number; height: number; widths: number[]; color: string };
-export type VideoVariant = { extension: string };
+/** `uploadedAt`: the storage object's creation time (ISO), recorded by `npm run cms:sync`. */
+export type VideoVariant = { extension: string; uploadedAt?: string };
 export type MediaVariants = Record<string, MediaVariant | VideoVariant>;
 
 function isImageVariant(variant: MediaVariant | VideoVariant): variant is MediaVariant {
