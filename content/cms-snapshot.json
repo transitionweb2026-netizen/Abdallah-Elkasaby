@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-04T11:40:10.114Z",
-  "version": "2026-12-03T11:59:36.704237+00:00",
+  "syncedAt": "2026-12-27T10:19:57.794Z",
+  "version": "2026-12-09T14:13:54.772663+00:00",
   "documents": {
     "home.intro": {
       "link": {
@@ -9,34 +9,43 @@
         "en": "About Dr. Elkasaby"
       },
       "text": {
-        "ar": "يمارس د. عبدالله القصبي الجراحة العامة وجراحات السمنة. وتركّز الاستشارة على فهم تاريخك الصحي ودراسة كل الخيارات المناسبة، الجراحية وغير الجراحية، وشرح ما يتضمنه كل مسار، لتتخذ قرارك بثقة ووعي.",
-        "en": "Dr. Abdullah Elkasaby practises general surgery and bariatric (weight-management) surgery. Consultations focus on understanding your history, examining every reasonable option — surgical and non-surgical — and explaining what each path involves, so you can make a confident, informed decision."
+        "ar": "أؤمن بأن كل مريض يستحق أن يجد من يستمع إليه، ويفهم مخاوفه، ويشاركه تفاصيل رحلته العلاجية بكل وضوح واهتمام.\nهدفي ليس فقط تقديم العلاج الجراحي، بل اختيار الحل الأنسب لحالتك، ومساعدتك على اتخاذ قرارك الطبي بثقة واطمئنان. أحرص دائمًا على أن تكون سلامتك وراحتك في مقدمة أولوياتي، وأن أكون بجانبك بدايةً من الاستشارة الأولى وحتى التعافي",
+        "en": "I believe every patient deserves a doctor who listens, understands their concerns, and guides them through their treatment journey with transparency and compassion.\nMy goal is not simply to provide surgical treatment, but to identify the most suitable solution for your condition and help you make informed medical decisions with confidence. Your safety and comfort are always my priorities, from your first consultation through recovery"
       },
-      "image": "surgicalTeam",
+      "image": {
+        "assetId": "590c7ad4-2226-47e2-9199-dad3e88abfac"
+      },
       "title": {
-        "ar": "خبرة جراحية تُشرح بوضوح",
-        "en": "Surgical expertise, explained with clarity"
+        "ar": "رحلتك العلاجية تبدأ بالثقة",
+        "en": "Your Treatment Journey Begins with Trust"
       },
       "points": [
         {
           "icon": "clipboard",
           "text": {
-            "ar": "التقييم قبل أي توصية",
-            "en": "Assessment before any recommendation"
+            "ar": "الاستماع إليك وفهم احتياجاتك الصحية.",
+            "en": "Listening to you and understanding your healthcare needs."
           }
         },
         {
           "icon": "focus",
           "text": {
-            "ar": "تقنيات طفيفة التوغل حين تكون مناسبة",
-            "en": "Minimally invasive techniques where suitable"
+            "ar": "الوضوح والشفافية في جميع القرارات الطبية.",
+            "en": "Clarity and transparency in every medical decision."
           }
         },
         {
           "icon": "calendar",
           "text": {
-            "ar": "متابعة مستمرة بعد الجراحة",
-            "en": "Follow-up that continues after surgery"
+            "ar": " اختيار خطة علاجية تناسب حالتك.",
+            "en": "Choosing a treatment plan tailored to your condition."
+          }
+        },
+        {
+          "icon": "calendar",
+          "text": {
+            "ar": "المتابعة المستمرة خلال مراحل التعافي.",
+            "en": "Continuous follow up throughout your recovery."
           }
         }
       ],
@@ -45,8 +54,8 @@
         "en": "Comprehensive surgical care"
       },
       "eyebrow": {
-        "ar": "تعريف",
-        "en": "Introduction"
+        "ar": "دقة واهتمام",
+        "en": "Precision & Care"
       }
     },
     "home.stats": [
@@ -126,7 +135,9 @@
             "en": "Areas of care"
           }
         },
-        "image": "heroHome",
+        "image": {
+          "assetId": "41008c0d-9835-460f-bc82-b7f0f50aad80"
+        },
         "title": [
           {
             "ar": "رعاية جراحية متخصصة من دقة التشخيص",
@@ -171,8 +182,8 @@
     "pages.about": {
       "hero": {
         "lead": {
-          "ar": "تبدأ الرعاية الجراحية الجيدة قبل غرفة العمليات بوقت طويل؛ بالإصغاء والتقييم الدقيق والإرشاد الصادق حول كل الخيارات.",
-          "en": "Good surgical care begins long before the operating room — with listening, a careful assessment and honest guidance about every option."
+          "ar": "دكتور عبدالله القصبي، رعاية جراحية متخصصة بأحدث التقنيات، وخطة علاجية تناسب احتياجات كل مريض.",
+          "en": "Dr. Abdullah Al Qasabi offers specialized surgical care using advanced techniques and personalized treatment plans tailored to each patient's needs."
         },
         "badge": {
           "items": [
@@ -196,15 +207,17 @@
             "en": "Practice"
           }
         },
-        "image": "heroAbout",
+        "image": {
+          "assetId": "fb188e7d-9e9f-48f0-b9f6-f5df8b326a72"
+        },
         "title": [
           {
-            "ar": "فرح",
-            "en": "Dr. Abdullah Elkasaby"
+            "ar": "خبرة جراحية ورعاية",
+            "en": "Surgical Expertise and"
           },
           {
-            "ar": "جراحة محورها الإنسان",
-            "en": "Surgery with a human focus"
+            "ar": " تستحق ثقتك",
+            "en": " Care You Can Trust"
           }
         ],
         "eyebrow": {
@@ -386,12 +399,12 @@
     },
     "home.journey": {
       "lead": {
-        "ar": "تسلسل واضح ومتأنٍّ، لتعرف دائمًا ما الخطوة التالية.",
-        "en": "A clear, unhurried sequence — so you always know what comes next."
+        "ar": "رعاية متكاملة ومتابعة مستمرة في كل مرحلة من مراحل علاجك.",
+        "en": "Comprehensive care and continuous support throughout every stage of your treatment."
       },
       "title": {
-        "ar": "رعايتك خطوة بخطوة",
-        "en": "Your care, step by step"
+        "ar": "رحلتك العلاجية خطوة بخطوة نحو التعافي",
+        "en": "Your Treatment Journey: Step by Step Towards Recovery"
       },
       "eyebrow": {
         "ar": "رحلة المريض",
@@ -452,12 +465,12 @@
         "en": "Reviews & questions"
       },
       "lead": {
-        "ar": "آراء موثّقة تُنشر بإذن أصحابها.",
-        "en": "Verified feedback, published with permission."
+        "ar": "تعرّف على تجارب مرضانا وانطباعاتهم عن رحلتهم العلاجية مع دكتور عبدالله القصبي.",
+        "en": "Discover our patients’ experiences and reflections on their treatment journey with Dr. Abdullah Al Qasabi."
       },
       "title": {
-        "ar": "بكلمات المرضى أنفسهم",
-        "en": "In patients' own words"
+        "ar": "تجارب حقيقية وقصص تستحق المشاركة",
+        "en": "Real Experiences, Stories Worth Sharing"
       },
       "eyebrow": {
         "ar": "آراء المرضى",
@@ -467,8 +480,8 @@
     "pages.videos": {
       "hero": {
         "lead": {
-          "ar": "فيديوهات تثقيفية قصيرة عن الجراحة وعلاج السمنة والتعافي، لتصل إلى استشارتك وأنت على دراية كاملة.",
-          "en": "Short educational videos on surgery, weight-management treatment and recovery — made to help you arrive at your consultation informed."
+          "ar": "اكتشف مجموعة من الفيديوهات التوعوية التي يقدمها دكتور عبد الله القصبي للتعريف بالحالات الجراحية وطرق علاجها والإجابة عن أبرز تساؤلات المرضى.",
+          "en": "Explore a collection of educational videos by Dr. Abdullah Al Qasabi explaining surgical conditions, treatment options, and answering frequently asked patient questions."
         },
         "badge": {
           "items": [
@@ -492,15 +505,17 @@
             "en": "Patient education"
           }
         },
-        "image": "heroVideos",
+        "image": {
+          "assetId": "07c651c5-818f-4439-a1af-e58a4839294c"
+        },
         "title": [
           {
-            "ar": "شاهد وتعلّم",
-            "en": "Watch, learn,"
+            "ar": "رؤية أوضح لرحلتك",
+            "en": "A Clearer View of Your "
           },
           {
-            "ar": "واستعد بثقة",
-            "en": "and feel prepared"
+            "ar": " العلاجية",
+            "en": "Treatment Journey"
           }
         ],
         "eyebrow": {
@@ -574,12 +589,12 @@
         "en": "All articles"
       },
       "lead": {
-        "ar": "أدلة واضحة ومكتوبة بعناية لتساعدك على فهم خياراتك.",
-        "en": "Clear, carefully written guides to help you understand your options."
+        "ar": "مقالات طبية توعوية تساعدك على فهم الحالات الصحية والتعرف على الخيارات العلاجية المتاحة.",
+        "en": "Informative medical articles to help you understand health conditions and explore available treatment options."
       },
       "title": {
-        "ar": "اقرأ قبل أن تقرّر",
-        "en": "Read before you decide"
+        "ar": "معرفة طبية تساعدك على فهم صحتك",
+        "en": "Medical Insights for a Better Understanding of Your Health"
       },
       "eyebrow": {
         "ar": "أحدث المقالات",
@@ -592,12 +607,12 @@
         "en": "View all services"
       },
       "lead": {
-        "ar": "نظرة أقرب على العلاجات الأكثر نقاشًا في الاستشارة: ما الذي تتضمنه ولمن قد تكون مناسبة.",
-        "en": "A closer look at the treatments most often discussed in consultation — what they involve and who they may suit."
+        "ar": "دليلك للتعرف على أبرز الإجراءات الجراحية وفهم أهدافها ومدى ملاءمتها لحالتك الصحية.",
+        "en": "Your guide to understanding key surgical procedures, their purpose, and their suitability for your individual health needs."
       },
       "title": {
-        "ar": "إجراءات تُشرح قبل التخطيط لها",
-        "en": "Procedures, explained before they are planned"
+        "ar": "خدمات جراحية متخصصة برؤية طبية متكاملة",
+        "en": "Specialized Surgical Services with a Comprehensive Medical Approach"
       },
       "eyebrow": {
         "ar": "الخدمات الجراحية",
@@ -632,7 +647,9 @@
             "en": "Reach us by"
           }
         },
-        "image": "heroContact",
+        "image": {
+          "assetId": "082213f2-540a-41f2-a23e-a5fb41bf73d2"
+        },
         "title": [
           {
             "ar": "كل رحلة علاج",
@@ -749,7 +766,7 @@
       "hero": {
         "lead": {
           "ar": "اطّلع على آراء المرضى واعثر على إجابات مباشرة عن الأسئلة الأكثر شيوعًا قبل الجراحة.",
-          "en": "Read feedback from patients and find straightforward answers to the questions people most often ask before surgery."
+          "en": "Discover our patients’ experiences with Dr. Abdullah Al Qasabi and their treatment journeys, from the initial consultation to postoperative follow up and recovery."
         },
         "badge": {
           "items": [
@@ -773,15 +790,17 @@
             "en": "On this page"
           }
         },
-        "image": "heroReviews",
+        "image": {
+          "assetId": "2bb560c2-ddc1-4d6a-b345-7c9b84b2ec35"
+        },
         "title": [
           {
-            "ar": "أصوات المرضى",
-            "en": "Patient voices"
+            "ar": "رحلتك العلاجية تبدأ ",
+            "en": "Your Treatment Journey Begins with"
           },
           {
-            "ar": "وإجابات واضحة",
-            "en": "and clear answers"
+            "ar": "بالمعرفة والثقة",
+            "en": " Knowledge and Trust"
           }
         ],
         "eyebrow": {
@@ -857,7 +876,9 @@
             "en": "Topics"
           }
         },
-        "image": "heroArticles",
+        "image": {
+          "assetId": "85aaa5a0-8328-4fd5-949f-f5b06a3bbc3c"
+        },
         "title": [
           {
             "ar": "مقالات طبية متخصصة حول الجراحة و",
@@ -903,8 +924,8 @@
     "pages.services": {
       "hero": {
         "lead": {
-          "ar": "من جراحات السمنة إلى العمليات العامة الشائعة وجراحات المناظير، يبدأ كل علاج بتقييم صادق لمدى ملاءمة الجراحة لك.",
-          "en": "From weight-management surgery to common general and laparoscopic procedures, every treatment begins with an honest assessment of whether surgery is right for you."
+          "ar": "خدمات جراحية متكاملة في الجراحة العامة والمناظير والسمنة، وفقًا لاحتياجات كل حالة وباستخدام التقنيات الجراحية الحديثة.",
+          "en": "Comprehensive general, laparoscopic, and bariatric surgery services tailored to each patient’s needs using advanced surgical techniques."
         },
         "badge": {
           "items": [
@@ -928,15 +949,17 @@
             "en": "Two areas of care"
           }
         },
-        "image": "heroServices",
+        "image": {
+          "assetId": "8d4df96e-04fd-47b5-8563-c4c1da6dce05"
+        },
         "title": [
           {
-            "ar": "خدمات جراحية",
-            "en": "Surgical care,"
+            "ar": "رعاية جراحية متخصصة ",
+            "en": "Specialized Surgical Care with "
           },
           {
-            "ar": "مخطّطة حول احتياجك",
-            "en": "planned around you"
+            "ar": "بأحدث التقنيات",
+            "en": "Advanced Techniques"
           }
         ],
         "eyebrow": {
@@ -990,14 +1013,16 @@
       }
     },
     "about.biography": {
-      "image": "consultation",
+      "image": {
+        "assetId": "f6d121db-6ed8-4fd3-ad05-a0e19ebeadc1"
+      },
       "title": {
-        "ar": "الجراحة الدقيقة تبدأ بالإصغاء الدقيق",
-        "en": "Careful surgery begins with careful listening"
+        "ar": "رعاية تبدأ بالاهتمام وجراحة تقوم على الدقة",
+        "en": "Care Begins with Compassion, Surgery Is Built on Precision"
       },
       "caption": {
-        "ar": "الإصغاء قبل التوصية",
-        "en": "Listening before recommending"
+        "ar": "خبرة جراحية",
+        "en": "Surgical Expertise"
       },
       "eyebrow": {
         "ar": "تعرّف على الطبيب",
@@ -1005,12 +1030,12 @@
       },
       "paragraphs": [
         {
-          "ar": "يعمل د. عبدالله القصبي في مجال الجراحة العامة وجراحات السمنة، مستخدمًا تقنيات المناظير طفيفة التوغل حين تكون مناسبة للحالة.",
-          "en": "Dr. Abdullah Elkasaby works in general surgery and bariatric (weight-management) surgery, using minimally invasive laparoscopic techniques where they are suitable."
+          "ar": "دكتور عبدالله القصبي، متخصص في الجراحة العامة والمناظير المتقدمة وجراحات السمنة وإنقاص الوزن، بالإضافة إلى جراحات الشرج والمستقيم وإصلاح الفتق وشد البطن وتنسيق القوام.",
+          "en": "Dr. Abdullah Al Qasabi specializes in general surgery, advanced laparoscopic surgery, bariatric and weight loss surgery, as well as colorectal and anorectal surgery, hernia repair, abdominoplasty, and body contouring."
         },
         {
-          "ar": "يأتي المرضى باحتياجات مختلفة تمامًا؛ من ألم المرارة أو الفتق إلى رحلة طويلة مع الوزن. وفي كل حالة يبقى الهدف واحدًا: تقييم دقيق، وشرح صادق للخيارات، وخطة تناسب الشخص، تتبعها رعاية حريصة بعد العلاج.",
-          "en": "Patients arrive with very different needs — a painful gallbladder, a hernia, or a long struggle with weight. In every case the aim is the same: a careful assessment, an honest explanation of the options and a plan that fits the person, followed by attentive aftercare."
+          "ar": "يهتم بتقديم رعاية جراحية متكاملة تعتمد على التشخيص الدقيق واختيار الحلول العلاجية المناسبة لكل حالة، مع توظيف التقنيات الجراحية الحديثة والاهتمام بسلامة المريض وراحته طوال رحلته العلاجية، بدايةً من الاستشارة الأولى وحتى التعافي بعد الجراحة.",
+          "en": "His approach focuses on providing comprehensive surgical care through accurate diagnosis, personalized treatment plans, and advanced surgical techniques, prioritizing patient safety and comfort throughout the treatment journey, from the initial consultation to postoperative recovery."
         }
       ]
     },
@@ -1060,12 +1085,12 @@
     },
     "home.specialties": {
       "lead": {
-        "ar": "خبرة مركّزة في الجراحة العامة وجراحات السمنة، مع الأساليب طفيفة التوغل حيثما كان ذلك مناسبًا.",
-        "en": "Focused expertise across general surgery and weight-management surgery, with minimally invasive approaches where appropriate."
+        "ar": "خدمات جراحية تجمع بين الخبرة والتقنيات الحديثة لتقديم العلاج الأنسب لكل حالة.",
+        "en": "Surgical services combining expertise and advanced techniques to provide the most suitable treatment for each patient."
       },
       "title": {
-        "ar": "مجالات الرعاية الجراحية",
-        "en": "Areas of surgical care"
+        "ar": "تخصصات جراحية متنوعة برؤية علاجية متكاملة",
+        "en": "Diverse Surgical Specialties with a Comprehensive Treatment Approach"
       },
       "eyebrow": {
         "ar": "التخصصات الرئيسية",
@@ -1306,7 +1331,17 @@
           "en": "Structured follow-up"
         }
       }
-    ]
+    ],
+    "services.groupsHeading": {
+      "lead": {
+        "ar": "خدمات تشمل الجراحة العامة والمناظير وجراحات السمنة وتنسيق القوام، وفقًا للتقييم الطبي لكل حالة.",
+        "en": "Services covering general surgery, laparoscopy, bariatric surgery, and body contouring, based on each patient's medical assessment."
+      },
+      "title": {
+        "ar": "رعاية جراحية متخصصة بمعايير طبية متقدمة",
+        "en": "Specialized Surgical Care with Advanced Medical Standards"
+      }
+    }
   },
   "catalogs": {
     "serviceGroups": [
@@ -1314,17 +1349,20 @@
         "slug": "bariatric",
         "content": {
           "icon": "scale",
+          "image": {
+            "assetId": "40b3c5a6-6b41-4d1f-a3fd-05debc822dc1"
+          },
           "intro": {
-            "ar": "جراحة السمنة قرار مهم وطويل المدى؛ يبدأ بتقييم شامل ويستمر بمتابعة منظّمة لسنوات بعد العملية.",
-            "en": "Surgery for obesity is a significant, long-term decision. It starts with a full assessment and continues with structured follow-up for years afterwards."
+            "ar": "خدمات جراحية متخصصة لعلاج مختلف حالات الجراحة العامة، باستخدام تقنيات المناظير المتقدمة التي تساعد على تقليل التدخل الجراحي ودعم التعافي بصورة أسرع.",
+            "en": "Specialized surgical services for various general surgery conditions, using advanced laparoscopic techniques to minimize surgical intervention and support faster recovery."
           },
           "short": {
-            "ar": "جراحات السمنة",
-            "en": "Weight management"
+            "ar": "الجراحة العامة والمناظير",
+            "en": "General & Laparoscopic Surgery"
           },
           "title": {
-            "ar": "جراحات السمنة وإدارة الوزن",
-            "en": "Bariatric & weight-management surgery"
+            "ar": "الجراحة العامة والمنظار المتقدمة",
+            "en": "Advanced General and Laparoscopic Surgery"
           }
         }
       },
@@ -1332,17 +1370,20 @@
         "slug": "general",
         "content": {
           "icon": "stethoscope",
+          "image": {
+            "assetId": "5c9c754c-4963-464a-ac78-e016a1dea683"
+          },
           "intro": {
-            "ar": "تقييم دقيق لحالات البطن الشائعة، مع استخدام التقنيات طفيفة التوغل حين تكون الخيار الأنسب والأكثر أمانًا.",
-            "en": "Common abdominal conditions assessed carefully, with minimally invasive techniques used where they are the safer, more suitable choice."
+            "ar": "علاج مختلف أنواع الفتق باستخدام التقنيات الجراحية المناسبة لكل حالة، بهدف إصلاح مناطق الضعف في جدار البطن وتقليل احتمالية تكرار الفتق.",
+            "en": "Treatment of various types of hernias using surgical techniques tailored to each condition, aiming to repair weakened areas of the abdominal wall and reduce the risk of recurrence."
           },
           "short": {
-            "ar": "الجراحة العامة",
-            "en": "General surgery"
+            "ar": "إصلاح الفتق",
+            "en": "Hernia Repair"
           },
           "title": {
-            "ar": "الجراحة العامة وجراحات المناظير",
-            "en": "General & laparoscopic surgery"
+            "ar": "جراحات إصلاح الفتق",
+            "en": "Hernia Repair Surgery"
           }
         }
       },
@@ -1350,18 +1391,20 @@
         "slug": "specialty3",
         "content": {
           "icon": "sparkles",
-          "image": "clinicalReview",
+          "image": {
+            "assetId": "23a6d1ff-b6f0-49dd-a18f-1aff94d80008"
+          },
           "intro": {
-            "ar": "الوصف يُضاف من د. عبدالله القصبي.",
-            "en": "Description to be added by Dr. Elkasaby."
+            "ar": "رعاية جراحية متخصصة لعلاج أمراض الشرج والمستقيم، بما يشمل البواسير والشرخ الشرجي والناسور، مع اختيار الإجراء المناسب لتحسين جودة حياة المريض.",
+            "en": "Specialized surgical care for anorectal conditions, including hemorrhoids, anal fissures, and anal fistulas, with tailored treatment options to improve patients’ quality of life."
           },
           "short": {
-            "ar": "تخصص جديد ١",
-            "en": "New specialty 1"
+            "ar": "الشرج والمستقيم",
+            "en": "Anorectal Surgery"
           },
           "title": {
-            "ar": "تخصص جديد ١ — يُحدَّد اسمه لاحقًا",
-            "en": "New specialty 1 — to be named"
+            "ar": "جراحات الشرج والمستقيم",
+            "en": "Anorectal Surgery"
           }
         }
       },
@@ -1369,18 +1412,20 @@
         "slug": "specialty4",
         "content": {
           "icon": "sparkles",
-          "image": "wellness",
+          "image": {
+            "assetId": "73eeaa52-0341-4154-80f1-307e4350b4d9"
+          },
           "intro": {
-            "ar": "الوصف يُضاف من د. عبدالله القصبي.",
-            "en": "Description to be added by Dr. Elkasaby."
+            "ar": "حلول جراحية متقدمة لعلاج السمنة، تشمل تكميم المعدة وعملية الساسي، وفق تقييم طبي شامل يساعد على اختيار الإجراء المناسب وتحقيق فقدان وزن مستدام.",
+            "en": "Advanced surgical solutions for obesity, including sleeve gastrectomy and SASI bypass, based on a comprehensive medical assessment to select the appropriate procedure and support sustainable weight loss."
           },
           "short": {
-            "ar": "تخصص جديد ٢",
-            "en": "New specialty 2"
+            "ar": "جراحات السمنة",
+            "en": "Bariatric Surgery"
           },
           "title": {
-            "ar": "تخصص جديد ٢ — يُحدَّد اسمه لاحقًا",
-            "en": "New specialty 2 — to be named"
+            "ar": "جراحات السمنة وإنقاص الوزن",
+            "en": "Bariatric and Weight Loss Surgery"
           }
         }
       },
@@ -1388,18 +1433,20 @@
         "slug": "specialty5",
         "content": {
           "icon": "sparkles",
-          "image": "consultation",
+          "image": {
+            "assetId": "8683fda7-a771-4f1a-80b5-99bf534ce1c9"
+          },
           "intro": {
-            "ar": "الوصف يُضاف من د. عبدالله القصبي.",
-            "en": "Description to be added by Dr. Elkasaby."
+            "ar": "إجراءات جراحية تستهدف التخلص من الجلد الزائد والدهون الموضعية وتحسين تناسق القوام، وفق خطة جراحية تتناسب مع طبيعة الجسم واحتياجات كل حالة.",
+            "en": "Surgical procedures designed to remove excess skin and localized fat and improve body contours, through a personalized surgical plan tailored to each patient’s anatomy and individual needs."
           },
           "short": {
-            "ar": "تخصص جديد ٣",
-            "en": "New specialty 3"
+            "ar": "شد البطن وتنسيق القوام",
+            "en": "Abdominoplasty & Body Contouring"
           },
           "title": {
-            "ar": "تخصص جديد ٣ — يُحدَّد اسمه لاحقًا",
-            "en": "New specialty 3 — to be named"
+            "ar": "جراحات شد البطن وتنسيق القوام",
+            "en": "Abdominoplasty and Body Contouring Surgery"
           }
         }
       }
@@ -1410,34 +1457,36 @@
         "parent": "bariatric",
         "content": {
           "body": {
-            "ar": "تُحدث جراحات السمنة تغييرًا في طريقة تعامل المعدة والجهاز الهضمي مع الطعام، مما قد يساعد على فقدان وزن ملحوظ وتحسّن بعض الأمراض المرتبطة بالسمنة. وهي ليست حلًا سريعًا؛ إذ تعتمد ملاءمتها على حالتك الصحية وتاريخك واستعدادك لتغييرات طويلة المدى في التغذية والمتابعة.",
-            "en": "Bariatric surgery changes how the stomach and digestive system handle food, which can support significant weight loss and improvement in some weight-related conditions. It is not a quick fix: suitability depends on your health, history and readiness for long-term changes in eating and follow-up."
+            "ar": "يُعد استئصال المرارة بالمنظار من الإجراءات الجراحية الشائعة لعلاج حصوات المرارة المصحوبة بأعراض والتهابات المرارة المتكررة. يعتمد الإجراء على استخدام كاميرا دقيقة وأدوات جراحية متخصصة يتم إدخالها عبر فتحات صغيرة في البطن لاستئصال المرارة.\n\nيتم تحديد مدى ملاءمة الإجراء بعد إجراء الفحوصات اللازمة وتقييم الحالة الصحية للمريض، مع الاهتمام بالمتابعة بعد الجراحة لدعم التعافي والعودة التدريجية إلى الأنشطة اليومية.",
+            "en": "Laparoscopic cholecystectomy is a common surgical procedure for treating symptomatic gallstones and recurrent gallbladder inflammation. The procedure involves using a small camera and specialized surgical instruments inserted through small abdominal incisions to remove the gallbladder.\n\nThe suitability of the procedure is determined through appropriate investigations and a comprehensive medical assessment, followed by postoperative care to support recovery and a gradual return to daily activities."
           },
           "icon": "scale",
           "slug": "bariatric-surgery",
           "group": "bariatric",
-          "image": "activeLifestyle",
+          "image": {
+            "assetId": "a9f41141-5a84-40be-a6ee-703e068199d7"
+          },
           "title": {
-            "ar": "جراحات السمنة والتمثيل الغذائي",
-            "en": "Bariatric & Metabolic Surgery"
+            "ar": "استئصال المرارة بالمنظار",
+            "en": "Laparoscopic Cholecystectomy"
           },
           "points": [
             {
-              "ar": "تقييم مفصّل لتاريخ الوزن والأمراض المرتبطة به",
-              "en": "Detailed assessment of weight history and related conditions"
+              "ar": "تقليل الألم بعد الجراحة مقارنة بالجراحة المفتوحة.",
+              "en": "Reduced postoperative pain compared with open surgery."
             },
             {
-              "ar": "مناقشة الخيارات الجراحية وغير الجراحية",
-              "en": "Discussion of surgical and non-surgical options"
+              "ar": "فترة تعافٍ أقصر في معظم الحالات.",
+              "en": "Shorter recovery period in most cases."
             },
             {
-              "ar": "الاستعداد والإرشاد الغذائي والمتابعة طويلة المدى",
-              "en": "Preparation, nutrition guidance and long-term follow-up"
+              "ar": "علاج حصوات المرارة المصحوبة بأعراض.",
+              "en": " Treatment of symptomatic gallstones."
             }
           ],
           "summary": {
-            "ar": "جراحة لعلاج السمنة يُنظر فيها عندما لا تكفي الوسائل الأخرى، وحين تفوق الفوائد المتوقعة المخاطر المحتملة.",
-            "en": "Surgery for obesity, considered when other approaches have not been enough and the expected benefits outweigh the risks."
+            "ar": "إجراء جراحي لعلاج حصوات والتهابات المرارة باستخدام تقنية المنظار، من خلال فتحات جراحية صغيرة تساعد على تقليل الألم وتسريع التعافي.",
+            "en": "A surgical procedure to treat gallstones and gallbladder inflammation using minimally invasive laparoscopic techniques that help reduce pain and promote faster recovery."
           }
         }
       },
@@ -1446,34 +1495,36 @@
         "parent": "bariatric",
         "content": {
           "body": {
-            "ar": "في عملية التكميم يُستأصل جزء كبير من المعدة لتبقى على شكل أنبوب ضيق، مما يحدّ من كمية الطعام ويؤثر في الهرمونات المرتبطة بالجوع. وككل عملية جراحية، لها مخاطرها، ويظل الالتزام بالعادات الغذائية والمتابعة مدى الحياة أمرًا أساسيًا.",
-            "en": "In a sleeve gastrectomy, a large portion of the stomach is removed, leaving a narrow, tube-shaped stomach. This limits portion size and affects hunger-related hormones. Like every operation it carries risks, and lifelong eating habits and follow-up remain essential."
+            "ar": "يُستخدم استئصال الزائدة الدودية بالمنظار لعلاج التهاب الزائدة الدودية في الحالات التي تستدعي التدخل الجراحي، والحد من خطر المضاعفات الناتجة عن استمرار الالتهاب، مثل انفجار الزائدة وانتشار العدوى داخل البطن.\n\nيعتمد الإجراء على استخدام كاميرا وأدوات جراحية دقيقة عبر فتحات صغيرة، مما يسمح بفحص تجويف البطن واستئصال الزائدة الدودية. ويتم اختيار الأسلوب الجراحي المناسب وفقًا لشدة الالتهاب والحالة الصحية للمريض.",
+            "en": "Laparoscopic appendectomy is used to treat appendicitis when surgical intervention is required and to reduce the risk of complications associated with ongoing inflammation, such as appendix rupture and the spread of infection within the abdomen.\n\nThe procedure uses a camera and specialized surgical instruments inserted through small incisions, allowing examination of the abdominal cavity and removal of the appendix. The surgical approach is determined according to the severity of inflammation and the patient's overall health."
           },
           "icon": "activity",
           "slug": "sleeve-gastrectomy",
           "group": "bariatric",
-          "image": "surgicalTeam",
+          "image": {
+            "assetId": "7c9b78f3-90ec-4d74-8a3b-e6f50cac01ac"
+          },
           "title": {
-            "ar": "تكميم المعدة",
-            "en": "Sleeve Gastrectomy"
+            "ar": "استئصال الزائدة الدودية بالمنظار",
+            "en": "Laparoscopic Appendectomy"
           },
           "points": [
             {
-              "ar": "تُجرى عادةً بالمنظار",
-              "en": "Usually performed laparoscopically"
+              "ar": "علاج التهاب الزائدة الدودية جراحيًا.",
+              "en": "Surgical treatment of appendicitis."
             },
             {
-              "ar": "تدرّج غذائي منظّم بعد العملية",
-              "en": "Structured diet progression after surgery"
+              "ar": "إمكانية فحص تجويف البطن بالمنظار.",
+              "en": "Laparoscopic examination of the abdominal cavity."
             },
             {
-              "ar": "متابعة منتظمة تشمل مراقبة الحالة الغذائية",
-              "en": "Regular follow-up, including nutritional monitoring"
+              "ar": "تقليل حجم الندبات الجراحية.",
+              "en": "Smaller surgical scars."
             }
           ],
           "summary": {
-            "ar": "إجراء بالمنظار لتصغير حجم المعدة، ويُعدّ من أكثر عمليات علاج السمنة شيوعًا.",
-            "en": "A laparoscopic procedure that reduces the size of the stomach — one of the most commonly performed weight-management operations."
+            "ar": "إجراء جراحي لاستئصال الزائدة الدودية الملتهبة باستخدام تقنيات المنظار، بما يساعد على تقليل التدخل الجراحي ودعم سرعة التعافي.",
+            "en": "A surgical procedure to remove the inflamed appendix using laparoscopic techniques, helping minimize surgical intervention and support faster recovery."
           }
         }
       },
@@ -1482,34 +1533,36 @@
         "parent": "bariatric",
         "content": {
           "body": {
-            "ar": "يجمع تحويل المسار بين جيب معدي صغير وتغيير مسار الطعام داخل الأمعاء. وقد يُنظر فيه في حالات معيّنة، مثل وجود ارتجاع شديد أو بعض المشكلات الأيضية. وتُناقش ملاءمته ومقارنته بالخيارات الأخرى بشكل فردي.",
-            "en": "Gastric bypass combines a smaller stomach pouch with a change in the route food takes through the intestine. It may be considered in specific situations — for example alongside significant reflux or certain metabolic concerns. Whether it is suitable, and how it compares with other options, is discussed individually."
+            "ar": "تُستخدم جراحات القولون بالمنظار لعلاج مجموعة من أمراض القولون التي تستدعي التدخل الجراحي، بما يشمل بعض الأورام الحميدة والخبيثة، ومضاعفات التهابات القولون وغيرها من الحالات.\n\nتعتمد الجراحة على استخدام أدوات متخصصة وكاميرا عالية الدقة لاستئصال الجزء المصاب من القولون عند الحاجة، مع مراعاة الحفاظ على وظائف الجهاز الهضمي قدر الإمكان.\n\nيتم التخطيط للجراحة بناءً على نتائج الفحوصات والأشعة والمناظير، مع الالتزام بالمبادئ الجراحية لعلاج الأورام في الحالات السرطانية، وتوفير المتابعة اللازمة بعد العملية.",
+            "en": "Laparoscopic colon surgery is used to treat a range of colon conditions requiring surgical intervention, including certain benign and malignant tumors, complications of inflammatory colon diseases, and other conditions.\n\nThe procedure involves specialized instruments and a high-definition camera to remove the affected section of the colon when necessary, while preserving digestive function whenever possible.\n\nSurgical planning is based on diagnostic tests, imaging, and endoscopic findings, with adherence to oncological surgical principles in cancer cases and appropriate postoperative follow up."
           },
           "icon": "route",
           "slug": "gastric-bypass",
           "group": "bariatric",
-          "image": "surgeonsOverhead",
+          "image": {
+            "assetId": "ef68da73-36c8-40ed-be62-403ad0e8b17a"
+          },
           "title": {
-            "ar": "تحويل مسار المعدة",
-            "en": "Gastric Bypass"
+            "ar": "جراحات القولون بالمنظار",
+            "en": "Laparoscopic Colon Surgery"
           },
           "points": [
             {
-              "ar": "يُقيَّم لكل حالة على حدة",
-              "en": "Considered case by case"
+              "ar": "علاج أمراض وأورام القولون التي تستدعي الجراحة.",
+              "en": "Treatment of colon diseases and tumors requiring surgery."
             },
             {
-              "ar": "عادةً ما يلزم تناول مكمّلات الفيتامينات والمعادن على المدى الطويل",
-              "en": "Long-term vitamin and mineral supplements are usually needed"
+              "ar": "استخدام تقنيات المناظير المتقدمة.",
+              "en": "Advanced laparoscopic techniques."
             },
             {
-              "ar": "متابعة مدى الحياة",
-              "en": "Lifelong follow-up"
+              "ar": "تقليل التدخل الجراحي في الحالات المناسبة.",
+              "en": "Minimally invasive intervention in suitable cases."
             }
           ],
           "summary": {
-            "ar": "يُكوّن جيبًا صغيرًا من المعدة ويعيد توجيه جزء من الأمعاء الدقيقة، ويُناقش عندما يكون الخيار الأنسب.",
-            "en": "Creates a small stomach pouch and reroutes part of the small intestine; discussed when it is the more appropriate option."
+            "ar": "تقنيات جراحية متقدمة لعلاج أمراض وأورام القولون باستخدام المنظار، وفق خطة علاجية تتناسب مع طبيعة الحالة واحتياجات المريض.",
+            "en": "Advanced laparoscopic surgical techniques for treating colon diseases and tumors, with a personalized treatment plan tailored to each patient's condition and needs."
           }
         }
       },
@@ -1518,34 +1571,36 @@
         "parent": "bariatric",
         "content": {
           "body": {
-            "ar": "قبل التفكير في الجراحة، يشمل التقييم الشامل تاريخ الوزن والمحاولات السابقة والأمراض المصاحبة والأدوية، وقد يتضمن تحاليل دم أو فحوصات أخرى. وبعد أي إجراء، تتابع الزيارات الدورية التعافي والحالة الغذائية والتقدّم مع مرور الوقت.",
-            "en": "Before surgery is considered, a full assessment looks at weight history, previous attempts, medical conditions and medications, and may include blood tests or other investigations. After any procedure, follow-up visits monitor recovery, nutrition and progress over time."
+            "ar": "تحدث دوالي الخصية نتيجة توسع الأوردة المسؤولة عن تصريف الدم من الخصية، وقد تؤدي في بعض الحالات إلى الشعور بالألم أو الثقل، أو التأثير على جودة الحيوانات المنوية والقدرة الإنجابية.\n\nتعتمد جراحة دوالي الخصية على ربط الأوردة المصابة وإعادة توجيه تدفق الدم عبر الأوردة السليمة، مع الحرص على الحفاظ على الشرايين والأوعية الليمفاوية المحيطة.\n\nيتم تحديد الحاجة إلى التدخل الجراحي بعد تقييم الحالة وإجراء الفحوصات اللازمة، بما يشمل الموجات فوق الصوتية وتحليل السائل المنوي عند الحاجة، لاختيار التقنية الجراحية الأنسب لكل مريض.",
+            "en": "Varicocele occurs when the veins responsible for draining blood from the testicle become enlarged. In some cases, this may cause pain, heaviness, or affect sperm quality and reproductive function.\n\nVaricocele surgery involves ligating the affected veins and redirecting blood flow through healthy veins while taking care to preserve surrounding arteries and lymphatic vessels.\n\nThe need for surgical intervention is determined through a comprehensive assessment and appropriate investigations, including ultrasound and semen analysis when necessary, to select the most suitable surgical technique for each patient."
           },
           "icon": "clipboard",
           "slug": "weight-management-assessment",
           "group": "bariatric",
-          "image": "clinicalReview",
+          "image": {
+            "assetId": "229b3683-2300-4bcf-ba2b-fb899d7b3f46"
+          },
           "title": {
-            "ar": "تقييم السمنة والمتابعة",
-            "en": "Weight-Management Assessment & Follow-up"
+            "ar": "جراحة دوالي الخصية",
+            "en": "Varicocele Surgery"
           },
           "points": [
             {
-              "ar": "التاريخ المرضي والفحص الطبي",
-              "en": "Medical history and examination"
+              "ar": "علاج الأوردة المتوسعة المحيطة بالخصية.",
+              "en": "Treatment of enlarged veins surrounding the testicle."
             },
             {
-              "ar": "التحاليل واستشارة التخصصات الأخرى عند الحاجة",
-              "en": "Tests and input from other specialties where needed"
+              "ar": "المساعدة في تخفيف الألم والشعور بالثقل.",
+              "en": "Helping relieve pain and discomfort."
             },
             {
-              "ar": "متابعة مجدولة بعد العلاج",
-              "en": "Scheduled follow-up after treatment"
+              "ar": "إمكانية تحسين جودة الحيوانات المنوية في الحالات المناسبة.",
+              "en": "Potential improvement in sperm quality in suitable cases."
             }
           ],
           "summary": {
-            "ar": "تقييم منظّم قبل اتخاذ أي قرار، ومتابعة مستمرة بعد العلاج.",
-            "en": "A structured evaluation before any decision is made, and continued follow-up after treatment."
+            "ar": "إجراء جراحي لعلاج توسع الأوردة المحيطة بالخصية، بهدف تخفيف الأعراض ودعم وظائف الخصية وتحسين فرص الخصوبة في الحالات المناسبة.",
+            "en": "A surgical procedure to treat enlarged veins surrounding the testicle, aiming to relieve symptoms, support testicular function, and improve fertility potential in suitable cases."
           }
         }
       },
@@ -1554,34 +1609,36 @@
         "parent": "general",
         "content": {
           "body": {
-            "ar": "تعتمد جراحة المناظير على كاميرا صغيرة وأدوات متخصصة تُدخل عبر فتحات صغيرة. وغالبًا ما ترتبط مقارنةً بالجراحة المفتوحة بألم أقل ومدة إقامة أقصر في المستشفى، لكنها لا تناسب كل المرضى أو كل الحالات، ويُحدَّد الأسلوب الأنسب بعد التقييم.",
-            "en": "Laparoscopic surgery uses a small camera and specialised instruments inserted through small incisions. Compared with open surgery it is often associated with less pain and a shorter hospital stay, but it is not suitable for every patient or every condition. The right approach is decided after assessment."
+            "ar": "يحدث الفتق الأربي نتيجة اندفاع جزء من الأنسجة أو الأمعاء عبر منطقة ضعيفة في جدار البطن بالقرب من المنطقة الأربية، مما قد يتسبب في ظهور انتفاخ مصحوب بألم أو شعور بعدم الراحة، خاصة أثناء الحركة أو حمل الأوزان.\n\nتعتمد الجراحة على إعادة الأنسجة إلى موضعها الطبيعي وإصلاح المنطقة الضعيفة، مع إمكانية استخدام شبكة جراحية لتدعيم جدار البطن وتقليل احتمالية تكرار الفتق.\n\nيتم اختيار الجراحة بالمنظار أو الجراحة المفتوحة وفقًا لحجم الفتق وطبيعة الحالة الصحية للمريض، مع المتابعة بعد العملية لدعم التعافي.",
+            "en": "An inguinal hernia occurs when tissue or part of the intestine protrudes through a weakened area of the abdominal wall near the groin, potentially causing swelling, pain, or discomfort, particularly during physical activity or lifting heavy objects.\n\nSurgical repair involves returning the protruding tissue to its normal position and reinforcing the weakened area, with the potential use of surgical mesh to strengthen the abdominal wall and reduce the risk of recurrence.\n\nThe choice between laparoscopic and open surgery depends on the hernia size and the patient's overall health, with postoperative follow up to support recovery."
           },
           "icon": "focus",
           "slug": "laparoscopic-surgery",
           "group": "general",
-          "image": "operatingRoomTeam",
+          "image": {
+            "assetId": "a60e80a3-13f0-4fc3-aed0-1af9bcf96271"
+          },
           "title": {
-            "ar": "جراحة المناظير",
-            "en": "Laparoscopic Surgery"
+            "ar": "إصلاح الفتق الأربي",
+            "en": "Inguinal Hernia Repair"
           },
           "points": [
             {
-              "ar": "فتحات جراحية أصغر",
-              "en": "Smaller incisions"
+              "ar": "إصلاح مناطق الضعف في جدار البطن.",
+              "en": "Repairing weakened areas of the abdominal wall."
             },
             {
-              "ar": "غالبًا إقامة أقصر في المستشفى",
-              "en": "Often a shorter hospital stay"
+              "ar": "إمكانية استخدام المنظار الجراحي.",
+              "en": "Availability of laparoscopic surgical repair."
             },
             {
-              "ar": "تبقى الجراحة المفتوحة خيارًا عندما تكون أكثر أمانًا",
-              "en": "Open surgery remains an option when it is safer"
+              "ar": "تقليل احتمالية تكرار الفتق.",
+              "en": "Reducing the risk of hernia recurrence."
             }
           ],
           "summary": {
-            "ar": "جراحة عبر فتحات صغيرة باستخدام كاميرا وأدوات دقيقة، تُستخدم حين تكون مناسبة.",
-            "en": "Keyhole surgery through small incisions using a camera and fine instruments, used where it is suitable."
+            "ar": "إجراء جراحي لعلاج الفتق الأربي وإصلاح مناطق الضعف في جدار البطن، باستخدام التقنيات الجراحية المناسبة لكل حالة.",
+            "en": "A surgical procedure to treat inguinal hernias and repair weakened areas of the abdominal wall using surgical techniques tailored to each patient."
           }
         }
       },
@@ -1590,34 +1647,36 @@
         "parent": "general",
         "content": {
           "body": {
-            "ar": "حصوات المرارة شائعة ولا تحتاج دائمًا إلى علاج. وعندما تسبب ألمًا متكررًا أو مضاعفات، قد يُوصى باستئصال المرارة، وغالبًا ما يتم ذلك بالمنظار. وتوجّه الأعراض ونتائج الأشعة والحالة الصحية العامة هذا القرار.",
-            "en": "Gallstones are common and do not always need treatment. When they cause repeated pain or complications, removing the gallbladder — usually laparoscopically — may be recommended. Your symptoms, scan results and overall health guide that decision."
+            "ar": "يحدث الفتق السري نتيجة وجود ضعف في عضلات جدار البطن المحيطة بالسرة، مما يؤدي إلى بروز جزء من الأنسجة الدهنية أو الأمعاء من خلال هذه المنطقة. وقد يزداد حجم الفتق مع مرور الوقت أو يصاحبه ألم، خاصةً أثناء السعال أو حمل الأشياء الثقيلة.\n\nتهدف جراحة إصلاح الفتق السري إلى إعادة الأنسجة البارزة إلى مكانها الطبيعي وإغلاق الفتحة الموجودة بجدار البطن، مع إمكانية استخدام شبكة جراحية لتقوية المنطقة حسب حجم الفتق وطبيعته.\n\nيتم اختيار التقنية الجراحية المناسبة، سواء بالمنظار أو بالجراحة التقليدية، بناءً على التقييم الطبي الدقيق لكل حالة.",
+            "en": "An umbilical hernia develops when a weakness in the abdominal wall around the belly button allows fatty tissue or part of the intestine to protrude. The hernia may increase in size over time or cause discomfort, particularly during coughing or heavy lifting.\n\nUmbilical hernia repair aims to return the protruding tissues to their normal position and close the defect in the abdominal wall. Surgical mesh may be used to reinforce the area depending on the size and characteristics of the hernia.\n\nThe appropriate surgical technique, whether laparoscopic or open surgery, is selected based on a thorough medical assessment of each patient."
           },
           "icon": "droplet",
           "slug": "gallbladder-surgery",
           "group": "general",
-          "image": "operatingRoomBright",
+          "image": {
+            "assetId": "6383adae-a892-47af-b282-0df872a22925"
+          },
           "title": {
-            "ar": "جراحة المرارة",
-            "en": "Gallbladder Surgery"
+            "ar": "إصلاح الفتق السري",
+            "en": "Umbilical Hernia Repair"
           },
           "points": [
             {
-              "ar": "مراجعة الأعراض ونتائج الموجات فوق الصوتية",
-              "en": "Review of symptoms and ultrasound findings"
+              "ar": "إصلاح الفتحة الموجودة بمنطقة السرة.",
+              "en": "Repairing the defect in the umbilical region."
             },
             {
-              "ar": "يُجرى عادةً بالمنظار",
-              "en": "Usually performed laparoscopically"
+              "ar": "تقوية عضلات جدار البطن.",
+              "en": "Reinforcing the abdominal wall."
             },
             {
-              "ar": "إرشادات حول الغذاء والتعافي بعد العملية",
-              "en": "Guidance on diet and recovery afterwards"
+              "ar": "علاج البروز والألم المصاحب للفتق.",
+              "en": "Treating hernia related protrusion and pain."
             }
           ],
           "summary": {
-            "ar": "تقييم أعراض حصوات المرارة واستئصال المرارة بالمنظار عندما يكون ذلك موصى به.",
-            "en": "Assessment of gallstone symptoms and laparoscopic removal of the gallbladder when it is recommended."
+            "ar": "إجراء جراحي لإصلاح الفتق الموجود بمنطقة السرة وتدعيم جدار البطن، بهدف علاج الأعراض وتقليل خطر المضاعفات.",
+            "en": "A surgical procedure to repair hernias around the navel and reinforce the abdominal wall, aiming to relieve symptoms and reduce the risk of complications."
           }
         }
       },
@@ -1626,34 +1685,36 @@
         "parent": "general",
         "content": {
           "body": {
-            "ar": "يحدث الفتق عندما تبرز أنسجة عبر منطقة ضعيفة في جدار البطن. ويُصلح كثير من حالات الفتق لتخفيف الأعراض وتقليل خطر المضاعفات، وغالبًا ما تُستخدم شبكة طبية لتقوية الإصلاح. ويعتمد الأسلوب على نوع الفتق وحجمه وحالتك الصحية العامة.",
-            "en": "A hernia occurs when tissue pushes through a weak area in the abdominal wall. Many hernias are repaired to relieve symptoms and reduce the risk of complications, often with a mesh to reinforce the repair. The technique depends on the hernia's type and size and on your general health."
+            "ar": "يظهر الفتق الجراحي نتيجة ضعف الأنسجة والعضلات في موضع جرح عملية جراحية سابقة بالبطن، مما يسمح ببروز الأنسجة الداخلية من خلال المنطقة الضعيفة. وقد يؤدي ذلك إلى الشعور بالألم وعدم الراحة، بالإضافة إلى زيادة حجم الفتق تدريجيًا.\n\nتعتمد جراحة إصلاح الفتق الجراحي على إعادة الأنسجة إلى وضعها الطبيعي وإعادة بناء وتقوية جدار البطن، باستخدام تقنيات جراحية مناسبة وشبكات جراحية عند الحاجة.\n\nيتم تحديد الأسلوب الجراحي وفقًا لحجم الفتق وموقعه والعمليات السابقة والحالة الصحية للمريض، مع مراعاة التعامل مع الحالات المعقدة والمتكررة.",
+            "en": "An incisional hernia develops when tissues and muscles become weakened at the site of a previous abdominal surgical incision, allowing internal tissues to protrude through the weakened area. This may cause pain, discomfort, and a gradual increase in hernia size.\n\nIncisional hernia repair involves returning the protruding tissues to their normal position and reconstructing and reinforcing the abdominal wall using appropriate surgical techniques and mesh when necessary.\n\nThe surgical approach is determined according to the hernia's size, location, previous surgical history, and the patient's overall health, with particular consideration for complex and recurrent cases."
           },
           "icon": "mesh",
           "slug": "hernia-repair",
           "group": "general",
-          "image": "wardBeds",
+          "image": {
+            "assetId": "986fda19-32a4-4275-b368-22ced30cbaf6"
+          },
           "title": {
-            "ar": "إصلاح الفتق",
-            "en": "Hernia Repair"
+            "ar": "اصلاح الفتق الجراحي",
+            "en": "Incisional Hernia Repair"
           },
           "points": [
             {
-              "ar": "الفتق الإربي والسري والجراحي",
-              "en": "Inguinal, umbilical and incisional hernias"
+              "ar": "علاج الفتق الناتج عن العمليات الجراحية السابقة.",
+              "en": "Treating hernias resulting from previous surgical procedures."
             },
             {
-              "ar": "إصلاح بالجراحة المفتوحة أو بالمنظار",
-              "en": "Open or laparoscopic repair"
+              "ar": "إعادة بناء وتقوية جدار البطن.",
+              "en": "Reconstructing and reinforcing the abdominal wall."
             },
             {
-              "ar": "إرشادات حول النشاط وحمل الأشياء خلال التعافي",
-              "en": "Advice on activity and lifting during recovery"
+              "ar": "التعامل مع حالات الفتق المعقدة والمتكررة.",
+              "en": "Managing complex and recurrent hernias."
             }
           ],
           "summary": {
-            "ar": "إصلاح الفتق الإربي والسري والجراحي، بالجراحة المفتوحة أو بالمنظار حسب نوع الفتق وحالة المريض.",
-            "en": "Repair of inguinal, umbilical and incisional hernias, open or laparoscopic depending on the hernia and the patient."
+            "ar": "إجراء جراحي متخصص لعلاج الفتق الناتج عن ضعف جدار البطن في موضع جراحة سابقة، بهدف استعادة قوة الجدار وتقليل احتمالية تكرار الفتق.",
+            "en": "A specialized surgical procedure to repair a hernia caused by abdominal wall weakness at the site of a previous surgical incision, aiming to restore abdominal wall strength and reduce the risk of recurrence."
           }
         }
       },
@@ -1662,34 +1723,36 @@
         "parent": "general",
         "content": {
           "body": {
-            "ar": "تشمل الجراحة العامة كثيرًا من حالات البطن والأنسجة الرخوة، مثل التهاب الزائدة الدودية وبعض الكتل الجلدية وتحت الجلد. وتبدأ كل حالة بالفحص والتحاليل اللازمة لتأكيد التشخيص، ثم نقاش واضح حول الحاجة إلى الجراحة وما تتضمنه.",
-            "en": "General surgery covers many conditions of the abdomen and soft tissues, such as appendicitis and some skin and under-the-skin lumps. Each case starts with an examination and the investigations needed to confirm the diagnosis, followed by a clear discussion of whether surgery is needed and what it involves."
+            "ar": "يحدث فتق الحجاب الحاجز عندما يندفع جزء من المعدة إلى داخل التجويف الصدري عبر فتحة المريء الموجودة بالحجاب الحاجز. وقد يرتبط هذا النوع من الفتق بارتجاع المريء، والحموضة المتكررة، وصعوبة البلع، والشعور بعدم الراحة بعد تناول الطعام.\n\nتهدف جراحة إصلاح فتق الحجاب الحاجز إلى إعادة المعدة إلى موقعها الطبيعي داخل تجويف البطن وإصلاح اتساع فتحة الحجاب الحاجز. وقد تتضمن العملية إجراءً مضادًا للارتجاع لتحسين وظيفة الحاجز بين المعدة والمريء عند الحاجة.\n\nتُجرى هذه الجراحة غالبًا باستخدام تقنيات المنظار الجراحي، ويتم تحديد مدى الحاجة للتدخل الجراحي بناءً على نوع الفتق وشدة الأعراض ونتائج الفحوصات واستجابة المريض للعلاج الدوائي.",
+            "en": "A hiatal hernia occurs when part of the stomach moves into the chest cavity through the esophageal opening in the diaphragm. This condition may be associated with gastroesophageal reflux, frequent heartburn, difficulty swallowing, and discomfort after meals.\n\nHiatal hernia repair aims to restore the stomach to its normal position within the abdominal cavity and repair the enlarged diaphragmatic opening. An anti-reflux procedure may also be performed when appropriate to improve the function of the barrier between the stomach and esophagus.\n\nThe procedure is commonly performed using laparoscopic surgical techniques. The need for surgery is determined based on the type of hernia, severity of symptoms, diagnostic findings, and response to medical treatment."
           },
           "icon": "stethoscope",
           "slug": "general-abdominal-surgery",
           "group": "general",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "ba38def1-47e9-4a08-a18c-149c5c1ecf33"
+          },
           "title": {
-            "ar": "الجراحة العامة للبطن",
-            "en": "General Abdominal Surgery"
+            "ar": "اصلاح فتق الحجاب الحاجز",
+            "en": "Hiatal Hernia Repair"
           },
           "points": [
             {
-              "ar": "التشخيص أولًا",
-              "en": "Diagnosis first"
+              "ar": "إعادة المعدة إلى وضعها التشريحي الطبيعي.",
+              "en": "Restoring the stomach to its normal anatomical position."
             },
             {
-              "ar": "شرح الخيارات الجراحية وغير الجراحية",
-              "en": "Surgical and non-surgical options explained"
+              "ar": "إصلاح اتساع فتحة الحجاب الحاجز.",
+              "en": "Repairing the enlarged diaphragmatic opening."
             },
             {
-              "ar": "توضيح المخاطر ومراحل التعافي",
-              "en": "Clear explanation of risks and recovery"
+              "ar": "المساعدة في السيطرة على أعراض ارتجاع المريء.",
+              "en": "Helping control gastroesophageal reflux symptoms."
             }
           ],
           "summary": {
-            "ar": "تقييم وعلاج جراحي لمجموعة من حالات البطن والأنسجة الرخوة الشائعة.",
-            "en": "Evaluation and surgical management of a range of common abdominal and soft-tissue conditions."
+            "ar": "إجراء جراحي يهدف إلى إعادة المعدة إلى وضعها الطبيعي وإصلاح اتساع فتحة الحجاب الحاجز، للمساعدة في علاج الأعراض والمضاعفات المصاحبة للفتق.",
+            "en": "A surgical procedure designed to restore the stomach to its normal position and repair the enlarged diaphragmatic opening, helping manage hernia related symptoms and complications."
           }
         }
       },
@@ -1698,26 +1761,36 @@
         "parent": "specialty3",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "تحدث البواسير الداخلية نتيجة تضخم الأوعية الدموية والأنسجة الداعمة لها داخل القناة الشرجية، وقد تتسبب في حدوث نزيف أثناء التبرز أو تدلي البواسير خارج فتحة الشرج، بالإضافة إلى الشعور بعدم الراحة.\n\nيتم اللجوء إلى التدخل الجراحي في الحالات المتقدمة أو التي لا تستجيب للعلاجات التحفظية والإجراءات غير الجراحية. ويهدف العلاج إلى إزالة البواسير المتضخمة أو تقليل تدليها باستخدام التقنيات الجراحية المناسبة.\n\nيتم تحديد نوع التدخل وفقًا لدرجة البواسير وشدة الأعراض والحالة الصحية للمريض، مع الاهتمام بمرحلة التعافي وتقليل احتمالية تكرار المشكلة.",
+            "en": "Internal hemorrhoids develop when blood vessels and their supporting tissues become enlarged within the anal canal. They may cause bleeding during bowel movements, prolapse through the anal opening, and discomfort.\n\nSurgical intervention may be recommended for advanced cases or when conservative treatments and non surgical procedures fail to provide adequate relief. Treatment aims to remove enlarged hemorrhoids or reduce prolapse using appropriate surgical techniques.\n\nThe surgical approach is selected according to the hemorrhoid grade, symptom severity, and the patient's overall health, with particular attention to recovery and reducing the risk of recurrence."
           },
           "icon": "sparkles",
           "slug": "specialty3-service-1",
           "group": "specialty3",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "6d08dc92-8ee6-495f-bab5-6678f5e7e7a3"
+          },
           "title": {
-            "ar": "خدمة جديدة 1 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 1 — to be named"
+            "ar": "جراحة البواسير الداخلية",
+            "en": "Internal Hemorrhoid Surgery"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "علاج النزيف الناتج عن البواسير الداخلية.",
+              "en": "Treating bleeding caused by internal hemorrhoids."
+            },
+            {
+              "ar": "التعامل مع حالات البواسير المتدلية.",
+              "en": "Managing prolapsed hemorrhoids."
+            },
+            {
+              "ar": "اختيار التقنية الجراحية المناسبة لدرجة البواسير.",
+              "en": "Selecting the appropriate surgical technique according to hemorrhoid grade."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي يهدف إلى علاج البواسير الداخلية المسببة للنزيف أو التدلي، وتخفيف الأعراض المصاحبة لها باستخدام التقنية العلاجية المناسبة لكل حالة.",
+            "en": "A surgical procedure designed to treat internal hemorrhoids associated with bleeding or prolapse and relieve related symptoms using the most appropriate treatment technique for each patient."
           }
         }
       },
@@ -1726,26 +1799,36 @@
         "parent": "specialty3",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "تظهر البواسير الخارجية نتيجة تضخم الأوعية الدموية الموجودة أسفل الجلد المحيط بفتحة الشرج، وقد تسبب الألم والتورم والحكة وصعوبة الجلوس. وفي بعض الحالات، قد تتكون جلطة دموية داخل البواسير، مما يؤدي إلى ألم شديد ومفاجئ.\n\nتهدف جراحة البواسير الخارجية إلى إزالة الأنسجة المتضخمة أو علاج البواسير المتجلطة في الحالات التي تستدعي التدخل، بما يساعد على تخفيف الألم وتحسين الراحة اليومية للمريض.\n\nيتم تقييم الحالة بدقة قبل تحديد مدى الحاجة إلى الجراحة، مع تقديم الإرشادات اللازمة للعناية بمنطقة الجراحة وتنظيم حركة الأمعاء خلال فترة التعافي.",
+            "en": "External hemorrhoids develop when blood vessels beneath the skin surrounding the anal opening become enlarged. They may cause pain, swelling, itching, and difficulty sitting. In some cases, a blood clot may form within the hemorrhoid, resulting in sudden and severe pain.\n\nExternal hemorrhoid surgery aims to remove enlarged tissues or treat thrombosed hemorrhoids when intervention is indicated, helping relieve pain and improve the patient's daily comfort.\n\nEach case is carefully evaluated before determining the need for surgery, with appropriate guidance on postoperative care and bowel movement management throughout recovery."
           },
           "icon": "sparkles",
           "slug": "specialty3-service-2",
           "group": "specialty3",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "0e39a989-7e45-4959-a025-8ad4aaf6880c"
+          },
           "title": {
-            "ar": "خدمة جديدة 2 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 2 — to be named"
+            "ar": "جراحة البواسير الخارجية",
+            "en": "External Hemorrhoid Surgery"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "علاج البواسير الخارجية المصحوبة بأعراض شديدة.",
+              "en": "Treating symptomatic external hemorrhoids."
+            },
+            {
+              "ar": "التعامل مع حالات البواسير المتجلطة.",
+              "en": "Managing thrombosed hemorrhoids."
+            },
+            {
+              "ar": "تحسين الراحة أثناء الجلوس والحركة.",
+              "en": "Improving comfort while sitting and moving."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي لعلاج البواسير الخارجية المصحوبة بألم أو تورم شديد، والتعامل مع حالات البواسير المتجلطة عند الحاجة إلى التدخل الجراحي.",
+            "en": "A surgical procedure to treat external hemorrhoids associated with significant pain or swelling and manage thrombosed hemorrhoids when surgical intervention is indicated."
           }
         }
       },
@@ -1754,26 +1837,36 @@
         "parent": "specialty3",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "الشرخ الشرجي هو تمزق صغير في بطانة القناة الشرجية، يحدث غالبًا نتيجة الإمساك المزمن أو مرور البراز الصلب، وقد يؤدي إلى ألم شديد أثناء التبرز أو بعده، بالإضافة إلى نزيف بسيط.\n\nفي بعض الحالات، يتحول الشرخ إلى حالة مزمنة نتيجة استمرار التشنج في العضلة العاصرة الشرجية وانخفاض تدفق الدم إلى المنطقة المصابة، مما يؤثر على قدرتها على الالتئام.\n\nيتم اللجوء إلى التدخل الجراحي عند عدم الاستجابة للعلاج الدوائي والتحفظي، بهدف تقليل الضغط داخل القناة الشرجية وتحسين فرص التئام الشرخ. ويتم اختيار التقنية المناسبة وفقًا لطبيعة الحالة، مع مراعاة الحفاظ على وظيفة العضلات العاصرة والتحكم في التبرز.",
+            "en": "An anal fissure is a small tear in the lining of the anal canal, commonly caused by chronic constipation or the passage of hard stools. It may result in severe pain during or after bowel movements, along with minor bleeding.\n\nIn some cases, the fissure becomes chronic due to persistent anal sphincter muscle spasms and reduced blood flow to the affected area, interfering with normal healing.\n\nSurgical intervention may be recommended when medical and conservative treatments fail. The procedure aims to reduce pressure within the anal canal and promote fissure healing. The appropriate technique is selected according to the patient's condition, with careful consideration of sphincter function and bowel control."
           },
           "icon": "sparkles",
           "slug": "specialty3-service-3",
           "group": "specialty3",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "ef08d4a4-f411-49a0-a3f5-b0dcd132fb7a"
+          },
           "title": {
-            "ar": "خدمة جديدة 3 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 3 — to be named"
+            "ar": "جراحة الشرخ الشرجي",
+            "en": "Anal Fissure Surgery"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "علاج الشرخ الشرجي المزمن.",
+              "en": "Treating chronic anal fissures."
+            },
+            {
+              "ar": "تقليل التشنج والضغط داخل القناة الشرجية.",
+              "en": "Reducing muscle spasms and pressure within the anal canal."
+            },
+            {
+              "ar": "تحسين فرص التئام الأنسجة المصابة.",
+              "en": "Promoting healing of affected tissues."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي يهدف إلى علاج الشرخ الشرجي المزمن، وتقليل التشنج العضلي المصاحب له، وتحسين فرص الالتئام وتخفيف الألم أثناء التبرز.",
+            "en": "A surgical procedure designed to treat chronic anal fissures, reduce associated muscle spasms, promote healing, and relieve pain during bowel movements."
           }
         }
       },
@@ -1782,26 +1875,36 @@
         "parent": "specialty3",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "الناسور الشرجي هو قناة غير طبيعية تتكون بين القناة الشرجية والجلد المحيط بفتحة الشرج، وغالبًا ما يحدث نتيجة التهاب الغدد الشرجية أو الإصابة بخراج شرجي سابق. وقد يتسبب في إفرازات صديدية متكررة وألم وتورم والتهابات مستمرة.\n\nتعتمد جراحة الناسور الشرجي على تحديد مسار الناسور ودرجة ارتباطه بالعضلات العاصرة، ثم اختيار التقنية الجراحية المناسبة لعلاج القناة ومصدر الالتهاب.\n\nتختلف طرق العلاج وفقًا لنوع الناسور ومدى تعقيده، مع إمكانية استخدام تقنيات تحافظ على العضلات العاصرة في الحالات المناسبة، بهدف تحقيق الالتئام وتقليل احتمالية تكرار الناسور والحفاظ على القدرة على التحكم في التبرز.",
+            "en": "An anal fistula is an abnormal tract that develops between the anal canal and the skin surrounding the anal opening. It commonly results from infected anal glands or a previous anal abscess and may cause recurrent pus discharge, pain, swelling, and persistent inflammation.\n\nAnal fistula surgery involves identifying the fistula tract and assessing its relationship with the anal sphincter muscles before selecting the appropriate surgical technique to treat the tract and address the source of infection.\n\nTreatment methods vary depending on the type and complexity of the fistula. Sphincter preserving techniques may be used when appropriate, aiming to promote healing, reduce the risk of recurrence, and preserve bowel control."
           },
           "icon": "sparkles",
           "slug": "specialty3-service-4",
           "group": "specialty3",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "58767299-a087-4c9d-9c4e-ca42e9c1480c"
+          },
           "title": {
-            "ar": "خدمة جديدة 4 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 4 — to be named"
+            "ar": "جراحة الناسور الشرجي",
+            "en": "Anal Fistula Surgery"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "تحديد مسار الناسور بدقة قبل التدخل الجراحي.",
+              "en": "Accurately identifying the fistula tract before surgery."
+            },
+            {
+              "ar": "علاج مصدر الالتهاب والإفرازات المتكررة.",
+              "en": "Treating the source of inflammation and recurrent discharge."
+            },
+            {
+              "ar": "التعامل مع حالات الناسور البسيطة والمعقدة.",
+              "en": "Managing simple and complex anal fistulas."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي متخصص لعلاج القناة غير الطبيعية التي تتكون بين القناة الشرجية والجلد المحيط بها، بهدف علاج مصدر الالتهاب والإفرازات وتقليل احتمالية تكرار الناسور.",
+            "en": "A specialized surgical procedure to treat the abnormal tract connecting the anal canal to the surrounding skin, aiming to address the source of inflammation and discharge and reduce the risk of fistula recurrence."
           }
         }
       },
@@ -1810,26 +1913,36 @@
         "parent": "specialty4",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "تكميم المعدة بالمنظار هو أحد الإجراءات الجراحية المستخدمة لعلاج السمنة، ويعتمد على استئصال جزء كبير من المعدة لتصبح على شكل أنبوب صغير، مما يقلل من قدرتها على استيعاب الطعام ويساعد على تنظيم الشهية نتيجة التغيرات الهرمونية المصاحبة للعملية.\n\nتُجرى العملية باستخدام تقنيات المنظار الجراحي من خلال فتحات صغيرة بالبطن، مما يساعد على تقليل الألم بعد الجراحة وتسريع التعافي مقارنة بالجراحة المفتوحة.\n\nيساعد تكميم المعدة على فقدان الوزن وتحسين بعض المشكلات الصحية المرتبطة بالسمنة، مثل مرض السكري من النوع الثاني وارتفاع ضغط الدم، مع ضرورة الالتزام بنظام غذائي متوازن والمتابعة الطبية والتغذوية المنتظمة للحفاظ على النتائج.",
+            "en": "Laparoscopic sleeve gastrectomy is a surgical procedure used to treat obesity. It involves removing a large portion of the stomach, leaving a narrow, tube-shaped stomach that limits food intake and helps regulate appetite through associated hormonal changes.\n\nThe procedure is performed using laparoscopic techniques through small abdominal incisions, which may help reduce postoperative pain and promote faster recovery compared with open surgery.\n\nSleeve gastrectomy supports weight loss and may improve obesity related conditions, such as type 2 diabetes and high blood pressure. Maintaining long term results requires a balanced diet and regular medical and nutritional follow up."
           },
           "icon": "sparkles",
           "slug": "specialty4-service-1",
           "group": "specialty4",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "d569a759-411e-46f3-8a2a-90fe3945777e"
+          },
           "title": {
-            "ar": "خدمة جديدة 1 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 1 — to be named"
+            "ar": "تكميم المعدة بالمنظار",
+            "en": "Laparoscopic Sleeve Gastrectomy"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "تقليل حجم المعدة وكمية الطعام المتناولة.",
+              "en": "Reducing stomach size and food intake."
+            },
+            {
+              "ar": "تعزيز الشعور بالشبع والمساعدة في تنظيم الشهية.",
+              "en": "Promoting satiety and helping regulate appetite."
+            },
+            {
+              "ar": "إجراء العملية باستخدام تقنيات المنظار الجراحي.",
+              "en": "Performing surgery using laparoscopic techniques."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي لإنقاص الوزن يعتمد على تقليل حجم المعدة، مما يساعد على تقليل كمية الطعام المتناولة وتعزيز الشعور بالشبع وتحسين الحالات الصحية المرتبطة بالسمنة.",
+            "en": "A weight loss surgical procedure that reduces stomach size, helping limit food intake, promote satiety, and improve obesity related health conditions."
           }
         }
       },
@@ -1838,26 +1951,36 @@
         "parent": "specialty4",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "تُعد عملية الساسي إحدى جراحات السمنة التي تجمع بين تقليل حجم المعدة وإجراء تحويل جزئي لمسار الطعام، حيث يتم تكميم المعدة وإنشاء وصلة جراحية بينها وبين جزء من الأمعاء الدقيقة، مما يوفر مسارين لمرور الطعام.\n\nيساعد المسار الأول على مرور جزء من الطعام عبر المسار الطبيعي للجهاز الهضمي، بينما يسمح المسار الثاني بوصول جزء آخر من الطعام إلى منطقة متقدمة من الأمعاء الدقيقة، مما يؤثر على امتصاص العناصر الغذائية والهرمونات المرتبطة بالشبع وتنظيم مستويات السكر في الدم.\n\nيتم تحديد مدى ملاءمة عملية الساسي بناءً على التقييم الطبي الشامل والتاريخ المرضي ومؤشر كتلة الجسم، مع ضرورة الالتزام بالمكملات الغذائية والفحوصات الدورية والمتابعة طويلة المدى. ولا تزال نتائجها طويلة المدى قيد الدراسة مقارنة ببعض جراحات السمنة الأكثر رسوخًا.",
+            "en": "SASI bypass is a bariatric surgical procedure that combines stomach volume reduction with partial intestinal bypass. It involves performing a sleeve gastrectomy and creating a surgical connection between the stomach and a section of the small intestine, allowing food to pass through two pathways.\n\nThe first pathway allows a portion of food to travel through the natural digestive route, while the second enables another portion to reach a more distal section of the small intestine, influencing nutrient absorption and hormones involved in satiety and blood sugar regulation.\n\nSuitability for SASI bypass is determined through comprehensive medical assessment, medical history, and body mass index. Nutritional supplementation, regular laboratory testing, and long term follow up are essential. Its long term outcomes are still being studied compared with more established bariatric procedures."
           },
           "icon": "sparkles",
           "slug": "specialty4-service-2",
           "group": "specialty4",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "7c2ea135-30a8-4c7e-a386-2504a6eb4c72"
+          },
           "title": {
-            "ar": "خدمة جديدة 2 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 2 — to be named"
+            "ar": "عملية الساسي (التكميم ثنائي المسار)",
+            "en": "SASI Bypass (Single Anastomosis Sleeve Ileal Bypass)"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "الجمع بين تكميم المعدة وتحويل مسار الطعام.",
+              "en": "Combining sleeve gastrectomy with intestinal bypass."
+            },
+            {
+              "ar": "توفير مسارين لمرور الطعام داخل الجهاز الهضمي.",
+              "en": "Creating two pathways for food passage through the digestive system."
+            },
+            {
+              "ar": "المساعدة على فقدان الوزن وتحسين التمثيل الغذائي.",
+              "en": "Supporting weight loss and metabolic improvement."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي يجمع بين تكميم المعدة وإنشاء مسار إضافي للطعام، بهدف دعم فقدان الوزن وتحسين التمثيل الغذائي والسيطرة على بعض الأمراض المرتبطة بالسمنة.",
+            "en": "A surgical procedure combining sleeve gastrectomy with an additional food pathway to support weight loss, improve metabolism, and help manage obesity related conditions."
           }
         }
       },
@@ -1866,26 +1989,36 @@
         "parent": "specialty4",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "تحويل مسار المعدة المصغر هو أحد الإجراءات الجراحية المستخدمة لعلاج السمنة، ويعتمد على إنشاء جيب معدي صغير وطويل، ثم توصيله بجزء من الأمعاء الدقيقة من خلال وصلة جراحية واحدة، لتجاوز جزء من المسار الطبيعي للجهاز الهضمي.\n\nتساعد العملية على تقليل كمية الطعام المتناولة وتغيير درجة امتصاص العناصر الغذائية، بالإضافة إلى التأثير على الهرمونات المسؤولة عن تنظيم الشهية والتمثيل الغذائي ومستويات السكر في الدم.\n\nتُجرى العملية باستخدام تقنيات المنظار الجراحي، ويتم اختيارها وفقًا للحالة الصحية للمريض ودرجة السمنة والأمراض المصاحبة لها، مع مراعاة المخاطر المحتملة مثل الارتجاع الصفراوي ونقص العناصر الغذائية.\n\nتتطلب العملية الالتزام بنظام غذائي مناسب وتناول الفيتامينات والمعادن والمتابعة الطبية المنتظمة مدى الحياة.",
+            "en": "Mini gastric bypass, also known as one anastomosis gastric bypass, is a bariatric surgical procedure that involves creating a small, elongated stomach pouch and connecting it directly to a section of the small intestine through a single surgical connection, bypassing part of the natural digestive pathway.\n\nThe procedure helps reduce food intake and alters nutrient absorption while influencing hormones responsible for appetite regulation, metabolism, and blood sugar control.\n\nIt is performed using laparoscopic surgical techniques and selected according to the patient's overall health, obesity severity, and associated medical conditions, with consideration of potential risks such as bile reflux and nutritional deficiencies.\n\nThe procedure requires adherence to an appropriate diet, vitamin and mineral supplementation, and lifelong medical follow up."
           },
           "icon": "sparkles",
           "slug": "specialty4-service-3",
           "group": "specialty4",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "c371c0d4-be61-48e9-8f88-435d223e6aa3"
+          },
           "title": {
-            "ar": "خدمة جديدة 3 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 3 — to be named"
+            "ar": "تحويل مسار المعدة المصغر",
+            "en": "Mini Gastric Bypass (One Anastomosis Gastric Bypass)"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "تقليل حجم المعدة وتغيير مسار الطعام.",
+              "en": "Reducing stomach size and modifying the food pathway."
+            },
+            {
+              "ar": "إجراء وصلة جراحية واحدة بين المعدة والأمعاء.",
+              "en": "Creating a single surgical connection between the stomach and intestine."
+            },
+            {
+              "ar": "تحسين بعض الاضطرابات الأيضية المرتبطة بالسمنة.",
+              "en": "Improving certain obesity related metabolic disorders."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي لعلاج السمنة يعتمد على تقليل حجم المعدة وتغيير مسار الطعام داخل الجهاز الهضمي، مما يساعد على فقدان الوزن وتحسين الحالات الصحية المرتبطة بالسمنة.",
+            "en": "A bariatric surgical procedure that reduces stomach size and modifies the passage of food through the digestive system, supporting weight loss and improving obesity related health conditions."
           }
         }
       },
@@ -1894,26 +2027,36 @@
         "parent": "specialty4",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "قد يحتاج بعض المرضى إلى إجراء جراحة تصحيحية بعد الخضوع لإحدى عمليات السمنة السابقة، نتيجة عدم فقدان الوزن بالشكل المتوقع، أو استعادة الوزن بعد فترة من العملية، أو ظهور مشكلات صحية مثل ارتجاع المريء الشديد أو بعض المضاعفات التشريحية والوظيفية.\n\nتعتمد الجراحات التصحيحية على إجراء تقييم شامل للعملية السابقة، ودراسة أسباب عدم تحقيق النتائج المطلوبة، وفحص الجهاز الهضمي والحالة التغذوية للمريض قبل تحديد التدخل العلاجي المناسب.\n\nقد تشمل الجراحة التصحيحية تعديل العملية السابقة أو تحويلها إلى نوع آخر من جراحات السمنة، وفقًا لطبيعة المشكلة والحالة الصحية للمريض.\n\nتتطلب هذه الإجراءات تخطيطًا جراحيًا دقيقًا نظرًا لزيادة درجة تعقيدها مقارنة بجراحات السمنة الأولية، إلى جانب المتابعة الطبية والتغذوية المستمرة لدعم النتائج وتقليل احتمالية حدوث المضاعفات.",
+            "en": "Some patients may require revisional surgery following a previous bariatric procedure due to insufficient weight loss, weight regain, or the development of medical issues such as severe gastroesophageal reflux or anatomical and functional complications.\n\nRevisional bariatric surgery involves a comprehensive assessment of the previous procedure, identification of the underlying reasons for suboptimal outcomes, and evaluation of the digestive system and nutritional status before determining the appropriate treatment approach.\n\nRevisional procedures may involve modifying the original surgery or converting it to another type of bariatric procedure, depending on the underlying problem and the patient's overall health.\n\nThese procedures require careful surgical planning due to their increased complexity compared with primary bariatric surgery, along with ongoing medical and nutritional follow up to support outcomes and reduce the risk of complications."
           },
           "icon": "sparkles",
           "slug": "specialty4-service-4",
           "group": "specialty4",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "50246454-5b2a-4844-afce-f3320803fbd3"
+          },
           "title": {
-            "ar": "خدمة جديدة 4 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 4 — to be named"
+            "ar": "الجراحات التصحيحية لعمليات السمنة",
+            "en": "Revisional Bariatric Surgery"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "تقييم أسباب عدم تحقيق النتائج بعد عمليات السمنة السابقة.",
+              "en": "Evaluating the causes of suboptimal outcomes following previous bariatric surgery."
+            },
+            {
+              "ar": "التعامل مع حالات استعادة الوزن أو عدم فقدانه بالشكل الكافي.",
+              "en": "Managing weight regain or insufficient weight loss."
+            },
+            {
+              "ar": "تعديل العملية السابقة أو تحويلها إلى إجراء جراحي آخر عند الحاجة.",
+              "en": "Modifying or converting the original procedure when indicated."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراءات جراحية متخصصة تهدف إلى تعديل أو تصحيح عمليات السمنة السابقة في حالات عدم تحقيق النتائج المطلوبة، أو استعادة الوزن، أو ظهور مضاعفات تستدعي التدخل الجراحي.",
+            "en": "Specialized surgical procedures designed to modify or correct previous bariatric surgeries in cases of insufficient weight loss, weight regain, or complications requiring surgical intervention."
           }
         }
       },
@@ -1922,26 +2065,36 @@
         "parent": "specialty5",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "شد البطن الكامل هو إجراء جراحي يهدف إلى تحسين شكل منطقة البطن والتخلص من الترهلات الجلدية والدهون الزائدة التي قد تنتج عن الحمل والولادة أو فقدان الوزن أو التغيرات المرتبطة بالتقدم في العمر.\n\nتعتمد العملية على إزالة الجلد والدهون الزائدة من منطقتي البطن العلوية والسفلية، مع إصلاح تباعد عضلات البطن عند الحاجة وإعادة تحديد موضع خروج السرة بما يتناسب مع الشكل الجديد للبطن.\n\nيمكن الجمع بين شد البطن وشفط الدهون في الحالات المناسبة لتحقيق تناسق أفضل بين البطن والخصر، بعد تقييم طبي شامل لتحديد مدى ملاءمة الإجراء.\n\nيتم وضع خطة جراحية تتناسب مع طبيعة الجسم ودرجة الترهلات والحالة الصحية للمريض، مع تقديم الإرشادات اللازمة خلال فترة التعافي للحفاظ على النتائج وتقليل احتمالية حدوث المضاعفات.",
+            "en": "Full abdominoplasty is a surgical procedure designed to improve abdominal contour and address excess skin and fat resulting from pregnancy, childbirth, weight loss, or age related changes.\n\nThe procedure involves removing excess skin and fat from the upper and lower abdomen, repairing separated abdominal muscles when necessary, and repositioning the umbilical opening to complement the new abdominal contour.\n\nAbdominoplasty may be combined with liposuction in suitable patients to achieve better balance between the abdomen and waist following a comprehensive medical assessment.\n\nAn individualized surgical plan is developed according to body shape, the degree of skin laxity, and the patient's overall health, with appropriate postoperative guidance to maintain results and reduce the risk of complications."
           },
           "icon": "sparkles",
           "slug": "specialty5-service-1",
           "group": "specialty5",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "fbffc964-43ae-4e06-b64c-3dbd766b9e42"
+          },
           "title": {
-            "ar": "خدمة جديدة 1 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 1 — to be named"
+            "ar": "شد البطن الكامل",
+            "en": "Full Abdominoplasty"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "إزالة الجلد والدهون الزائدة من البطن.",
+              "en": "Removing excess abdominal skin and fat."
+            },
+            {
+              "ar": "علاج ترهلات البطن العلوية والسفلية.",
+              "en": "Addressing upper and lower abdominal skin laxity."
+            },
+            {
+              "ar": "إصلاح تباعد عضلات البطن عند الحاجة.",
+              "en": "Repairing separated abdominal muscles when necessary."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي يهدف إلى إزالة الجلد والدهون الزائدة من منطقة البطن، وإصلاح تباعد عضلات البطن عند الحاجة، للحصول على مظهر أكثر تناسقًا وتماسكًا.",
+            "en": "A surgical procedure designed to remove excess abdominal skin and fat and repair separated abdominal muscles when necessary, achieving a firmer and more proportionate appearance."
           }
         }
       },
@@ -1950,26 +2103,36 @@
         "parent": "specialty5",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "شد البطن المصغر هو أحد إجراءات تنسيق القوام التي تستهدف الترهلات المحدودة في الجزء السفلي من البطن، خاصةً لدى الأشخاص الذين يتمتعون بوزن مستقر ويعانون من تجمعات دهنية أو جلد زائد أسفل السرة.\n\nتعتمد العملية على إزالة الجلد والدهون الزائدة من المنطقة السفلية للبطن من خلال شق جراحي يكون عادةً أقصر من الشق المستخدم في شد البطن الكامل، مع إمكانية إصلاح تباعد العضلات السفلية في الحالات المناسبة.\n\nلا تتطلب العملية عادةً إعادة تحديد موضع خروج السرة، ويمكن دمجها مع شفط الدهون لتحسين تناسق المنطقة المحيطة بالبطن والخصر.\n\nيتم تحديد مدى ملاءمة شد البطن المصغر وفقًا لدرجة الترهلات ومرونة الجلد وحالة عضلات البطن، لضمان اختيار الإجراء الأنسب لطبيعة كل حالة.",
+            "en": "Mini abdominoplasty is a body contouring procedure that targets mild to moderate skin laxity in the lower abdomen, particularly in individuals with a stable body weight who experience localized fat deposits or excess skin below the belly button.\n\nThe procedure involves removing excess skin and fat from the lower abdomen through an incision that is generally shorter than that used in full abdominoplasty. Lower abdominal muscle separation may also be repaired in suitable cases.\n\nThe procedure typically does not require repositioning the umbilical opening and may be combined with liposuction to improve the proportions of the abdomen and waist.\n\nSuitability for mini abdominoplasty is determined according to the degree of skin laxity, skin elasticity, and abdominal muscle condition to ensure the most appropriate surgical approach for each patient."
           },
           "icon": "sparkles",
           "slug": "specialty5-service-2",
           "group": "specialty5",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "68e014f2-89c7-43d9-8603-25012fe189ac"
+          },
           "title": {
-            "ar": "خدمة جديدة 2 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 2 — to be named"
+            "ar": "شد البطن المصغر",
+            "en": "Mini Abdominoplasty"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "علاج الترهلات المحدودة أسفل السرة.",
+              "en": "Addressing localized skin laxity below the belly button."
+            },
+            {
+              "ar": "إزالة الجلد والدهون الزائدة من الجزء السفلي للبطن.",
+              "en": "Removing excess skin and fat from the lower abdomen."
+            },
+            {
+              "ar": "استخدام شق جراحي أقصر عادةً من شد البطن الكامل.",
+              "en": "Using a generally shorter incision than full abdominoplasty."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي يستهدف الترهلات والجلد الزائد في الجزء السفلي من البطن أسفل السرة، لتحسين شكل البطن من خلال تدخل جراحي أقل اتساعًا من شد البطن الكامل.",
+            "en": "A surgical procedure targeting excess skin and laxity in the lower abdomen below the belly button, improving abdominal contour through a less extensive surgical approach than full abdominoplasty."
           }
         }
       },
@@ -1978,26 +2141,36 @@
         "parent": "specialty5",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "شفط الدهون ونحت الجسم من الإجراءات الجراحية التي تهدف إلى تحسين شكل الجسم والتخلص من تجمعات الدهون الموضعية في مناطق مختلفة، مثل البطن والخصر والظهر والذراعين والفخذين.\n\nتعتمد العملية على إزالة الدهون الموجودة أسفل الجلد باستخدام أدوات وتقنيات جراحية مناسبة، مع مراعاة توزيع الدهون ومرونة الجلد والتناسق الطبيعي بين مناطق الجسم المختلفة.\n\nيتم التخطيط لإجراء نحت الجسم وفقًا لطبيعة القوام والمناطق المستهدفة والنتائج المتوقعة، وقد يتم الجمع بين شفط الدهون وإجراءات شد الجلد عند وجود ترهلات واضحة.\n\nلا يُعد شفط الدهون وسيلة لعلاج السمنة أو بديلًا عن فقدان الوزن، وإنما إجراء لتحسين شكل الجسم لدى الأشخاص المناسبين طبيًا. ويساعد الحفاظ على وزن مستقر ونمط حياة صحي على استمرار النتائج على المدى الطويل.",
+            "en": "Liposuction and body contouring are surgical procedures designed to improve body shape and remove localized fat deposits from various areas, including the abdomen, waist, back, arms, and thighs.\n\nThe procedure involves removing subcutaneous fat using appropriate surgical instruments and techniques while considering fat distribution, skin elasticity, and the natural balance between different body areas.\n\nBody contouring is carefully planned according to body shape, target areas, and expected outcomes. Liposuction may be combined with skin tightening surgery when significant skin laxity is present.\n\nLiposuction is not a treatment for obesity or a substitute for weight loss. Instead, it is a body contouring procedure for medically suitable individuals. Maintaining a stable weight and a healthy lifestyle helps preserve long term results."
           },
           "icon": "sparkles",
           "slug": "specialty5-service-3",
           "group": "specialty5",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "5ca86edf-5828-45e7-ad59-7607931446d2"
+          },
           "title": {
-            "ar": "خدمة جديدة 3 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 3 — to be named"
+            "ar": "شفط الدهون ونحت الجسم",
+            "en": "Liposuction and Body Contouring"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "التخلص من تجمعات الدهون الموضعية.",
+              "en": "Removing localized fat deposits."
+            },
+            {
+              "ar": "تحديد وإبراز الملامح الطبيعية للقوام.",
+              "en": "Defining and enhancing natural body contours."
+            },
+            {
+              "ar": "وضع خطة جراحية تتناسب مع طبيعة كل جسم.",
+              "en": "Developing an individualized surgical plan."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي يستهدف تجمعات الدهون الموضعية التي يصعب التخلص منها بالنظام الغذائي والتمارين الرياضية، بهدف تحسين تناسق مناطق الجسم وإبراز ملامح القوام الطبيعية.",
+            "en": "A surgical procedure targeting localized fat deposits that are resistant to diet and exercise, aiming to improve body proportions and enhance natural body contours."
           }
         }
       },
@@ -2006,26 +2179,36 @@
         "parent": "specialty5",
         "content": {
           "body": {
-            "ar": "الوصف الكامل يُضاف من د. عبدالله القصبي.",
-            "en": "Full description to be added by Dr. Elkasaby."
+            "ar": "بعد فقدان كميات كبيرة من الوزن، سواء من خلال جراحات السمنة أو اتباع الأنظمة الغذائية، قد يفقد الجلد جزءًا من مرونته وقدرته على الانكماش، مما يؤدي إلى ظهور ترهلات واضحة وتراكم الجلد الزائد في منطقة البطن.\n\nلا تقتصر تأثيرات هذه الترهلات على المظهر الخارجي فقط، بل قد تتسبب أيضًا في صعوبة الحركة والاحتكاك وتهيج الجلد والالتهابات المتكررة بين الثنيات الجلدية.\n\nتهدف جراحة شد البطن بعد فقدان الوزن إلى إزالة الجلد والدهون المتبقية، وإصلاح تباعد عضلات البطن عند الحاجة، وإعادة تشكيل المنطقة بما يتناسب مع التغيرات التي طرأت على الجسم بعد إنقاص الوزن.\n\nيتم تحديد التقنية الجراحية المناسبة وفقًا لكمية الجلد الزائد وامتداد الترهلات، وقد تتطلب بعض الحالات إجراءات شد أكثر اتساعًا تشمل جانبي البطن والخصر.\n\nيُفضل إجراء الجراحة بعد استقرار الوزن والتأكد من سلامة الحالة الصحية والتغذوية للمريض، مع وضع خطة متابعة تساعد على التئام الجروح والحفاظ على النتائج.",
+            "en": "Following significant weight loss, whether through bariatric surgery or dietary changes, the skin may lose some of its elasticity and ability to retract, resulting in noticeable laxity and excess abdominal skin.\n\nThe effects of excess skin extend beyond physical appearance and may include restricted movement, friction, skin irritation, and recurrent inflammation within skin folds.\n\nAbdominoplasty after weight loss aims to remove excess skin and residual fat, repair separated abdominal muscles when necessary, and reshape the abdominal area to accommodate the body's changes following weight reduction.\n\nThe appropriate surgical technique is selected according to the amount of excess skin and the extent of laxity. Some patients may require more extensive procedures involving the sides of the abdomen and waist.\n\nSurgery is preferably performed after weight stabilization and confirmation of adequate medical and nutritional status, with a postoperative follow up plan to support wound healing and maintain long term results."
           },
           "icon": "sparkles",
           "slug": "specialty5-service-4",
           "group": "specialty5",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "b4b4098d-02ac-481f-8c09-d9a270295f9c"
+          },
           "title": {
-            "ar": "خدمة جديدة 4 — يُحدَّد اسمها لاحقًا",
-            "en": "New service 4 — to be named"
+            "ar": "شد البطن بعد فقدان الوزن",
+            "en": "Abdominoplasty After Weight Loss"
           },
           "points": [
             {
-              "ar": "تفصيل يُضاف لاحقًا.",
-              "en": "Detail to be added."
+              "ar": "إزالة الجلد الزائد الناتج عن فقدان الوزن الكبير.",
+              "en": "Removing excess skin following significant weight loss."
+            },
+            {
+              "ar": "علاج ترهلات البطن بعد جراحات السمنة.",
+              "en": "Addressing abdominal laxity after bariatric surgery."
+            },
+            {
+              "ar": "المساعدة في تقليل الاحتكاك والتهيج الناتج عن الثنيات الجلدية.",
+              "en": "Helping reduce friction and irritation caused by skin folds."
             }
           ],
           "summary": {
-            "ar": "وصف مختصر يُضاف لاحقًا.",
-            "en": "Short description to be added."
+            "ar": "إجراء جراحي يهدف إلى التخلص من الجلد الزائد والترهلات الناتجة عن فقدان الوزن الكبير أو جراحات السمنة، وتحسين شكل البطن وتناسقها مع باقي مناطق الجسم.",
+            "en": "A surgical procedure designed to remove excess skin and address abdominal laxity following significant weight loss or bariatric surgery, improving abdominal contour and overall body proportions."
           }
         }
       }
@@ -2036,7 +2219,9 @@
         "content": {
           "icon": "stethoscope",
           "slug": "general-surgery",
-          "image": "stethoscope",
+          "image": {
+            "assetId": "5e3b6cbf-c8c6-4ae9-8ac7-fdfa5cdb01fd"
+          },
           "title": {
             "ar": "الجراحة العامة",
             "en": "General Surgery"
@@ -2123,18 +2308,28 @@
         "content": {
           "id": "bariatric-consultation",
           "title": {
-            "ar": "ماذا تتوقع في استشارة جراحات السمنة",
-            "en": "What to expect at a bariatric surgery consultation"
+            "ar": "لما الشرخ الشرجي يبقى مزمن ..اية الحل؟",
+            "en": "When an Anal Fissure Becomes Chronic, What’s the Solution?"
           },
           "topic": {
-            "ar": "جراحات السمنة",
-            "en": "Bariatric surgery"
+            "ar": "لما الشرخ الشرجي يبقى مزمن ..اية الحل؟",
+            "en": "When an Anal Fissure Becomes Chronic, What’s the Solution?"
           },
-          "poster": "consultation",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "لما الشرخ الشرجي يبقى مزمن ..اية الحل؟",
+              "en": "When an Anal Fissure Becomes Chronic, What’s the Solution?"
+            },
+            "assetId": "d1257a7b-395b-488b-861a-838925061d11"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "76be4e33-36ba-44ea-a936-ccdf06444646"
+          },
           "summary": {
-            "ar": "كيف يسير التقييم، وما الأسئلة التي تُناقش، وكيف يُتخذ قرار الجراحة بشكل مشترك.",
-            "en": "How the assessment works, which questions are discussed and how the decision about surgery is made together."
+            "ar": "يوضح دكتور عبد الله القصبي أسباب الشرخ الشرجي المزمن وطرق علاجه والتخلص من الألم.",
+            "en": "Dr. Abdullah AlQasabi explains the causes of chronic anal fissures, treatment options, and ways to relieve pain."
           }
         }
       },
@@ -2143,18 +2338,28 @@
         "content": {
           "id": "sleeve-explained",
           "title": {
-            "ar": "تكميم المعدة بشرح مبسّط",
-            "en": "Sleeve gastrectomy, explained simply"
+            "ar": "الافضل جراحة ولا منظار في علاج الفتاء؟",
+            "en": "Which Is Better for Hernia Repair: Open or Laparoscopic Surgery?"
           },
           "topic": {
-            "ar": "جراحات السمنة",
-            "en": "Bariatric surgery"
+            "ar": "الافضل جراحة ولا منظار في علاج الفتاء؟",
+            "en": "Which Is Better for Hernia Repair: Open or Laparoscopic Surgery?"
           },
-          "poster": "surgicalTeam",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "الافضل جراحة ولا منظار في علاج الفتاء؟",
+              "en": "Which Is Better for Hernia Repair: Open or Laparoscopic Surgery?"
+            },
+            "assetId": "01be138d-4eff-4aaf-8f9b-1003a6da01b3"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "97ae55f9-c739-405d-b91c-b619fb67c41a"
+          },
           "summary": {
-            "ar": "ما الذي تتضمنه العملية، وكيف تؤثر في الشهية، وكيف تبدو الحياة بعدها.",
-            "en": "What the operation involves, how it affects appetite and what life looks like afterwards."
+            "ar": "تعرّف على الفرق بين الجراحة التقليدية والمنظار في علاج الفتق، وأيهما الأنسب لحالتك.",
+            "en": "Discover the difference between open and laparoscopic hernia repair and which approach suits your condition."
           }
         }
       },
@@ -2163,18 +2368,28 @@
         "content": {
           "id": "preparing-for-surgery",
           "title": {
-            "ar": "الاستعداد لعمليتك",
-            "en": "Preparing for your operation"
+            "ar": "الكبسولة الذكية ",
+            "en": "The Smart Capsule"
           },
           "topic": {
-            "ar": "الاستعداد",
-            "en": "Preparation"
+            "ar": "الكبسولة الذكية ",
+            "en": "The Smart Capsule"
           },
-          "poster": "operatingRoomBright",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "الكبسولة الذكية ",
+              "en": "The Smart Capsule"
+            },
+            "assetId": "5af64ae4-3c94-48ff-b854-e1b715112998"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "961b5df7-57cc-4f06-b83b-0b02936b8f24"
+          },
           "summary": {
-            "ar": "التحاليل والأدوية والصيام والخطوات العملية التي تساعد على أن يمر يوم العملية بسلاسة.",
-            "en": "Tests, medications, fasting and the practical steps that help the day of surgery go smoothly."
+            "ar": "تعرّف على الكبسولة الذكية وكيف تساعد في إنقاص الوزن دون تدخل جراحي.",
+            "en": "Discover the smart capsule and how it supports weight loss without surgery."
           }
         }
       },
@@ -2183,18 +2398,28 @@
         "content": {
           "id": "laparoscopic-surgery",
           "title": {
-            "ar": "كيف تعمل جراحة المناظير",
+            "ar": "من داخل غرفة العمليات مع دكتور عبد الله القصبي",
             "en": "How keyhole (laparoscopic) surgery works"
           },
           "topic": {
-            "ar": "الجراحة العامة",
-            "en": "General surgery"
+            "ar": "غرفه العمليات",
+            "en": "Operating Room"
           },
-          "poster": "operatingRoomTeam",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "من داخل غرفة العمليات مع دكتور عبد الله القصبي",
+              "en": "How keyhole (laparoscopic) surgery works"
+            },
+            "assetId": "6e23c7c7-53bb-4dcb-8210-a657ceeea955"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "8c14dda4-0e98-4322-acd7-ae8dd9700344"
+          },
           "summary": {
-            "ar": "نظرة سريعة على الكاميرا والأدوات، ولماذا قد تُحدث الفتحات الصغيرة فرقًا.",
-            "en": "A short look at the camera, the instruments and why small incisions can make a difference."
+            "ar": "نظرة عن قرب على مجموعة من العمليات الجراحية التي يجريها دكتور عبد الله القصبي، حيث تجتمع الدقة الجراحية والخبرة الطبية.",
+            "en": "A closer look at a range of surgical procedures performed by Dr. Abdullah AlQasabi, where surgical precision meets medical expertise."
           }
         }
       },
@@ -2203,18 +2428,28 @@
         "content": {
           "id": "gallstones",
           "title": {
-            "ar": "حصوات المرارة: متى نحتاج إلى الجراحة؟",
-            "en": "Gallstones: when is surgery needed?"
+            "ar": "إيه عوامل الأمان في عمليات السمنة؟",
+            "en": "What Are the Safety Factors in Bariatric Surgery?"
           },
           "topic": {
-            "ar": "الجراحة العامة",
-            "en": "General surgery"
+            "ar": "عمليات السمنة",
+            "en": "Bariatric Surgery"
           },
-          "poster": "clinicalReview",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "إيه عوامل الأمان في عمليات السمنة؟",
+              "en": "What Are the Safety Factors in Bariatric Surgery?"
+            },
+            "assetId": "fdbc19f9-cd65-449d-9c40-dea9b630bfb5"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "5d90fb10-2f41-451d-ac2c-0468c7eefe7c"
+          },
           "summary": {
-            "ar": "الأعراض الشائعة ودور الموجات فوق الصوتية، ومتى يُوصى عادةً باستئصال المرارة.",
-            "en": "Common symptoms, the role of ultrasound and when removing the gallbladder is usually recommended."
+            "ar": "تعرّف على أهم عوامل الأمان في عمليات السمنة ودورها في تقليل المخاطر الجراحية.",
+            "en": "Discover the key safety factors in bariatric surgery and their role in reducing surgical risks."
           }
         }
       },
@@ -2223,18 +2458,28 @@
         "content": {
           "id": "eating-after-bariatric",
           "title": {
-            "ar": "التغذية السليمة بعد جراحات السمنة",
-            "en": "Eating well after bariatric surgery"
+            "ar": "تحويل مسار المعدة.. خطوة نحو وزن صحي",
+            "en": "Gastric Bypass Surgery: A Step Towards a Healthier Weight"
           },
           "topic": {
-            "ar": "التعافي",
-            "en": "Recovery"
+            "ar": "تحويل المسار",
+            "en": "Gastric Bypass"
           },
-          "poster": "healthyBowl",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "تحويل مسار المعدة خطوة نحو وزن صحي",
+              "en": "Gastric Bypass Surgery: A Step Towards a Healthier Weight"
+            },
+            "assetId": "b97fc90b-630d-42e0-8e0e-4e076fa6df93"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "6c45a664-5be7-4e29-9f03-577812175738"
+          },
           "summary": {
             "ar": "مراحل النظام الغذائي بعد العملية، والبروتين، وشرب السوائل، والمكمّلات.",
-            "en": "The stages of the post-operative diet, protein, hydration and supplements."
+            "en": "Discover how gastric bypass surgery helps achieve weight loss and improve overall health."
           }
         }
       },
@@ -2263,18 +2508,28 @@
         "content": {
           "id": "returning-to-activity",
           "title": {
-            "ar": "العودة إلى النشاط بعد الجراحة",
-            "en": "Returning to activity after surgery"
+            "ar": "لو بتعاني من دوالي الساقين يبقي الفيديو ده ليك!",
+            "en": "If You Suffer from Varicose Veins, This Video Is for You!"
           },
           "topic": {
-            "ar": "التعافي",
-            "en": "Recovery"
+            "ar": "دوالي الساقين",
+            "en": "Varicose Veins"
           },
-          "poster": "wellness",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "لو بتعاني من دوالي الساقين يبقي الفيديو ده ليك!",
+              "en": "If You Suffer from Varicose Veins, This Video Is for You!"
+            },
+            "assetId": "45396072-20b9-4d18-aa8d-5954ef37be18"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "a9b1557e-abe1-4184-9774-27b74c57565c"
+          },
           "summary": {
-            "ar": "إرشادات عامة حول المشي والقيادة وحمل الأشياء، وكيف يختلف الجدول الزمني باختلاف الإجراء.",
-            "en": "General guidance on walking, driving and lifting — and how the timeline can differ between procedures."
+            "ar": "تعرّف أكثر على دوالي الساقين مع دكتور عبد الله القصبي.",
+            "en": "Learn more about varicose veins with Dr. Abdullah Al Qasabi."
           }
         }
       },
@@ -2283,18 +2538,28 @@
         "content": {
           "id": "life-after-sleeve",
           "title": {
-            "ar": "الحياة بعد عملية تكميم المعدة",
-            "en": "Life after sleeve gastrectomy"
+            "ar": "لية علاج التثدي بيختلف من حالة للتانية؟",
+            "en": "Why Does Gynecomastia Treatment Vary from Patient to Patient?"
           },
           "topic": {
-            "ar": "جراحات السمنة",
-            "en": "Bariatric surgery"
+            "ar": "علاج التثدي ",
+            "en": "Gynecomastia Treatment"
           },
-          "poster": "healthyTable",
-          "source": null,
+          "poster": {
+            "alt": {
+              "ar": "لية علاج التثدي بيختلف من حالة للتانية؟",
+              "en": "Why Does Gynecomastia Treatment Vary from Patient to Patient?"
+            },
+            "assetId": "276b9715-0678-4dc5-843f-90d735de8b5b"
+          },
+          "source": {
+            "id": "",
+            "type": "file",
+            "assetId": "8d3e2cfc-0864-4fe2-b6ab-18d583352620"
+          },
           "summary": {
-            "ar": "التكيّف مع العادات الغذائية اليومية، وجدول المتابعة، ولماذا تصبح مكمّلات الفيتامينات غالبًا جزءًا من الروتين.",
-            "en": "Adjusting daily eating habits, the follow-up schedule, and why vitamin supplements often become part of the routine."
+            "ar": "تعرّف على أسباب اختلاف طرق علاج التثدي من حالة لأخرى مع دكتور عبد الله القصبي.",
+            "en": "Discover why gynecomastia treatment varies from patient to patient with Dr. Abdullah Al Qasabi."
           }
         }
       }
@@ -2305,17 +2570,17 @@
         "content": {
           "id": "sample-1",
           "text": {
-            "ar": "تُظهر هذه البطاقة المكان الذي ستظهر فيه كلمات المريض نفسه، بعد حصولنا على إذنه الكتابي بنشر مراجعته.",
-            "en": "This card shows where a patient's own words will appear, once they have given written permission for their review to be published."
+            "ar": "انا حابب اشكر حضرتك علي تعبك معايا لان بجد كل الناس كانت مخوفاني من العملية بس كل اللي اتقال ليا كان مش صحيح كلامك معايا قبل العملية هو اللي حصل  من وزن 140 كيلو الي 92 كيلو ودي نتيجه اكتر من مرضيه ربنا يوفقك ومن نجاح الي نجاح ان شاءالله ",
+            "en": "I would like to thank you for all your efforts and support throughout my journey. Everyone had made me afraid of undergoing the surgery, but none of what I had been told turned out to be true. Everything you explained to me before the surgery was exactly what I experienced. I went from weighing 140 kg to 92 kg, which is more than a satisfactory result. May God bless you and grant you continued success, God willing."
           },
           "author": {
-            "ar": "مراجعة نموذجية",
-            "en": "Sample review"
+            "ar": "أ.ع",
+            "en": "A.a"
           },
           "sample": true,
           "context": {
-            "ar": "مراجعة موثّقة من مريض — تُضاف لاحقًا",
-            "en": "Verified patient review — to be added"
+            "ar": "",
+            "en": ""
           },
           "isPlaceholder": true
         }
@@ -2325,17 +2590,17 @@
         "content": {
           "id": "sample-2",
           "text": {
-            "ar": "تُنشر المراجعات كما يكتبها المرضى، مع اختصار الأسماء أو إخفائها حفاظًا على خصوصيتهم.",
-            "en": "Reviews are published as patients write them, with names shortened or hidden to protect their privacy."
+            "ar": "اهلا وسهلا يا دكتور عايزه اشكر حضرتك علي تعبك معايا طول فتره العملية بجد انا كنت 128 كيلو كذا حد رشحلي دكتور عبدالله وبالفعل عملت العمليبة وحسيت بفرق كبير جدا انا بقالي تلات شهور عمله العملية وفعلا في نتيجه رهيبة انا نزلت لرقم 97 ودي حاجه عمري ما كنت اتخيلها شكرا جدا لحضرتك يادكتور بجد اشطر دكتور وبجد انصح اي حد يعمله عند دكتور عبدالله القصبي",
+            "en": "Hello, Doctor. I would like to thank you for all your efforts and support throughout my surgical journey. I used to weigh 128 kg, and several people recommended Dr. Abdullah to me. I decided to undergo the surgery, and I immediately noticed a significant difference.\nIt has been three months since my surgery, and the results have been incredible. I now weigh 97 kg, something I never imagined possible.\nThank you so much, Doctor. You truly are an amazing surgeon, and I highly recommend Dr. Abdullah Al-Qasabi to anyone considering this surgery."
           },
           "author": {
-            "ar": "مراجعة نموذجية",
-            "en": "Sample review"
+            "ar": "م.م",
+            "en": "M.m"
           },
           "sample": true,
           "context": {
-            "ar": "مراجعة موثّقة من مريض — تُضاف لاحقًا",
-            "en": "Verified patient review — to be added"
+            "ar": "",
+            "en": ""
           },
           "isPlaceholder": true
         }
@@ -2345,17 +2610,131 @@
         "content": {
           "id": "sample-3",
           "text": {
-            "ar": "تعكس كل مراجعة تجربة شخص واحد، ويختلف العلاج والتعافي من مريض لآخر.",
-            "en": "Each review reflects one person's experience. Treatment and recovery differ from patient to patient."
+            "ar": "بصراحة انتو مش محتاجين انا جايلكم بسبب الريفيوهات الكويسه عن الدكتور كل الناس حقيقي بتشكر في شطارتة وانا عملت عملية المرارة والحمدالله بقيت كويسة ولسة بتابع مع الدكتور ولما كنت ببعتلكم حتي لو الفجر كنتو بتردو علي طول وفضلتوا معايا اول كام يوم تسالو عليا وتتابعوني شكرا جدا لدكتور عبدالله القصبي",
+            "en": "Honestly, your reputation speaks for itself. I came to you because of the positive reviews about the doctor, and everyone genuinely praised his skills. I underwent gallbladder surgery, and thankfully, I am feeling much better and still following up with the doctor.\nWhenever I contacted you, even in the early hours of the morning, you responded immediately. You continued to check on me and follow up on my recovery during the first few days after surgery.\nThank you so much, Dr. Abdullah AlQasabi, for your exceptional care and support."
           },
           "author": {
-            "ar": "مراجعة نموذجية",
-            "en": "Sample review"
+            "ar": "س.م",
+            "en": "S.m"
           },
           "sample": true,
           "context": {
-            "ar": "مراجعة موثّقة من مريض — تُضاف لاحقًا",
-            "en": "Verified patient review — to be added"
+            "ar": "",
+            "en": ""
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "new-review-1",
+        "content": {
+          "id": "new-review-1",
+          "text": {
+            "ar": "دكتور عبدالله ربنا يوفقك يارب وانت احسن دكتور جراحه بجد دي شهاده حق لك وربنا مايحرمنا منك ابدا ومن نجاح لنجاح ان شاء الله",
+            "en": "Dr. Abdullah, may God always bless you with success. You truly are the best surgeon, and I say this with complete sincerity. May God always keep you in our lives and grant you continued success, God willing."
+          },
+          "author": {
+            "ar": "ر.ا",
+            "en": "R.A"
+          },
+          "context": {
+            "ar": "",
+            "en": ""
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "new-review-2",
+        "content": {
+          "id": "new-review-2",
+          "text": {
+            "ar": "بجد الله يباركلك يادكتور عبدالله من احسن وانضف الدكاتره اللي تعبت معايا كفاية انك بتسمع للمريض علي كل كلمه بيقولها وبتسمعة بصدر رحب بجد الله يحسن مابين ايديك ومن احسن الدكاتره اللي قبلتها شكرا جدا ليك يادكتور عبدالله انا خفيت علي ايديك",
+            "en": "May God bless you, Dr. Abdullah. You are truly one of the finest and most dedicated doctors who have gone above and beyond to help me. What makes you so special is how patiently and compassionately you listen to every word your patients say. May God bless your hands and grant healing through them. You are genuinely one of the best doctors I have ever met. Thank you so much, Dr. Abdullah. I recovered thanks to your care."
+          },
+          "author": {
+            "ar": "ن.ا",
+            "en": "N.a"
+          },
+          "context": {
+            "ar": "",
+            "en": ""
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "new-review-3",
+        "content": {
+          "id": "new-review-3",
+          "text": {
+            "ar": "بسم الله ماشاءالله حضرتك يعني افضل دكتور جراحة انا الحمدلله تحسنت تحت ايدك انت الوحيد اللي لحقتني بعد ربنا بجد يعني تسلم ايدك بجد وربنا يوفقك يارب ",
+            "en": "Mashallah, you truly are the best surgeon. Thank God, my condition improved under your care. By God’s grace, you were the only one who came to my rescue. I am truly grateful for your care. May God bless your hands and grant you continued success."
+          },
+          "author": {
+            "ar": "م.ر",
+            "en": "M.r"
+          },
+          "context": {
+            "ar": "",
+            "en": ""
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "new-review-4",
+        "content": {
+          "id": "new-review-4",
+          "text": {
+            "ar": "انا عامله العملية من سنه عند الدكتور عبدالله القصبي والحمدلله رب العالمين بقيت انسان تاني بقيت بعرف البس واخرج واعمل كل حاجه في حياتي وانا مرتاحة وكله بفضل الله ثم حضرتك يادكتور ربنا يجزيك خير والتوفيق ليك ديما يارب",
+            "en": "I had my surgery with Dr. Abdullah Al Qasabi a year ago, and thank God, I feel like a completely different person. I can now wear what I want, go out, and enjoy every aspect of my life comfortably. All of this is thanks to God and then to you, Doctor. May God reward you for everything you have done and bless you with continued success."
+          },
+          "author": {
+            "ar": "ر.ن",
+            "en": "R.n"
+          },
+          "context": {
+            "ar": "",
+            "en": ""
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "new-review-5",
+        "content": {
+          "id": "new-review-5",
+          "text": {
+            "ar": "اشطر واجدع دكتور في البلد بصراحة ربنا يبارك فيك بنفتخر ان ابن بلدنا بصراحه وديما في تقدم ويجزيك خير يارب شاطر ومحترم وصريح الله يباركلك فيك يادكتور عبدالله",
+            "en": "You are truly the most skilled and admirable doctor in town. May God bless you. We are proud to have someone like you from our hometown. Wishing you continued progress and success, and may God reward you for all the good you do. You are highly skilled, respectful, and honest. May God always bless you, Dr. Abdullah."
+          },
+          "author": {
+            "ar": "ح.م",
+            "en": "H.m"
+          },
+          "context": {
+            "ar": "",
+            "en": ""
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "new-review-6",
+        "content": {
+          "id": "new-review-6",
+          "text": {
+            "ar": "ماشاء الله عليك يادكتور عبد الله ربما يحسن مات بين اديك ويزيدك من عملة دكتور عبدالله من الناس المحترمه عملي عمليتين للقولون والمستقيم مشاءالله ما ارتحت الا عنده كنت بعاني من التعب 8 سنين والحمدلله ربنا يجعلة من نجاح وتقدم ويبارك في عمره يارب",
+            "en": "Mashallah, Dr. Abdullah. May God bless your hands and increase your knowledge. Dr. Abdullah is a truly respectful and dedicated doctor. He performed two colorectal surgeries on me, and after eight years of suffering, I finally found relief under his care. Thank God. May God grant him continued success and progress and bless him with a long and healthy life."
+          },
+          "author": {
+            "ar": "ف.ا",
+            "en": "F.A"
+          },
+          "context": {
+            "ar": "",
+            "en": ""
           },
           "isPlaceholder": true
         }
@@ -2399,12 +2778,12 @@
         "parent": "consultation",
         "content": {
           "a": {
-            "ar": "قد تفيدك الاستشارة الجراحية إذا قيل لك إنك قد تحتاج إلى عملية، أو إذا كان لديك عرض مثل كتلة أو ألم متكرر في البطن أو بروز في الأربية أو البطن، أو إذا كنت تفكر في جراحة لعلاج السمنة. أما الألم الشديد المفاجئ، أو القيء مع بروز مؤلم، أو الحمى مع ألم البطن، فيجب تقييمها بشكل عاجل في قسم الطوارئ.",
-            "en": "A surgical consultation can help if you have been told you may need an operation, if you have a symptom such as a lump, recurring abdominal pain or a bulge in the groin or abdomen, or if you are considering weight-management surgery. Sudden severe pain, vomiting with a painful bulge, or fever with abdominal pain should be assessed urgently at an emergency department."
+            "ar": "يعتمد قرار التدخل الجراحي على عدة عوامل، منها طبيعة الأعراض، ونتائج الفحوصات، ومدى استجابة الحالة للعلاجات الأخرى. ومن خلال الكشف الطبي والتقييم الشامل، يتم تحديد الخيارات العلاجية المناسبة لكل مريض.",
+            "en": "The decision to perform surgery depends on several factors, including symptoms, examination results, and the patient's response to other treatments. A comprehensive medical assessment helps determine the most appropriate treatment options for each patient."
           },
           "q": {
-            "ar": "متى يجب أن أستشير جرّاحًا؟",
-            "en": "When should I see a surgeon?"
+            "ar": "كيف يتم تحديد ما إذا كانت حالتي تحتاج إلى تدخل جراحي؟",
+            "en": "How can I know if my condition requires surgical intervention?"
           }
         }
       },
@@ -2413,12 +2792,12 @@
         "parent": "consultation",
         "content": {
           "a": {
-            "ar": "تبدأ الاستشارة بحوار حول أعراضك وتاريخك المرضي وأدويتك وأهدافك، يليه الفحص السريري، وقد يُطلب منك إجراء تحاليل أو أشعة. ثم تُشرح الخيارات، بما فيها غير الجراحية، مع فوائدها ومخاطرها، ولك أن تأخذ وقتك قبل اتخاذ القرار.",
-            "en": "Expect a conversation about your symptoms, medical history, medications and goals, followed by an examination. You may be asked to have tests or scans. The options — including non-surgical ones — are explained with their benefits and risks, and you are welcome to take time before deciding."
+            "ar": "تختلف إمكانية تأجيل جراحة الفتق حسب نوعه وحجمه والأعراض المصاحبة له، فبعض الحالات يمكن متابعتها طبيًا، بينما تحتاج حالات أخرى إلى التدخل لتجنب المضاعفات المحتملة. لذلك يُفضل إجراء تقييم طبي لتحديد التوقيت المناسب للجراحة.",
+            "en": "The possibility of postponing hernia surgery depends on its type, size, and associated symptoms. Some cases can be monitored, while others require intervention to prevent potential complications. A medical assessment is recommended to determine the appropriate timing for surgery."
           },
           "q": {
-            "ar": "ماذا يحدث في الاستشارة الأولى؟",
-            "en": "What happens at the first consultation?"
+            "ar": "هل يمكن تأجيل عملية الفتق؟",
+            "en": "Can hernia surgery be postponed?"
           }
         }
       },
@@ -2427,12 +2806,12 @@
         "parent": "consultation",
         "content": {
           "a": {
-            "ar": "أحضر التقارير الطبية السابقة وصور الأشعة وتقاريرها المكتوبة والتحاليل الحديثة وقائمة بأدويتك وجرعاتها وتفاصيل العمليات السابقة. ومن المفيد أيضًا أن تكتب أسئلتك مسبقًا.",
-            "en": "Bring previous medical reports, scan images and their written reports, recent blood tests, a list of your medications and doses, and details of past operations. Writing your questions down beforehand also helps."
+            "ar": "قد تشير آلام المرارة المتكررة إلى وجود مشكلة تحتاج إلى تدخل علاجي، ولكن لا يعتمد القرار على الألم وحده، بل يتطلب تقييم نتائج الأشعة والفحوصات والتاريخ المرضي لتحديد الإجراء المناسب.",
+            "en": "Recurrent gallbladder pain may indicate a condition requiring medical intervention. However, the decision is not based on pain alone but requires an assessment of imaging results, medical tests, and the patient's medical history."
           },
           "q": {
-            "ar": "ماذا أحضر معي إلى الموعد؟",
-            "en": "What should I bring to my appointment?"
+            "ar": "هل تكرار آلام المرارة يعني ضرورة استئصالها؟",
+            "en": "Does recurrent gallbladder pain mean that removal is necessary?"
           }
         }
       },
@@ -2441,12 +2820,12 @@
         "parent": "bariatric",
         "content": {
           "a": {
-            "ar": "يُنظر عادةً في جراحات السمنة للبالغين المصابين بسمنة شديدة، أو بسمنة مصحوبة بأمراض مرتبطة بها مثل السكري من النوع الثاني، خاصةً عندما لا تحقق الوسائل الأخرى نتائج دائمة. ومؤشر كتلة الجسم جزء واحد فقط من الصورة؛ فالحالة الصحية العامة والتاريخ المرضي والاستعداد للتغيير طويل المدى لا تقل أهمية. ولا يمكن تحديد الملاءمة إلا بعد تقييم شخصي.",
-            "en": "Bariatric surgery is generally considered for adults with severe obesity, or with obesity together with weight-related conditions such as type 2 diabetes, especially when other approaches have not achieved lasting results. Body mass index (BMI) is only one part of the picture: overall health, history and readiness for long-term change matter just as much. Suitability can only be decided after a personal assessment."
+            "ar": "لا يعتمد إجراء جراحات السمنة على الوزن فقط، وإنما يرتبط بمجموعة من العوامل الصحية والتاريخ المرضي والمحاولات السابقة لإنقاص الوزن. ويساعد التقييم الطبي على تحديد مدى ملاءمة الجراحة والخيارات المتاحة لكل حالة.",
+            "en": "Eligibility for bariatric surgery is not determined by weight alone. It depends on various health factors, medical history, and previous weight loss attempts. A medical assessment helps determine suitability and the available options for each patient."
           },
           "q": {
-            "ar": "من قد يكون مرشّحًا لجراحات السمنة؟",
-            "en": "Who might be considered for bariatric surgery?"
+            "ar": "كيف أعرف أنني مرشح مناسب لجراحات السمنة؟",
+            "en": "How do I know if I am a suitable candidate for bariatric surgery?"
           }
         }
       },
@@ -2455,12 +2834,12 @@
         "parent": "bariatric",
         "content": {
           "a": {
-            "ar": "لا. قد تكون الجراحة أداة فعّالة، لكن النتائج الدائمة تعتمد على تغييرات طويلة المدى في العادات الغذائية والنشاط البدني، وعلى متابعة منتظمة تشمل مراقبة الحالة الغذائية. وتختلف النتائج من شخص لآخر.",
-            "en": "No. Surgery can be a powerful tool, but lasting results depend on long-term changes in eating habits and physical activity, and on regular follow-up that includes nutritional monitoring. Results vary from person to person."
+            "ar": "يمكن إجراء جراحات تصحيحية في بعض الحالات التي تواجه مشكلات بعد عمليات السمنة السابقة أو لم تحقق النتائج المتوقعة. ولكن تحديد إمكانية التدخل ونوع الإجراء المناسب يتطلب دراسة تفاصيل العملية السابقة وتقييم الحالة الصحية الحالية.",
+            "en": "Revision surgery may be considered for patients experiencing complications or unsatisfactory outcomes following previous bariatric procedures. However, determining its suitability requires reviewing the previous surgery and evaluating the patient's current health condition."
           },
           "q": {
-            "ar": "هل جراحة السمنة حلّ سريع؟",
-            "en": "Is weight-loss surgery a quick fix?"
+            "ar": "هل يمكن إجراء جراحة تصحيحية بعد عملية سمنة سابقة؟",
+            "en": "Can revision surgery be performed after a previous bariatric procedure?"
           }
         }
       },
@@ -2469,12 +2848,12 @@
         "parent": "bariatric",
         "content": {
           "a": {
-            "ar": "يعتمد الاختيار على عوامل مثل تاريخ وزنك وأمراضك المصاحبة وأعراض الارتجاع والأدوية التي تتناولها وتفضيلاتك الشخصية. وتُناقش الخيارات وأسباب ملاءمة أحدها لك أكثر من غيره خلال الاستشارة.",
-            "en": "The choice depends on factors such as your weight history, medical conditions, reflux symptoms, medications and personal preferences. The options — and the reasons one may suit you better than another — are discussed during consultation."
+            "ar": "استمرار الأعراض رغم استخدام العلاجات المختلفة قد يستدعي إعادة تقييم الحالة، ولكن ليس بالضرورة أن يكون التدخل الجراحي هو الخيار الوحيد. ويعتمد تحديد العلاج المناسب على التشخيص الدقيق ودرجة تطور الحالة.",
+            "en": "Persistent symptoms despite various treatments may require further medical evaluation, but surgery is not necessarily the only option. The appropriate treatment depends on an accurate diagnosis and the severity of the condition."
           },
           "q": {
-            "ar": "أي عملية سمنة تناسبني؟",
-            "en": "Which bariatric procedure is right for me?"
+            "ar": "هل استمرار أعراض البواسير والشرخ الشرجي يستدعي الجراحة؟",
+            "en": "Do persistent hemorrhoid and anal fissure symptoms require surgery?"
           }
         }
       },
@@ -2483,12 +2862,12 @@
         "parent": "recovery",
         "content": {
           "a": {
-            "ar": "يعتمد الاستعداد على نوع العملية، وقد يشمل تحاليل دم وتقييمًا من طبيب التخدير وتعديل بعض الأدوية وتعليمات الصيام. وقبل جراحات السمنة يُوصى غالبًا بنظام غذائي خاص. وستحصل على تعليمات تخص حالتك أنت.",
-            "en": "Preparation depends on the procedure and may include blood tests, an anaesthetic assessment, changes to some medications and fasting instructions. Before bariatric surgery a specific diet is often recommended. You will receive instructions that apply to you personally."
+            "ar": "قد تؤثر دوالي الخصية على الخصوبة لدى بعض الرجال، إلا أن تأثيرها يختلف من حالة إلى أخرى. لذلك يُعد إجراء الفحوصات والتقييم الطبي أمرًا ضروريًا لتحديد مدى تأثيرها والحاجة إلى التدخل العلاجي.",
+            "en": "A varicocele may affect fertility in some men, although its impact varies from one individual to another. Medical evaluation and appropriate investigations are essential to determine its effects and whether treatment is necessary."
           },
           "q": {
-            "ar": "كيف أستعد للعملية؟",
-            "en": "How do I prepare for surgery?"
+            "ar": "هل تؤثر دوالي الخصية على فرص الإنجاب؟",
+            "en": "Can a varicocele affect fertility?"
           }
         }
       },
@@ -2497,12 +2876,12 @@
         "parent": "recovery",
         "content": {
           "a": {
-            "ar": "تختلف فترة التعافي باختلاف نوع العملية والتقنية المستخدمة والحالة الصحية لكل شخص. وغالبًا ما تسمح جراحات المناظير بعودة أسرع إلى النشاط الخفيف مقارنةً بالجراحة المفتوحة، لكن جدولك الزمني الخاص، بما في ذلك العودة إلى العمل والقيادة وحمل الأشياء، يُناقش معك بشكل فردي.",
-            "en": "Recovery differs with the type of operation, the technique used and each person's health. Laparoscopic procedures often allow a quicker return to light activity than open surgery, but your own timeline — including when to return to work, drive or lift — is discussed with you individually."
+            "ar": "تعتمد ملاءمة هذه الجراحات على استقرار الوزن، وطبيعة ترهلات الجلد، وتوزيع الدهون، والحالة الصحية العامة. ويتم تحديد الإجراء الأنسب بعد تقييم الجسم ومناقشة توقعات المريض والنتائج الممكن تحقيقها.",
+            "en": "Eligibility for these procedures depends on weight stability, skin laxity, fat distribution, and overall health. The most suitable procedure is determined after assessing the patient's body and discussing expectations and achievable outcomes."
           },
           "q": {
-            "ar": "كم تستغرق فترة التعافي؟",
-            "en": "How long does recovery take?"
+            "ar": "متى أكون مؤهلًا لإجراء جراحات شد البطن وتنسيق القوام؟",
+            "en": "When am I eligible for abdominoplasty and body contouring surgery?"
           }
         }
       },
@@ -2511,12 +2890,12 @@
         "parent": "recovery",
         "content": {
           "a": {
-            "ar": "تواصل مع العيادة أو اطلب رعاية عاجلة إذا ظهرت لديك حمى، أو ألم متزايد، أو احمرار أو إفرازات من الجرح، أو قيء مستمر، أو صعوبة في التنفس، أو تورّم مؤلم في الساق، أو أي أمر آخر يقلقك.",
-            "en": "Contact the clinic or seek urgent care if you develop fever, increasing pain, redness or discharge from a wound, persistent vomiting, difficulty breathing, a painful swollen leg, or anything else that worries you."
+            "ar": "قد يكون الجمع بين أكثر من إجراء جراحي ممكنًا في بعض الحالات، ولكن يتوقف ذلك على طبيعة العمليات المطلوبة والحالة الصحية للمريض ومدة التخدير والمخاطر المحتملة، مع إعطاء الأولوية دائمًا لسلامة المريض.",
+            "en": "Combining multiple surgical procedures may be possible in selected cases. However, this depends on the nature of the procedures, the patient's overall health, anesthesia duration, and potential risks, with patient safety always being the priority."
           },
           "q": {
-            "ar": "متى يجب أن أتواصل بعد العملية؟",
-            "en": "When should I get in touch after surgery?"
+            "ar": "هل يمكن إجراء أكثر من عملية جراحية في الوقت نفسه؟",
+            "en": "Can multiple surgical procedures be performed at the same time?"
           }
         }
       },
@@ -2525,12 +2904,12 @@
         "parent": "recovery",
         "content": {
           "a": {
-            "ar": "نعم. تتيح المتابعة الاطمئنان على التعافي والتقدّم ومعالجة أي مخاوف مبكرًا. وبعد جراحات السمنة تستمر المتابعة على المدى الطويل.",
-            "en": "Yes. Follow-up allows healing and progress to be checked and concerns to be addressed early. After bariatric surgery, follow-up continues over the long term."
+            "ar": "وجود أمراض مزمنة مثل السكري أو ارتفاع ضغط الدم لا يعني بالضرورة عدم إمكانية إجراء الجراحة، ولكنه يتطلب تقييمًا دقيقًا وتجهيزًا مناسبًا قبل العملية، لتحديد مدى إمكانية التدخل الجراحي وتقليل المخاطر المحتملة.",
+            "en": "Chronic conditions such as diabetes or high blood pressure do not necessarily prevent patients from undergoing surgery. However, careful assessment and appropriate preoperative preparation are required to determine surgical suitability and minimize potential risks."
           },
           "q": {
-            "ar": "هل سأحتاج إلى زيارات متابعة؟",
-            "en": "Will I need follow-up visits?"
+            "ar": "هل وجود أمراض مزمنة يمنع إجراء العمليات الجراحية؟",
+            "en": "Do chronic medical conditions prevent patients from undergoing surgery?"
           }
         }
       }
@@ -3228,6 +3607,240 @@
           },
           "isPlaceholder": true
         }
+      },
+      {
+        "slug": "new-article-1",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "يُعد الفتق من المشكلات الصحية الشائعة التي يمكن أن تصيب الأشخاص في مراحل عمرية مختلفة، ويحدث عندما يبرز جزء من الأنسجة أو الأعضاء الداخلية عبر منطقة ضعيفة في العضلات أو الأنسجة المحيطة بها.\n\nقد يبدأ الفتق في صورة انتفاخ بسيط لا يسبب ألمًا واضحًا، ولكن مع مرور الوقت قد يزداد حجمه ويؤثر على قدرة المريض على ممارسة أنشطته اليومية، خاصة عند الوقوف لفترات طويلة أو حمل الأشياء الثقيلة أو بذل المجهود البدني.\n\nومع التطور المستمر في تقنيات الجراحة العامة، أصبحت جراحات الفتق بالمنظار أحد الخيارات العلاجية المهمة التي تتيح للجراح إصلاح الفتق باستخدام أدوات دقيقة وكاميرات عالية الدقة، دون الحاجة إلى شقوق جراحية كبيرة في الحالات المناسبة.",
+                "en": "Hernias are common medical conditions that can affect individuals at different stages of life. They occur when internal tissues or organs protrude through a weakened area in the surrounding muscles or connective tissues.\n\nA hernia may initially appear as a small, painless bulge. However, over time, it may increase in size and interfere with daily activities, particularly during prolonged standing, heavy lifting, or physical exertion.\n\nWith continuous advances in general surgery, laparoscopic hernia repair has become an important treatment option, allowing surgeons to repair hernias using precise surgical instruments and high resolution cameras without the need for large incisions in suitable cases."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "أسباب الإصابة بالفتق وعوامل الخطورة",
+                "en": "Causes and Risk Factors of Hernias"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": " حمل الأوزان الثقيلة بصورة متكررة.",
+                  "en": " Repeated heavy lifting."
+                },
+                {
+                  "ar": " الإصابة بالإمساك المزمن والضغط أثناء التبرز.",
+                  "en": " Chronic constipation and straining during bowel movements."
+                },
+                {
+                  "ar": " السعال المزمن.",
+                  "en": " Chronic coughing."
+                },
+                {
+                  "ar": "ضعف الأنسجة في مناطق الجراحات السابقة.",
+                  "en": " Tissue weakness at previous surgical sites."
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "كيف يتم تشخيص الفتق قبل الجراحة؟",
+                "en": "How Is a Hernia Diagnosed Before Surgery?"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يبدأ تشخيص الفتق بالتعرف على التاريخ المرضي للمريض والأعراض التي يعاني منها، إلى جانب إجراء الفحص السريري لتحديد موقع الفتق وحجمه وطبيعته.\n\nوقد يحتاج الطبيب في بعض الحالات إلى إجراء فحوصات إضافية، مثل الموجات فوق الصوتية أو الأشعة المقطعية، للحصول على صورة أكثر وضوحًا عن المنطقة المصابة، خاصة في حالات الفتق الجراحي أو المرتجع أو الحالات المعقدة.\n\nوتساعد هذه المرحلة على التخطيط الجيد للعملية وتحديد مدى ملاءمة الجراحة بالمنظار، بالإضافة إلى تقييم الحالة الصحية العامة للمريض والتعرف على أي عوامل قد تؤثر على الجراحة أو فترة التعافي.",
+                "en": "Hernia diagnosis begins with reviewing the patient's medical history and symptoms, followed by a clinical examination to determine the location, size, and characteristics of the hernia.\n\nIn some cases, additional investigations, such as ultrasound or CT scans, may be required to obtain a clearer view of the affected area, particularly in incisional, recurrent, or complex hernias.\n\nThis stage supports effective surgical planning, determines the suitability of laparoscopic surgery, and allows the surgeon to assess the patient's overall health and identify factors that may influence the procedure or recovery period."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "كيف يتم إجراء جراحات الفتق بالمنظار؟",
+                "en": "How Is Laparoscopic Hernia Repair Performed?"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تُجرى معظم عمليات إصلاح الفتق بالمنظار تحت تأثير التخدير العام، حيث يقوم الجراح بإجراء فتحات صغيرة لإدخال كاميرا دقيقة وأدوات جراحية متخصصة تساعده على رؤية الأنسجة الداخلية بوضوح.\n\nيتم التعامل مع الأنسجة البارزة وإعادتها إلى موضعها المناسب، ثم إصلاح منطقة الضعف وفقًا لنوع الفتق والتقنية الجراحية المستخدمة. وفي العديد من حالات فتق جدار البطن، تُستخدم شبكة جراحية لتدعيم المنطقة المصابة وتقليل احتمالية عودة الفتق.\n\nوتوجد تقنيات متعددة لإصلاح الفتق بالمنظار، تختلف وفقًا لموقع الفتق وطبيعة الأنسجة والعمليات السابقة التي خضع لها المريض. لذلك يعتمد نجاح التخطيط الجراحي على اختيار التقنية المناسبة لكل حالة، وليس الاعتماد على أسلوب واحد لجميع المرضى.",
+                "en": "Most laparoscopic hernia repairs are performed under general anesthesia. Small incisions are made to insert a miniature camera and specialized surgical instruments, providing the surgeon with a clear view of the internal tissues.\n\nThe protruding tissues are repositioned, and the weakened area is repaired according to the type of hernia and the surgical technique used. In many abdominal wall hernia repairs, surgical mesh is used to reinforce the affected area and reduce the likelihood of recurrence.\n\nSeveral laparoscopic hernia repair techniques are available, depending on the hernia's location, tissue characteristics, and the patient's previous surgical history. Effective surgical planning therefore relies on selecting an individualized approach rather than applying the same technique to every patient."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "هل يمكن أن يعود الفتق بعد الجراحة؟",
+                "en": "Can a Hernia Return After Surgery?"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "على الرغم من أن التقنيات الجراحية الحديثة واستخدام الشبكات في الحالات المناسبة يساعدان على تقليل احتمالية عودة الفتق، فإن احتمالية الارتجاع لا يمكن استبعادها بشكل كامل.\n\nوقد ترتبط عودة الفتق بعدة عوامل، مثل ضعف الأنسجة، وزيادة الوزن، والتدخين، وحدوث بعض مضاعفات الجروح، بالإضافة إلى طبيعة الفتق نفسه والعمليات السابقة.\n\nلذلك، تُعد المتابعة الطبية والالتزام بالتعليمات بعد الجراحة من العوامل المهمة التي تساعد على دعم التعافي وتقليل المخاطر التي يمكن التحكم فيها.",
+                "en": "Although modern surgical techniques and the use of mesh in suitable cases help reduce the likelihood of hernia recurrence, recurrence cannot be completely ruled out.\n\nSeveral factors may contribute to recurrence, including tissue weakness, obesity, smoking, certain wound-related complications, the nature of the original hernia, and previous surgical procedures.\n\nRegular medical follow up and adherence to postoperative instructions are therefore important for supporting recovery and reducing modifiable risk factors."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "فترة التعافي بعد جراحات الفتق بالمنظار",
+                "en": "Recovery After Laparoscopic Hernia Repair"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تختلف فترة التعافي وفقًا لنوع الفتق وحجمه وطبيعة العملية والحالة الصحية للمريض. وقد يتمكن العديد من المرضى من استئناف الأنشطة اليومية الخفيفة خلال فترة قصيرة، بينما تحتاج بعض الحالات المعقدة إلى وقت أطول للتعافي.\n\nوتشمل أهم التعليمات خلال هذه المرحلة الاهتمام بالعناية بالجروح، والالتزام بالأدوية الموصوفة، والحركة التدريجية، وتناول الأطعمة التي تساعد على تجنب الإمساك، والابتعاد عن الأنشطة البدنية الشاقة حتى يسمح الطبيب بذلك.\n\nكما يجب التواصل مع الطبيب عند ظهور أعراض غير معتادة، مثل ارتفاع درجة الحرارة، أو زيادة الألم بشكل ملحوظ، أو احمرار الجروح وإفرازاتها.",
+                "en": "Recovery time depends on the type and size of the hernia, the nature of the surgical procedure, and the patient's overall health. Many patients may resume light daily activities within a relatively short period, while complex cases may require longer recovery.\n\nImportant recommendations during this stage include proper wound care, adherence to prescribed medications, gradual physical activity, eating foods that help prevent constipation, and avoiding strenuous activities until medically cleared.\n\nPatients should also contact their doctor if unusual symptoms develop, such as fever, significantly increasing pain, wound redness, or discharge."
+              },
+              "type": "p"
+            }
+          ],
+          "slug": "new-article-1",
+          "image": {
+            "assetId": "8953bb1c-4944-46d5-99b8-d82f9eb7ccf8"
+          },
+          "title": {
+            "ar": "جراحات الفتق بالمنظار",
+            "en": "Laparoscopic Hernia Repair"
+          },
+          "excerpt": {
+            "ar": "تُعد جراحات الفتق بالمنظار من التقنيات الجراحية الحديثة التي تتيح إصلاح مناطق الضعف في جدار البطن باستخدام فتحات جراحية صغيرة. وتساعد هذه التقنية في العديد من الحالات على تقليل الألم بعد الجراحة، والحد من بعض مضاعفات الجروح، وتسريع التعافي، مع اختيار الإجراء المناسب وفقًا لنوع الفتق والحالة الصحية للمريض.",
+            "en": "Laparoscopic hernia repair is an advanced surgical technique that allows weakened areas of the abdominal wall to be repaired through small incisions. In many cases, this approach helps reduce postoperative pain, minimize certain wound-related complications, and promote faster recovery, with the surgical procedure tailored to the type of hernia and the patient's overall health."
+          },
+          "category": {
+            "ar": "جراحات الفتق بالمنظار",
+            "en": "Laparoscopic Hernia Repair"
+          },
+          "isPlaceholder": true
+        }
+      },
+      {
+        "slug": "new-article-2",
+        "content": {
+          "body": [
+            {
+              "text": {
+                "ar": "يُعد القولون أحد الأجزاء الرئيسية في الجهاز الهضمي، حيث يؤدي دورًا مهمًا في امتصاص الماء والأملاح وتكوين الفضلات والتخلص منها. أما الزائدة الدودية فهي أنبوب صغير متصل ببداية القولون، وقد تتعرض للالتهاب بصورة مفاجئة، مما يستدعي التقييم الطبي العاجل.\n\nوقد تؤثر العديد من المشكلات الصحية التي تصيب القولون والزائدة الدودية على وظائف الجهاز الهضمي والحياة اليومية للمريض. وفي بعض الحالات، يصبح التدخل الجراحي ضروريًا لعلاج المشكلة أو التعامل مع مضاعفاتها.\n\nومع تطور تقنيات الجراحة العامة، أصبح المنظار أحد الخيارات المهمة لإجراء العديد من جراحات القولون والزائدة الدودية باستخدام فتحات صغيرة وأدوات متخصصة تساعد على إجراء التدخل الجراحي بدقة.",
+                "en": "The colon is a major part of the digestive system, playing an important role in absorbing water and electrolytes, forming waste, and facilitating its elimination. The appendix is a small tubular structure attached to the beginning of the colon and may become suddenly inflamed, requiring urgent medical assessment.\n\nVarious conditions affecting the colon and appendix can interfere with digestive function and the patient's daily life. In some cases, surgical intervention becomes necessary to treat the underlying condition or manage its complications.\n\nWith advances in general surgery, laparoscopy has become an important option for performing many colon and appendix procedures using small incisions and specialized instruments that support surgical precision."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "الحالات التي تستدعي جراحات القولون بالمنظار",
+                "en": "Conditions That May Require Laparoscopic Colon Surgery"
+              },
+              "type": "h2"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "ar": " أورام القولون الحميدة التي لا يمكن إزالتها باستخدام منظار القولون.",
+                  "en": " Benign colon tumors that cannot be removed through colonoscopy."
+                },
+                {
+                  "ar": " أورام القولون الخبيثة في الحالات المناسبة للجراحة.",
+                  "en": " Malignant colon tumors in suitable surgical cases."
+                },
+                {
+                  "ar": " الحالات المعقدة أو المتكررة من التهاب الرتوج.",
+                  "en": " Complicated or recurrent diverticulitis."
+                },
+                {
+                  "ar": " الحالات التي تتعرض فيها أنسجة القولون للتلف أو ضعف التروية الدموية.",
+                  "en": " Conditions involving colon tissue damage or impaired blood supply."
+                },
+                {
+                  "ar": " بعض حالات ثقب القولون أو الالتهابات الشديدة، وفقًا لاستقرار الحالة.",
+                  "en": " Selected cases of colon perforation or severe inflammation, depending on clinical stability."
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "جراحات أورام القولون بالمنظار",
+                "en": "Laparoscopic Surgery for Colon Tumors"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تمثل جراحات أورام القولون أحد المجالات المهمة لاستخدام تقنيات المنظار، حيث يمكن استئصال الجزء المصاب بالورم في العديد من الحالات المناسبة دون الحاجة إلى إجراء شق جراحي كبير.\n\nوفي حالات الأورام الخبيثة، تعتمد الجراحة على مجموعة من المبادئ الطبية التي تهدف إلى إزالة الورم مع الأنسجة والعقد الليمفاوية المطلوبة وفقًا لموقع الورم ومرحلته، مع الحفاظ على سلامة المريض والالتزام بالمعايير الجراحية لعلاج الأورام.\n\nولا يعتمد اختيار الجراحة بالمنظار على حجم الورم فقط، وإنما يتطلب تقييمًا شاملًا لمدى انتشاره والحالة الصحية للمريض ووجود أي مضاعفات.\n\nوقد يحتاج بعض المرضى إلى استكمال العلاج باستخدام وسائل أخرى، مثل العلاج الكيميائي، بناءً على نتائج التحليل النسيجي ومرحلة المرض وتقييم الفريق الطبي المختص.",
+                "en": "Colon tumor surgery is an important application of laparoscopic techniques, allowing the affected section of the colon to be removed in many suitable cases without requiring a large surgical incision.\n\nFor malignant tumors, surgery follows established oncological principles aimed at removing the tumor along with the necessary surrounding tissues and lymph nodes, according to the tumor's location and stage, while prioritizing patient safety and appropriate cancer surgery standards.\n\nThe suitability of laparoscopic surgery is not determined by tumor size alone. It requires a comprehensive assessment of disease extent, the patient's overall health, and associated complications.\n\nSome patients may require additional treatments, such as chemotherapy, depending on histopathology results, disease stage, and the assessment of the specialist medical team."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "التهاب الزائدة الدودية وأسباب حدوثه",
+                "en": "Appendicitis and Its Causes"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "التهاب الزائدة الدودية من الحالات الشائعة التي قد تستدعي التدخل الجراحي العاجل، ويحدث عندما تتعرض الزائدة للالتهاب، وقد يكون ذلك نتيجة انسداد تجويفها أو تورم الأنسجة الليمفاوية الموجودة بها.\n\nومع تطور الالتهاب، قد يزداد الضغط داخل الزائدة وتتأثر التروية الدموية للأنسجة، مما يزيد من احتمالية حدوث مضاعفات إذا لم يتم التعامل مع الحالة في الوقت المناسب.\n\nولا يمكن الاعتماد على شدة الألم وحدها لتقييم درجة الالتهاب، لأن الأعراض قد تختلف حسب عمر المريض وموقع الزائدة وطبيعة الحالة الصحية.\n\nلذلك فإن التشخيص المبكر يمثل خطوة أساسية لتحديد العلاج المناسب وتقليل احتمالية تطور المضاعفات.",
+                "en": "Appendicitis is a common condition that may require urgent surgical intervention. It occurs when the appendix becomes inflamed, sometimes due to blockage of its internal passage or swelling of lymphatic tissues.\n\nAs inflammation progresses, pressure within the appendix may increase and blood supply to the tissues may become compromised, increasing the risk of complications if the condition is not managed promptly.\n\nPain severity alone cannot reliably determine the extent of inflammation, as symptoms may vary depending on the patient's age, appendix location, and overall health.\n\nEarly diagnosis is therefore essential for determining the appropriate treatment and reducing the likelihood of complications."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "استئصال الزائدة الدودية بالمنظار",
+                "en": "Laparoscopic Appendectomy"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "يُعد استئصال الزائدة الدودية بالمنظار من الإجراءات الجراحية الشائعة لعلاج التهاب الزائدة الدودية، حيث يتم إجراء العملية تحت تأثير التخدير العام باستخدام فتحات صغيرة في البطن.\n\nتتيح هذه التقنية للجراح رؤية الزائدة الدودية والأنسجة المحيطة بها والتعامل مع الالتهاب واستئصال الزائدة المصابة. كما تسمح بفحص أجزاء أخرى من تجويف البطن عند الحاجة.\n\nوفي بعض حالات الالتهاب غير المعقد، قد يكون العلاج بالمضادات الحيوية خيارًا لبعض المرضى بعد التقييم الطبي ومناقشة احتمالية عودة الالتهاب. بينما تحتاج حالات أخرى إلى التدخل الجراحي أو إجراءات علاجية إضافية وفقًا لدرجة الالتهاب ووجود مضاعفات.",
+                "en": "Laparoscopic appendectomy is a common surgical procedure for treating appendicitis. It is performed under general anesthesia through small abdominal incisions.\n\nThis technique allows the surgeon to visualize the appendix and surrounding tissues, manage the inflammation, and remove the affected appendix. It also enables examination of other areas of the abdominal cavity when necessary.\n\nIn selected cases of uncomplicated appendicitis, antibiotic treatment may be an option following medical assessment and discussion of recurrence risks. Other cases require surgical intervention or additional treatments depending on the severity of inflammation and associated complications."
+              },
+              "type": "p"
+            },
+            {
+              "text": {
+                "ar": "فترة التعافي بعد جراحات القولون والزائدة الدودية بالمنظار",
+                "en": "Recovery After Laparoscopic Colon and Appendix Surgery"
+              },
+              "type": "h2"
+            },
+            {
+              "text": {
+                "ar": "تختلف فترة التعافي بشكل واضح بين استئصال الزائدة الدودية وجراحات القولون، نظرًا لاختلاف طبيعة كل إجراء وحجم التدخل الجراحي وتأثيره على وظائف الجهاز الهضمي.\n\nفقد يستطيع المريض بعد استئصال الزائدة غير المعقدة العودة تدريجيًا إلى أنشطته اليومية خلال فترة قصيرة، بينما تحتاج جراحات استئصال أجزاء من القولون إلى فترة أطول لاستعادة وظائف الأمعاء والتعافي الكامل.\n\nوتشمل الرعاية خلال فترة التعافي تنظيم النظام الغذائي وفقًا لتعليمات الطبيب، والاهتمام بشرب السوائل عندما يكون ذلك مسموحًا، والحركة التدريجية، والعناية بالجروح، والالتزام بمواعيد المتابعة الطبية.\n\nومن الضروري إبلاغ الطبيب عند ظهور أعراض مثل ارتفاع درجة الحرارة، أو زيادة آلام البطن، أو القيء المستمر، أو انتفاخ البطن بصورة غير معتادة.",
+                "en": "Recovery periods differ significantly between appendectomy and colon surgery due to differences in the nature and extent of each procedure and its impact on digestive function.\n\nFollowing an uncomplicated appendectomy, patients may gradually return to daily activities within a relatively short period. In contrast, procedures involving partial colon removal may require a longer recovery period to restore bowel function and achieve full recovery.\n\nPostoperative care includes following dietary recommendations, maintaining appropriate hydration when permitted, gradually increasing physical activity, caring for surgical wounds, and attending scheduled follow up appointments.\n\nPatients should inform their doctor if they experience symptoms such as fever, increasing abdominal pain, persistent vomiting, or unusual abdominal distension."
+              },
+              "type": "p"
+            }
+          ],
+          "slug": "new-article-2",
+          "image": {
+            "assetId": "c7baa7f5-5f7a-4856-ac28-0bd39aea36db"
+          },
+          "title": {
+            "ar": "جراحات القولون والزائدة الدودية بالمنظار",
+            "en": "Laparoscopic Colon and Appendix Surgery"
+          },
+          "excerpt": {
+            "ar": "تمثل جراحات القولون والزائدة الدودية بالمنظار تطورًا مهمًا في مجال الجراحة العامة، حيث تساعد على علاج العديد من الحالات المرضية باستخدام تقنيات جراحية دقيقة وفتحات صغيرة. ويتيح المنظار رؤية واضحة للأعضاء الداخلية، مما قد يساهم في تقليل الألم بعد الجراحة وتحسين فترة التعافي وفقًا لطبيعة كل حالة.",
+            "en": "Laparoscopic colon and appendix surgery represents an important advancement in general surgery, allowing various medical conditions to be treated using precise surgical techniques and small incisions. Laparoscopy provides clear visualization of internal organs, potentially reducing postoperative pain and improving recovery depending on the individual condition."
+          },
+          "category": {
+            "ar": "جراحات القولون والزائدة الدودية بالمنظار",
+            "en": "Laparoscopic Colon and Appendix Surgery"
+          },
+          "isPlaceholder": true
+        }
       }
     ],
     "beforeAfterCases": [
@@ -3539,11 +4152,19 @@
     "reviews \"sample-1\"",
     "reviews \"sample-2\"",
     "reviews \"sample-3\"",
+    "reviews \"new-review-1\"",
+    "reviews \"new-review-2\"",
+    "reviews \"new-review-3\"",
+    "reviews \"new-review-4\"",
+    "reviews \"new-review-5\"",
+    "reviews \"new-review-6\"",
     "articles \"understanding-bariatric-surgery\"",
     "articles \"preparing-for-your-surgical-consultation\"",
     "articles \"what-is-laparoscopic-surgery\"",
     "articles \"recovery-and-follow-up-after-surgery\"",
     "articles \"understanding-obesity-treatment-options\"",
+    "articles \"new-article-1\"",
+    "articles \"new-article-2\"",
     "beforeAfterCases \"sample-1\"",
     "beforeAfterCases \"sample-2\"",
     "beforeAfterCases \"sample-3\"",
